@@ -129,3 +129,20 @@ Retired frames: none found in either file (no accusing voice, phone, 吃亏, sle
 
 - luke/08.md: lands well after should-fix items
 - luke/09.md: lands well after should-fix items
+
+## Applied (reviser)
+
+- 08 S1: applied (formula removed; grace sentence; merged with Chinese 08-5 question split; safety line made its own paragraph), zh+en.
+- 08 S2: applied as written (also used instead of Chinese 08-6), zh+en.
+- 08 C1: applied; zh uses 「无所谓的事」 for 「中性」 per Chinese C1.
+- 08 C2: applied, merged with Chinese C8 wording (「他们熟悉、用铁链锁着的人」 / "a man they knew, kept in chains").
+- 08 C3: applied (8:35 clothed-and-in-mind witness plus bridge to readers), zh+en.
+- 08 C4: applied (apology alone; testimony only if asked), zh+en.
+- 08 C5: applied (劝酒 question), zh+en.
+- 08 C6: applied (cross tied to the Gerasenes' rejection; ending on what he carries home), zh+en.
+- 08 C7: applied (sentence removed from point 5, zh+en; kept in 要点 and meditation).
+- 09 S1: applied (care lines moved after para 4 under "The Lord has not left him"; Chinese 09-4 split and C10 local-number wording merged in), zh+en.
+- 09 C1: applied (lament line before the confession), zh+en.
+- 09 C2: applied (prayer for the son to know the Lord), zh+en.
+- 09 C3: applied, merged with Chinese C8 (「定意面向耶路撒冷」), zh+en.
+- 09 C4: applied (one-sentence replacement), zh+en.

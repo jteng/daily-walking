@@ -118,3 +118,37 @@
 - 09 章：「每天交出自己说了算的权利」，口语自然。
 - 09 章：「对耶稣本人，没有中立；对奉他名做事、却不在我们这一伙里的人，不要急着排斥」，正切中华人教会的门户之见。
 - 09 章默想：独生子女政策、长效针剂、「是老钟签的字」，细节真实。清楚分辨鬼附和精神疾病，指出教会说错话时应当认错，也对灰心的人说话（「也许他自己也曾对神发怨」）。祷告以「被交在人手里」「被交还给父」收尾，落在基督的代死和复活上，很有力量。
+
+## Applied (reviser)
+
+- 08-1: applied; EN now "The two halves of the chapter".
+- 08-2: applied (no English word, no 两者; long sentence split).
+- 08-3: applied (*legiōn*; 军团 without quote marks since not CUV text).
+- 08-4: applied; EN "Jesus himself crossed the storm to find the man".
+- 08-5: applied via application S1 rewrite (formula removed, questions split, safety note its own paragraph).
+- 08-6: superseded by application S2 wording (same meaning: obedience marks the family, not the way in).
+- 08 C1: applied in 8:10 paragraph and 要点 (「无所谓的事」).
+- 08 C2: applied (「原文的意思是，这奥秘已经赐给你们，叫你们知道」).
+- 08 C3: applied, quote marks removed (「一种简写，意思是：这正应验了以赛亚所说的话」).
+- 08 C4: applied (「到了使徒行传的末了」).
+- 08 C5: applied (「（2:19、51；参11:28）」), EN matched.
+- 08 C6: applied; EN reference changed to (7:36–50).
+- 08 C7: applied.
+- 08 C8: applied, merged with application C2; EN "a man they knew, kept in chains".
+- 08 C9: applied.
+- 08 C10: applied.
+- 09-1: applied (呼应 / 使人想起 / 指向 / 令人想起).
+- 09-2: applied.
+- 09-3: applied.
+- 09-4: applied (paragraph now ends at the church's repentance; the rest moved per application S1).
+- 09 C1: applied; EN reworded to match.
+- 09 C2: applied (three numbered reasons), EN matched.
+- 09 C3: applied; EN "kept by building tents... to be fully revealed".
+- 09 C4: applied; EN "the one the disciples were to listen to".
+- 09 C5: applied.
+- 09 C6: applied; EN "Luke's account of the road up to Jerusalem".
+- 09 C7: applied; EN "some twenty years after Jesus passed this way".
+- 09 C8: applied together with application C3; EN "toward Jerusalem, toward the cross".
+- 09 C9: applied with the Chinese-family clause and filial-duty clause; EN added both.
+- 09 C10: applied in the moved care paragraph; EN "local emergency number or the police (120 or 110 in mainland China), or a local crisis hotline".
+- Minor notes: 「这正像……」 (EN "So too at Nain") and 「意思是威严、伟大」 applied; 屈梭多模 left as is, per the report.
