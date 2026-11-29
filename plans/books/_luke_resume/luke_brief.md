@@ -168,7 +168,7 @@ Per batch: draft → theology → (application ∥ Chinese) → revise → re-re
 | Klyne Snodgrass | 克莱恩·斯诺德格拉斯 | 16章 |
 | J. Duncan M. Derrett | 德里特 | 16章 |
 | R. T. France | 法兰士 | 21章；华人教会常见译名 |
-| John Walvoord | 约翰·沃尔沃德 | 已用 |
+| John Walvoord | 约翰·华尔伏 | 已用（启示录） |
 | Bart Ehrman | 巴特·埃尔曼 | 22章 |
 | John Wenham | 约翰·温汉 | 24章 |
 | Michael Licona | 迈克尔·利科纳 | 24章 |

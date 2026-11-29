@@ -49,3 +49,4 @@ Only `plans/books/luke/book.json` exists so far. The build already runs with it 
 5. Publish each batch through `book-publisher` (worktree build without unreviewed drafts), update this table, and commit work in progress often.
 6. After batch 6: release per the rule above.
 - Names renamed before drafting: 08 小秦 (was 小蒋), 10 小褚 (was 小卢), 24 罗弟兄 (was 江弟兄), to avoid sound-alikes 姜/蒋/江 and 陆/卢.
+- Walvoord: Luke uses 约翰·华尔伏 (as Revelation); 1 Thess 04 and 2 Thess 02 use 约翰·沃尔沃德 (not changed).
