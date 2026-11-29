@@ -134,3 +134,25 @@ One small option: 「得救只有藉着耶稣（徒4:12）；爷爷不是没有�
 - **13:32 "third day":** both readings are given, and the combination is fairly offered. The irony of 13:33 is handled correctly (John died outside Jerusalem). The several visits recorded in John are a good harmonizing note on "how often."
 - **13:22-30:** "strive" is guarded against merit, and the warning "many will not be able" is kept. Gen 18:25 is used for entrusting, not speculation.
 - **Quotations:** every CUV 「」 quotation in both files checks verbatim. Every ESV quotation checks except the two listed (12-M1, 13-M1).
+
+## Applied (reviser)
+
+- 12-M1: applied by deleting the Luke 1:53 sentence in both languages (cut 1).
+- 12-M2: applied; bullet replaced as given in zh/en, bridging sentence adjusted ("明知而故意" / "knowingly and finally").
+- 12-S1: applied; arithmetic added to the body, 要点 / The point reworded as given.
+- 12-S2: cuts 1, 3, 4, 5 applied; cut 2 applied in the shortened "God calls him a fool" form. Also cut the Mark 8:15 comparison and the "wealth and poverty" Introduction line to offset additions (12.md now 35.6 KB).
+- 12-C1: applied (John 6:37 sentence, zh/en).
+- 12-C2: applied (Acts 5:32; 7:51 for Acts 4:8).
+- 12-C3: not applied, optional and length is already over target.
+- 12-C4: applied (参徒7:27、35 / see Acts 7:27, 35).
+- 12-C5: applied in zh; en already read "nor does he take the elder brother's side", first clause changed to "does not rule on which brother is right".
+- 12-C6: no change needed (verified).
+- 13-M1: applied (en only).
+- 13-S1: applied as given, zh/en.
+- 13-S2: applied as given; Carson cited by English title only in zh, since no Chinese edition of *The Gagging of God* could be confirmed.
+- 13-S3: applied, zh/en.
+- 13-S4: applied; zh now gives Pinnock and Nash with translated title plus English title and year, Carson with English title and year, matching ::en.
+- 13-C1: applied, both sides plus the WCF 10.3 clause (13.md had room: now 34.3 KB).
+- 13-C2, 13-C3, 13-C4: applied, zh/en.
+- 13-C5: applied (zh sentences merged; en already in merged form).
+- Checks: check_cuv_quotes flags only meditation dialogue; build OK; 37 tests passed; books.json restored.
