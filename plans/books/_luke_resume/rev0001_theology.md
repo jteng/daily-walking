@@ -161,3 +161,29 @@ Checks run:
 - Language parity is otherwise close; the 妓女/sinful woman difference (M-00-1) is the only substantive one.
 
 **Verdict: 00 ready after must-fix items; 01 ready after must-fix items.**
+
+## Applied (reviser)
+
+- M-01-1 Brown: applied as given (zh, en).
+- M-00-1: applied by deleting the outcast list (L-00-2, new closing sentence); 强盗 → 犯人 in How to Read point 1.
+- M-00-2 Isaiah 40:3-5: applied as given (zh, en).
+- M-00-3 Robinson late 50s/early 60s: applied (zh, en).
+- S-01-1 眷顾: settled by deleting the bullet (L-01-1) in both languages.
+- S-01-2 κεχαριτωμένη: applied as given ("same verb, used only twice"; CCC 491-492 symmetry).
+- S-01-3 "independent": applied as given.
+- S-00-1 κατηχέω "informed" option (Acts 21:21, 24): applied.
+- S-00-2 P75 date hedged: applied.
+- S-00-3 Loveday Alexander: applied as given.
+- S-00-4 Marshall moved after both date bullets: applied.
+- C-00-1 Fitzmyer "brought to fulfillment": applied.
+- C-00-2 Ellis's reason (Col 4:11, CUV 「奉割礼的人」): applied.
+- C-00-3 Parsons/Pervo: not applied (length; Gregory and Rowe suffice).
+- C-01-1 "about Sarah": applied (zh 「神论到撒拉所说的」).
+- C-01-2 Mishnah Tamid 5.2 (no bare ref): applied.
+- C-01-3 barren women refs (Gen 11:30; 25:21; 29:31; 1 Sam 1:6): applied.
+- C-01-4 LXX 1 Sam 1:11 three words: applied (CUV 「垂顾婢女的苦情」 verified).
+- C-01-5 creeds: Apostles' 由童贞女; Nicene clause now unquoted with 童贞女.
+- C-01-6 Isa 56:3-5 eunuchs: applied (zh, en).
+- Cuts L-00-1 to L-00-6 and L-01-1 to L-01-6: all applied (L-01-6 compressed to one clause).
+- Extra cuts for length (both languages): 00 Acts 11:4 sentence, 1 Cor 15:3 sentence, 4:43 example; 01 Isa 9:2 sentence, "as the Introduction noted" sentence, 1:44 sentence, Nazirite clause, "There God spoke", 1:5-25 point-1 and key-point duplicates.
+- Sizes: 00.md 35,851 bytes; 01.md 36,188 bytes (~35 KiB each). check_cuv_quotes: only dialogue, proverb and Apostles' Creed clause not found. Build and 37 tests passed; books.json restored.
