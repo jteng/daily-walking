@@ -113,3 +113,14 @@ point line, last sentence: zh 「他带来的新酒，要装在新的皮袋里�
 ## Counts
 - 04: should-fix 0, consider 5. Verdict: lands well.
 - 05: should-fix 0, consider 4. Verdict: lands well.
+
+## Applied (reviser)
+- 04 C1: applied; helpline is now its own paragraph with the bridge clause and "your pastor" (zh + en).
+- 04 C2: applied (「那是四十天真实的饥饿」 / "forty days of real hunger").
+- 04 C3: applied (「把假的那一部分撤回或改正」 / "withdraw or correct whatever is false").
+- 04 C4: applied; church/jubilee line with Acts 4:34 added after 「这些都不是信心小的表现」 (zh + en).
+- 04 C5: applied ("most of it is humbling"; zh 「只是大多不太体面」 per Chinese C16).
+- 05 C1: applied; reading-the-chapter device removed, paragraph opens 「其实，」 / "In fact,".
+- 05 C2: applied in its alternative form (drop 「像小蔡一样」, keep the hiding-at-work reader), to agree with Chinese S1.
+- 05 C3: applied; gambling care line placed before the closing sentence, so the paragraph still ends on 「他的接纳在前」.
+- 05 C4: applied; turn toward the reader in point 4 and the feast clause in the point line (zh + en).

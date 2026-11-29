@@ -184,3 +184,19 @@ Reviewer: chinese-reviewer. Scope: ::zh body only. Text inside CUV quotation mar
 
 - `plans/books/luke/04.md`：修改后可用
 - `plans/books/luke/05.md`：修改后可用
+
+## Applied (reviser)
+- 04 S1-S4: applied as suggested; EN of S4 kept the ESV note (Metzger shortened to surname).
+- 04 S5: applied (约翰·尤达, no English); not added to luke_brief.md name table because this pass may edit only 04/05; coordinator please add 约翰·尤达 / 尤达.
+- 04 C1-C12: applied as suggested (C9 split into three sentences, 库兰 → 昆兰).
+- 04 C13: applied (「只够还一半房贷」, 「35岁以下」 quoted as the posting's wording); EN "covers half the mortgage".
+- 04 C14: applied; EN "Just one chapter earlier" → "Just before this".
+- 04 C15: applied, including the half-clause on the lender's own liability; EN matched.
+- 04 C16, C17: applied, merged with application C5 and C3.
+- 04 C18: superseded by application C1 (own paragraph with bridge 「如果你也像谭弟兄一样……」, 「说出来不是软弱。」 as a separate sentence).
+- 04 C19: applied (「他应当立刻收回」).
+- 05 S1: applied (公司; 「像小蔡一样」 dropped), EN matched.
+- 05 S2-S5: applied as suggested; S3 EN matched; S5 also drops 向摩西 in EN ("grumbling in the wilderness").
+- 05 C1-C12, C14: applied as suggested; C5 references synced to 「5:11、28；14:33；18:22；参18:28」; C9, C10, C12 EN matched.
+- 05 C13: not applied; the application reviewer asked to keep 「他的接纳在前，悔改是对这接纳的回应」 as the paragraph's ending.
+- 05 C15: superseded by application C1 (device removed, paragraph opens 「其实，」).
