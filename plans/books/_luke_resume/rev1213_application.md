@@ -97,3 +97,16 @@ Location: prayer, last sentence: 「那张开翅膀、自己挡在前面的，�
 
 - `plans/books/luke/12.md`: lands well after should-fix items
 - `plans/books/luke/13.md`: lands well after should-fix items
+
+## Applied (reviser)
+
+- 12-S1: applied (certificate, withheld figure and quarrel confessed; forgiveness does not wait; "because he is already forgiven he can come out of hiding", reworded so it does not repeat the next paragraph's "no longer has to hide"); table-banging removed.
+- 12-C1: applied ("three names side by side again… on a lawyer's letter, two against one"); pencil lines kept.
+- 12-C2: applied, as "would not divide an inheritance for him because he was about to give away himself"; 22:27 kept only in the 深读.
+- 12-C3: applied (weeping for his mother; holding on as not letting her go).
+- 12-C4: applied (receipts moved to the mediation sentence).
+- 13-S1: applied (no need to answer tonight; "or after the funeral").
+- 13-S2: applied as written.
+- 13-C1: applied ("It is a heavy word, but… cannot").
+- 13-C2: applied; 要点 now points to "the Lord who went to the cross for sinners" (zh 主, avoiding the awkward 子手里).
+- 13-C3: not applied, as the reviewer advised (prayer ending earned; later drafters should vary).

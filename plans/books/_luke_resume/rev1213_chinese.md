@@ -196,3 +196,22 @@
 - 默想的处境是华人读者很熟悉的：留守儿童由爷爷带大、篾匠、灵堂守灵、火盆边长辈的追问、「人死如灯灭」。熊弟兄心里两个答案打架，写出了很多华人信徒的真实挣扎。全篇既不说「人人都会得救」，也不替神宣判，又没有编临终信主的故事，在真理和怜悯之间拿捏得很好。
 - 「为……亲人伤心，不是信心小」，以及「爷爷得救与否，从来不在于熊弟兄讲得好不好」，安慰了失败、愧疚的读者。
 - 结尾的祷告：母鸡张开翅膀挡在前面，引到「在十字架上替我们挡住了审判」，把代赎讲得具体，又动人。
+
+## Applied (reviser)
+
+- 12-S1: applied by merging with application 12-S1 (named 「这是贪心，也是欺瞒」; restaurant table-banging dropped); EN matched.
+- 12-S2: applied (房子归长子; EN "eldest son").
+- 12-S3, 12-S4, 12-S5, 12-S6: applied (S4's second sentence EN now "a knowing and final refusal").
+- 12-C1, C2, C3 (EN "a string of 'my'"), C4, C5, C7: applied.
+- 12-C6: applied (妹妹那句话; EN "his sister's words").
+- 12-C8: applied (无力…应得的那一份; price changed to 六七十万 / 600,000-700,000 yuan).
+- 13-S1: applied (看来没有信主; EN "seems to have died without faith").
+- 13-S2: not applied; the application review rewrote this sentence (heard the name and smiled it away), which removes the ambiguity.
+- 13-S3: applied in the new application wording; EN matched.
+- 13-S4, 13-S5, 13-S6: applied.
+- 13-C1, C3, C6, C7: applied.
+- 13-C2: applied (来报信的人; EN "Those who brought the news").
+- 13-C4: applied; EN matched (repentance and forgiveness proclaimed "to all nations").
+- 13-C5: 当作另一种情形 applied; the split Gen 18:25 quote was unquoted to 「交给审判全地的主（创18:25），他必行公义」 rather than adding another Abraham quotation (the meditation keeps it; the application review asked to reduce its repeats); Carson's Chinese title not added, since no confirmed Chinese edition title is known and an invented one would mislead.
+- 13-C8: both applied (13:35 sentence recast; 应验了).
+- 13-C9: all three applied (EN of the 默想 line matched); the 要点's Gen 18:25 line was already replaced by application 13-C2.
