@@ -88,3 +88,12 @@ Note for later drafters: 03 (3:21, "listed among transgressors", 22:37) and 07 (
 - The bridge illustration moves certainty from my calculations to what God has accomplished, attested by witnesses. This is exactly Luke's *asphaleia*, and it quietly exposes the wish to secure faith by one's own verification without scolding it.
 - The word to the reader who has failed ("If I have used my questions to keep God at arm's length... or am ashamed of how my faith rises and falls, this book is still written for me") and the honest "some questions may wait until I see the Lord's face."
 - "God's salvation is not the result of a deduction but a person": Christ-centered, with the cross and resurrection named "for us."
+
+## Applied (reviser)
+
+- S-01-1: applied (zh+en), gift-not-wages wording replaces "God owes no one a child".
+- S-01-2: applied (zh+en), "not your sin/punishment", Ps 139:16 (CUV/ESV verbatim), permission to grieve; zh uses 「在神面前并不是无足轻重的」 per Chinese S13.
+- C-01-1: applied (zh+en), lament is not sin, Hannah 「心里愁苦」 / ESV 1 Sam 1:10.
+- C-01-2: no change, as advised (mother-in-law stays minor).
+- C-00-1: applied (zh+en), Simeon praised before every question was answered.
+- C-00-2: applied (zh+en), "a couple from Nazareth" replaces "a poor couple".

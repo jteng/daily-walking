@@ -183,3 +183,4 @@ Per batch: draft → theology → (application ∥ Chinese) → revise → re-re
 ## Meditation devices to avoid (from reviews of 00-07)
 - Do not have the character meet "this very chapter" in church or reading (「主日读到路加福音第X章」, 「那天读的经文正是……」); 01, 02 and 05 already do it. Bring the verse in another way (a phrase that comes back to them, a friend's word, a hymn, or simply address the reader).
 - Do not reuse the step formula 「对他来说，今天这一步也许是：」 / "For him, today's step may be this:" (used in 03/06).
+- 02, 03 and 04 all turn on money pressure: avoid money as the pressure in 08-11. 2 Cor 8:9 is used in 02: keep it out of later meditations. "Jesus among sinners" endings are in 03 and 05 (07 will drop its 22:37 / Isa 53:12 echo).

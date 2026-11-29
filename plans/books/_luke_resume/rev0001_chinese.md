@@ -201,3 +201,20 @@ Reviewer: chinese-reviewer. Scope: ::zh body only; text inside Scripture quotati
 | Mishnah | 《密西拿》，篇名写《密西拿·某某篇》 | 与提前、提后一致（01现作《米示拿》） |
 
 术语：《尊主颂》（*Magnificat*）、《颂主曲》（*Benedictus*），全书统一；Luke-Acts 写「路加－使徒行传」，不加英文；「对观福音」「对观问题」「两源说」保留；Catholic doctrine 写「无染原罪」。
+
+## Applied (reviser)
+
+- S1: applied (「西方教会称要理问答的那个词」, no quote marks on the non-CUV term).
+- S2: applied; EN made parallel ("that scholars call 'Q'; this accounts for...").
+- S3: applied; EN "combined and abridged".
+- S4 + C9: applied together (犹太史家约瑟夫; sentence split).
+- S5: applied; EN now names "the word translated 'accomplished'".
+- S6: applied (理查德·包衡; English removed; 路加－使徒行传 left without quote marks, since the checker flags it as non-CUV).
+- Names: 威廉·霍巴特, 迈克尔·戈尔德 / 法勒－戈尔德假说 applied; no Walvoord in 00-01.
+- C1-C8: applied (C3, C8 with matching EN; C5 glosses unquoted).
+- C10: applied (彼得认耶稣是基督, 9:18-20, 救恩「今天」, 听了就甚忧愁的那个官; EN "ruler... who became very sad", 9:18–20); meditation wording notes applied.
+- S7-S12: applied (S9 adds 无染原罪 and EN "the Immaculate Conception").
+- S13: applied inside the application S-01-2 rewrite.
+- C11-C18: applied (C17 with EN; C15 EN unchanged, since meaning is the same).
+- C19: 字辈, 「那句话对她的判决」, 「第三日又复活了」 (+EN) applied. The idol sentence was not added: it is optional, adds length, and would preach against the culture, which the application review praised the meditation for avoiding.
+- Length: to keep 01 near 36 KB I cut repeated lines (the 1:20 "word did not fail" line, the 1:14 fulfilment note, the repeated part of the 1:57-80 要点, the Nicene Creed clause). 00 is 36.4 KB and 01 is 36.8 KB.

@@ -117,3 +117,23 @@ Optionally add 「开恩免了」 (ἐχαρίσατο, a grace word) at 7:42.
 - Both files: the Chinese and English bodies match, apart from M2 in 07 (the CUV wording).
 
 Verdict: 06 ready after must-fix items; 07 ready after must-fix items.
+
+## Applied (reviser)
+
+- 06 M1: applied (Matt 7:25 rain, floods, wind; Luke only the flood), zh and en.
+- 06 S1: applied; Augustine now only as discussing harmonization (2.19); "both views grant" sentence added with 11:2-4 and 12:22-31 (en "Luke 11:2–4"). Brief line 06 already reads "hedge the patristic attribution", so not edited (reviser limited to 06/07).
+- 06 S2: applied (Zealot hedged, party clear only in the 60s), zh and en.
+- 06 C1: applied (Son of Man, authority belonging to God, Dan 7:13-14).
+- 06 C2: applied (added 彼前2:23 / 1 Pet 2:23 beside 23:34); ch. 23 must still give the 23:34a textual note.
+- 06 C3: not applied; Blomberg's NAC page not checked, so he is left out.
+- 07 M1 (and S1): applied in full, including the 1969 calendar clause; Gregory merged all three in Homily 33 (AD 591), Eastern church "generally" kept them distinct.
+- 07 M2: applied; zh rewritten without ESV wording ("some earlier manuscripts ... by what she does"; CUV also 智慧之子), en as proposed.
+- 07 S2: applied (Calvin's rejoinder named; Fitzmyer as Catholic Jesuit), zh and en.
+- 07 S3: applied (customs as marks of honor; Bailey vs others), zh and en.
+- 07 C1: applied (Elizabeth's 「我主的母」, 1:43).
+- 07 C2: applied (一钱银子, ten qian = one liang) plus the optional ἐχαρίσατο note; zh 7:42 ref changed to 路7:42 so it does not inherit 太20:2; quote marks removed from 得拿利.
+- 07 C3: applied (Jesus piping, John wailing as the other reading).
+- 07 C4: applied (Chrysostom 屈梭多模 and Calvin: asked for his disciples' sake).
+- 07 C5: applied (也许 / "may well have").
+- 07 C6: applied (debt paid on the cross, 路22:37 and 西2:14) in the meditation before the "friend of sinners" line.
+- Sizes: 06 35,611 bytes; 07 33,750 bytes. check_cuv_quotes flags only non-Scripture lines; build OK; 37 tests passed; books.json restored.
