@@ -142,3 +142,28 @@ Fix (en), point 2: "and in Luke no word is aimed at the father's faith in partic
 - 09: "The disciple's cross does not atone". The *exodos* reading tied to Law and Prophets (24:27, 44). The threefold echo in 9:35 (Ps 2:7; Isa 42:1; Deut 18:15). 9:51 ἀνάλημψις with Acts 1:2, 11 and Isa 50:7. The 9:54-56 parity note, which is accurate, fair and reassuring to CUV readers with 19:10. The demon/disease distinction. The meditation's medicine line, its Rom 8:23 hope, the crisis line, and the prayer's ending in Rom 8:32: the only Son handed over so that we are given back to the Father.
 
 **Verdict: 08 ready after must-fix items; 09 ready (apply the should-fix items and length cuts).**
+
+## Applied (reviser)
+
+**08.md** (36,171 → 35,480 B)
+- M1 applied (zh/en): women watched "from a distance" (23:49).
+- S1 applied: δέδοται as gift sentence added (zh without non-CUV quote marks: 「原文直译是已经赐给你们知道」); "蒙恩领受的人" / "those to whom it is given" in purpose bullet and 要点.
+- S2 applied; zh writes （路8:17） because a bare ref after （徒28:26-27） would inherit Acts.
+- S3 applied with Codex Sinaiticus (ℵ reads Γεργεσηνῶν at Luke 8:26 per NA28/Metzger) and *Gergesa*.
+- S4 applied ("在那片外邦地区" / "a herald of Jesus in that Gentile region").
+- C1, C2, C3 applied. C4 applied (Calvin, *Harmony*, on Matt 13:13).
+- C5 not applied: the brief is outside my edit scope; coordinator to add 约阿希姆·耶利米亚斯 and 格革撒 (*Gergesa*) to the name table.
+- Cuts 1-6 all applied, plus: "wider district" sentence, Paul/Gamaliel (Acts 22:3), Mark 3:14 aside.
+
+**09.md** (36,719 → 35,567 B)
+- S1 applied (bullet relabelled "预言再来而落空" / "A failed prediction of the end"; zh ref written （路21:33） after Matthew ref).
+- S2 applied, including the optional （参18:20；提前5:8）.
+- S3 applied in point 2 and the meditation.
+- C1 applied; zh ref fixed to （路9:1；…） since the old bare （9:1） followed （太17:15）.
+- C2, C3, C4, C6, C7 applied.
+- C5 applied: "也许是" / "perhaps"; en phrases now quoted exactly from the KJV and marked "(in the KJV's words)".
+- Cuts 1-7 all applied, plus: 22:35-36 aside, Exod 34:29 sentence, "Only Luke records…".
+- The meditation sentence after cut 4 was rejoined ("…刚从山上下来，他没有留在山上").
+- Prose 撒马利亚 → 撒玛利亚 per the brief.
+
+**Checks.** check_cuv_quotes flags only the meditation dialogue lines. Build OK and 37 tests passed. books.json restored.
