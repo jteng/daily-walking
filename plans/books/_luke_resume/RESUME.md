@@ -58,3 +58,8 @@ Only `plans/books/luke/book.json` exists so far. The build already runs with it 
 - 06-07: theology report done; reviser interrupted (resume).
 - 08-09: drafting interrupted (resume). 10-11 not started.
 - For 07's revision: drop 「被列在罪人中间，直到十字架」 ending phrase (rev0203_application.md cross-chapter notes); vary the church-reading device in 06 and 07; vary 06's step formula.
+
+## Status 2026-11-29 (later)
+- Batch 1 (00-03): COMPLETE and published (8b815e1, build with only 00-03).
+- 04-05: theology applied; app + Chinese running. 06-07: app + Chinese reviser running. 08-09, 10-11: drafting.
+- Publishing later batches: same worktree method (keep unreviewed drafts out of the build).
