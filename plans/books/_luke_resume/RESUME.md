@@ -48,3 +48,4 @@ Only `plans/books/luke/book.json` exists so far. The build already runs with it 
 4. Start batch 2 drafting while batch 1 is in review; drafters read batch 1's finished meditations first.
 5. Publish each batch through `book-publisher` (worktree build without unreviewed drafts), update this table, and commit work in progress often.
 6. After batch 6: release per the rule above.
+- Names renamed before drafting: 08 小秦 (was 小蒋), 10 小褚 (was 小卢), 24 罗弟兄 (was 江弟兄), to avoid sound-alikes 姜/蒋/江 and 陆/卢.
