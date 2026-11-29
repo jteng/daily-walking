@@ -101,3 +101,16 @@ No retired frames found (no accusing voice, phone, 吃亏, sleeplessness opening
 
 - `plans/books/luke/06.md`: lands well after should-fix items
 - `plans/books/luke/07.md`: lands well after should-fix items
+
+## Applied (reviser)
+
+- 06 S1: applied (formula scoop replaces "Luke 6 on Sunday"; para. 3 follow-ons to 刮得平平的一勺 / "levelled scoop", 那样的量器 / "that measure").
+- 06 S2: applied ("累了吧？" first, step formula removed).
+- 06 C1: applied (ledger half about herself; the Father has seen), placed before C2.
+- 06 C2: applied (hand the measure back to God; ledger kept in para. 1 only).
+- 06 C3: applied (Rom 5:8 deleted in both languages).
+- 07 S1: applied (courtyard boy on the steps; he refuses, is not shut out).
+- 07 S2: applied (ending rebuilt on 7:42; 22:37 and Col 2:14 removed; reference written 路7:42 since it follows 约15:13).
+- 07 C1: applied (the judge's seat is safe; Simon at his table).
+- 07 C2: applied, merged with Chinese S2: 「所以，这段经文真正的好消息，不是终于有一间叫人满意的教会，而是那个被骂的人。我要赞美的，就是他。」 / matching English, so the "I" of praise is introduced rather than sudden.
+- 07 C3: applied (church protecting its name).
