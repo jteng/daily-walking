@@ -152,3 +152,32 @@ Even after adding C2 and S4, this brings 03 to about 34.5 KB.
 
 ## One-line verdict
 02: ready after must-fix items. 03: ready (apply should-fix S1-S5).
+
+## Applied (reviser)
+
+**02.md** (37.4 KB → 35.4 KB)
+- M1 applied (five mentions, 2:27 added), zh and en.
+- M2 applied, zh and en; in zh the KJV and Vulgate glosses are written without 「」 (not CUV text), wording slightly tightened.
+- S1 applied (zh hedge "这也许正是……的原因").
+- S2 applied, zh and en.
+- S3 applied: 2:1-7 point 4 "一个喂牲口的槽"; meditation "乡下人家里" / "village house"; "甘心以喂牲口的槽……他的家献的是穷人的祭物（2:24）"; the 2:8-20 key point also changed to "是一个马槽" / "a manger" for the same reason.
+- S4 applied (汤姆·赖特 / N. T. Wright for view (a)).
+- C1 applied: Tivoli inscription named; Fitzmyer/Brown "dating mistaken… probably"; AD 104 edict hedged; Bailey's book title dropped from zh (no confirmed Chinese edition) as 「研究中东乡村文化的肯尼斯·贝利」, en title kept. The *iterum* note was drafted and then cut for length.
+- C2 applied (2:21-40 point 3 and 2:41-52 point 4 shortened, pointing to the Introduction).
+- C3 applied (1:16, 32, 46 "Lord" of God, now of the baby).
+- C4 applied (Matt 2:6 note). C5 applied (Matt 13:55). C6 applied (1:77 forgiveness, including the temper at the estate gate). C7 applied ("I. Howard Marshall").
+- C8 not applied (optional; length).
+- C9 noted: no watching-through-the-door detail added.
+- Length cuts 1-4 applied. More cuts were needed to reach the target: the authorship pointer in 本章脉络, the "three days" foreshadowing line, John 19:25, the joy-theme line, the 19:46 sentence, the meditation's fear line and full 2:10 quote (now only 2:11), the Isa 40:1 quote shortened, and the ESV 2:25 opening trimmed.
+
+**03.md** (37.6 KB → 35.5 KB)
+- S1, S2, S3 applied, zh and en; Jas 5:4 reference added to the labour-rights line.
+- S4 applied (Lysanias; zh without quote marks on the non-CUV inscription wording).
+- S5 applied (格雷舍姆·梅钦, "倾向于认为" / "favored the view").
+- C1 applied: Justin named in the shortened variant note; Annius hedged ("通常追溯到"); 尤利乌斯·阿非利加努斯, with the English name removed from zh, and his own admission that it cannot be proved; the article point for view (a).
+- C2 applied (Isa 40:3: the one who comes is the LORD himself). C3 applied (Septuagint). C4 applied (3:35-36, with the Admin/Arni sentence cut). C5 applied (justified by faith alone). C6 applied (John 3:24). C7 applied ("began to be fulfilled"). C8 applied (third bullet of point 4 deleted).
+- C9 not applied (optional; kept the labour-rights line unsoftened and saved length).
+- C10: nothing to change.
+- Length cuts 1-5 applied (point 3 kept as Cainan only). More cuts were needed: the king's-road sentence (3:5), the 7:29 sentence, the Josephus line on John's death, Matt 3:15, the Shealtiel/Zerubbabel sentence, "both Gospel writers set their genealogies out in plain view", and the sandal-strap gloss.
+
+Checks: check_cuv_quotes flags only the two meditation dialogue lines. Build and pytest passed (37 passed). books.json restored.
