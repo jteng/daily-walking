@@ -50,3 +50,10 @@ Only `plans/books/luke/book.json` exists so far. The build already runs with it 
 6. After batch 6: release per the rule above.
 - Names renamed before drafting: 08 小秦 (was 小蒋), 10 小褚 (was 小卢), 24 罗弟兄 (was 江弟兄), to avoid sound-alikes 姜/蒋/江 and 陆/卢.
 - Walvoord: Luke uses 约翰·华尔伏 (as Revelation); 1 Thess 04 and 2 Thess 02 use 约翰·沃尔沃德 (not changed).
+
+## Status 2026-11-29 11:50 UTC (after usage-limit pause)
+- 00-01: theology applied; app+Chinese reviser interrupted mid-edit (resume it).
+- 02-03: theology applied; app + Chinese reviews interrupted (resume).
+- 04-05: theology review interrupted (rev0405_theology.md partial?) (resume).
+- 06-07: theology report done; reviser interrupted (resume).
+- 08-09: drafting interrupted (resume). 10-11 not started.
