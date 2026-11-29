@@ -63,3 +63,4 @@ Only `plans/books/luke/book.json` exists so far. The build already runs with it 
 - Batch 1 (00-03): COMPLETE and published (8b815e1, build with only 00-03).
 - 04-05: theology applied; app + Chinese running. 06-07: app + Chinese reviser running. 08-09, 10-11: drafting.
 - Publishing later batches: same worktree method (keep unreviewed drafts out of the build).
+- Batch 2 (04-07): COMPLETE and published (224cc95, Luke = 8 entries). 08-09 in theology review; 10-11, 12-13 drafting.
