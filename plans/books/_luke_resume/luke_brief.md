@@ -179,3 +179,7 @@ Per batch: draft → theology → (application ∥ Chinese) → revise → re-re
 | Mishnah | 《密西拿》，篇名写《密西拿·某某篇》 | 与提前、提后一致（01现作《米示拿》） |
 
 术语：《尊主颂》（*Magnificat*）、《颂主曲》（*Benedictus*），全书统一；Luke-Acts 写「路加－使徒行传」，不加英文；「对观福音」「对观问题」「两源说」保留；Catholic doctrine 写「无染原罪」。
+
+## Meditation devices to avoid (from reviews of 00-07)
+- Do not have the character meet "this very chapter" in church or reading (「主日读到路加福音第X章」, 「那天读的经文正是……」); 01, 02 and 05 already do it. Bring the verse in another way (a phrase that comes back to them, a friend's word, a hymn, or simply address the reader).
+- Do not reuse the step formula 「对他来说，今天这一步也许是：」 / "For him, today's step may be this:" (used in 03/06).
