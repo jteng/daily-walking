@@ -163,3 +163,24 @@ Reviewer: chinese-reviewer. Scope: ::zh body only. Scripture inside 「」 not t
 - 07 C7: applied (出于同一个词根, *charis* added in both languages).
 - 07 C8: applied, with no quote marks on the non-CUV Matt 11:19 reading.
 - New ::zh (06 scoop and 07 courtyard/ending) checked: no 两者/作为/对…来说, no stacked 的; non-CUV quotes are speech only; check_cuv_quotes flags only dialogue and proverbs.
+
+## Recheck
+
+I rechecked only the two 默想 sections after the application rewrite. The earlier should-fix items have been applied, the "this very chapter" device is gone from both, and 07 no longer uses 22:37.
+
+- `plans/books/luke/06.md` 默想：通顺可用（no should-fix）. The formula-scoop scene works well: 「用筷子把勺口刮得平平的」 sets up 「刮得平平的一勺」 against 「十足的升斗」. Keep 「累了吧？」, the line she has waited two years to hear.
+- `plans/books/luke/07.md` 默想：修改后可用（should-fix 1，consider 2）
+
+### should-fix
+
+**R1. 「那天晚上」时间指代不清**
+- 位置：07 默想第2段：「那天晚上，西门也是这样坐在自己桌边的。」
+- 问题：上文刚写陆弟兄主日散会，「那天晚上」会被读成陆弟兄那一天的晚上，好像西门也在场。
+- 建议改写：「法利赛人西门请耶稣吃饭那天，也是这样坐在自己的席上。」
+- EN: none if the English already names Simon's dinner. If it reads "That evening Simon…", change it to "Simon the Pharisee sat at his own table the same way the day he invited Jesus."
+
+### consider
+
+**R2.** 第3段「我要赞美的，就是他。」「我」出现得突然（前句已说清好消息），可以删去。EN: drop the matching sentence if present.
+
+**R3.** 末段「对欠债的人是白白的，对免债的那一位却不是。」缺主语，后半句太省。改为「这免债，对欠债的人是白白的，对免债的那一位却要付上代价。」EN: none (meaning unchanged).
