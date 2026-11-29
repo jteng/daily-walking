@@ -149,3 +149,38 @@ Both files run over the 32-35 KB target (10: 35.8 KB; 11: 36.6 KB). The should-f
 
 - 10: the two-commandment frame (Samaritan = neighbor-love, Mary = love of God beginning with hearing); the Trinitarian note on 10:21-22; the 2 Kgs 4:29 parallel for "greet no one"; Lev 19:18 / 19:34 on the scope of "neighbor"; 16:15 for "justify himself"; the "question turned around" (10:29 vs 10:36) as the exegetical centre; the three-view history of interpretation with the study's stated choice; the meditation's order (be a neighbor → confess → forgiven, Ps 130:3-4 → concrete step → Christ as echo, John 8:48); "whether he stops tomorrow is not the condition of his being loved"; the personal-safety line and the line for those once falsely accused.
 - 11: the CUV/ESV parity note on 11:2-4 and the reassurance that the longer lines are all in Matthew; "not a spell but a pattern"; forgiving others as the mark, not the price, of forgiveness; the measured treatment of present imperatives ("many take"); the Bailey alternative on 11:8 with the shared "how much more"; Exod 8:19 / 31:18 for the finger of God (noting the CUV's 「神的能力」); "already / not yet" from 10:9 vs 11:20; Isa 49:24-25 behind the strong man; the meditation's refusal to make Jesus a stronger charm; Heb 2:14-15 on fear of death; grace before the step ("not to earn the Lord's protection but because she already has a Master"); honouring the mother without worship; no speculation on the father's state; the line for those who went back to the temple; the grief and depression care line; the ending on the stronger King (11:22; Col 2:15).
+
+## Applied (reviser)
+
+**10.md** (35.8 → 35.6 KB):
+- M1 applied (Calvin: curiosity, "half dead"/free will, reverence for the natural sense), zh and en.
+- S1 applied: Calvin / recent commentators as labels; Gal 3:13 closing replaces the Rom 8:3-4 sentence.
+- S2 applied (priest's "going down" now one view among others).
+- S3 applied: chiefs of Ephraim, northern kingdom, capital Samaria (2 Chr 28:12, 15); zh prose spells 撒玛利亚 per the brief.
+- S4 applied (Blomberg: several points, limited allegory; Bailey goes further).
+- S5 applied: the parable stops short, the gospel goes on; no miscarriage of justice; the closing two sentences kept.
+- S6 applied (mainland China; Art. 184 vs evidence, witnesses and cameras).
+- C1 applied: EN "seventy-two" in the Shape list, the heading and 10:38-42 point 1; zh stays 七十.
+- C2 not applied: added length while the file was over target, and point 1 already gives both numbers.
+- C3, C4 (Isa 14:12 = king of Babylon, traditionally Satan), C5 (Ps 91:13 added) and C6 (Bailey named; zh gets dress and speech) applied.
+- C7 applied as 「（7:13，和合本译作怜悯）」, without quote marks.
+- C8 applied, both parts.
+- Cuts 1-8 applied: in cut 8 the house greeting was dropped and 2 Kgs 4:29 kept as a reference.
+- Extra cuts for length: priest/Levite closing line, 10:17-24 要点, 11:21-22 forward pointer.
+
+**11.md** (36.6 → 35.7 KB):
+- M1 applied: Mark 3:27 with the plunder; Luke adds the armor and the spoil; ESV wording fixed.
+- S1 applied (symmetric labels).
+- S2 applied with option A: she gathers up the plastic bags instead of folding the paper money. This is cleaner than adding to her confession and saves length.
+- S3 applied (future 「也要」 / "will be").
+- C1 applied (Bailey named in point 1; 「贝利又认为」 in point 2).
+- C2 applied ("many take the two as the same reality").
+- C3 applied (quote marks dropped from 财物).
+- C4 applied (traditional order; b. Baba Bathra 14b).
+- C5 applied in the exposition only.
+- C6 applied (七月半 / "Ghost Festival, in the middle of the seventh lunar month").
+- C7 applied (1 Cor 10:20-21; Exod 20:3 with 20:12).
+- C8 applied (Col 2:15 by reference in point 4).
+- Cuts 1-7 applied: in cut 4 the Solomon/Jonah point was merged into point 1; in cut 5 the best seats were folded into the tithe bullet.
+- Extra trims: 11:1-4 and 11:29-36 要点 tails; the meditation's closing "took the captives for himself" clause, which the next sentence repeats.
+- Checks: check_cuv_quotes flags only meditation dialogue in both files; build and 37 tests pass; books.json restored.
