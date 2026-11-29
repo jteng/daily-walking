@@ -128,3 +128,54 @@ Two Opus drafters per batch, two chapters each (batch 6: one takes 20-21, the ot
 | 6 | 20-24 | 20, 21 | 22, 23, 24 |
 
 Per batch: draft → theology → (application ∥ Chinese) → revise → re-review if large → book-publisher (quote check, build in a temporary worktree of HEAD without unreviewed drafts, tests, log rows, commit). After the batch is published, add to section 5 any new names, verses and endings actually used, and add a short "After Luke NN-MM" line to the resume notes for WORKFLOW at release.
+
+
+## Book-wide ::zh name forms (from the Chinese review of 00-01; use these)
+
+各章第一次出现写全名，之后可只写姓。保留简介里已定的写法，补充如下：
+
+| English | ::zh | 备注 |
+|---|---|---|
+| Darrell Bock | 达雷尔·博克 / 博克 | 与希伯来书08一致 |
+| I. Howard Marshall | 霍华德·马歇尔 / 马歇尔 | 已用 |
+| Joel B. Green | 乔尔·格林 | 每次都带名，因已有迈克尔·格林、吉恩·格林 |
+| Joseph Fitzmyer | 约瑟夫·费茨迈尔 / 费茨迈尔 | 第二次起写「费茨迈尔」，避免与约瑟夫（史家）混淆 |
+| Josephus | 犹太史家约瑟夫 | 路加书卷中不单写「约瑟夫」 |
+| Richard Bauckham | 理查德·包衡 / 包衡 | 每章第一次写全名 |
+| Loveday Alexander | 洛夫迪·亚历山大 | 每次带名，因有亚历山大抄本、亚历山大城 |
+| Henry J. Cadbury | 亨利·卡德伯里 | |
+| E. Earle Ellis | 厄尔·埃利斯 | 歌罗西书04只写埃利斯，相容 |
+| W. K. Hobart | 威廉·霍巴特 | 00现写「霍巴特」，可补名 |
+| Adolf von Harnack | 阿道夫·冯·哈纳克 | 与他卷一致 |
+| John A. T. Robinson | 约翰·罗宾逊 | 与他卷一致 |
+| Andrew Gregory | 安德鲁·格雷戈里 | |
+| C. Kavin Rowe | 卡文·罗威 | |
+| Robert Stein | 罗伯特·斯坦 | |
+| Austin Farrer | 奥斯丁·法勒 | |
+| Michael Goulder | 迈克尔·戈尔德（建议） | 00现写「古尔德」，与同句「古德卡」音形太近，建议改；假说名随之作「法勒－戈尔德假说」 |
+| Mark Goodacre | 马克·古德卡 | 简介已定 |
+| J. J. Griesbach | 格里斯巴赫 | |
+| William Farmer | 威廉·法默 | |
+| John Nolland | 约翰·诺兰 | |
+| Kenneth Bailey | 肯尼斯·贝利 | |
+| Bruce Metzger | 布鲁斯·麦慈格 | 已用 |
+| Craig Blomberg | 克雷格·布鲁姆伯格 | |
+| J. Gresham Machen | 格雷舍姆·梅钦 | 已用 |
+| Rudolf Bultmann | 鲁道夫·布尔特曼 | |
+| Raymond Brown | 雷蒙德·布朗 | 已用 |
+| N. T. Wright | 汤姆·赖特 | 已用 |
+| D. A. Carson | 卡森 | 已用 |
+| Klyne Snodgrass | 克莱恩·斯诺德格拉斯 | 16章 |
+| J. Duncan M. Derrett | 德里特 | 16章 |
+| R. T. France | 法兰士 | 21章；华人教会常见译名 |
+| John Walvoord | 约翰·沃尔沃德 | 已用 |
+| Bart Ehrman | 巴特·埃尔曼 | 22章 |
+| John Wenham | 约翰·温汉 | 24章 |
+| Michael Licona | 迈克尔·利科纳 | 24章 |
+| Adolf Jülicher | 阿道夫·于利歇尔 | 10章 |
+| Clark Pinnock | 克拉克·平诺克 | 13章 |
+| Ronald Nash | 罗纳德·纳什 | 13章 |
+| Tim Keller | 提摩太·凯勒 | 已用 |
+| Mishnah | 《密西拿》，篇名写《密西拿·某某篇》 | 与提前、提后一致（01现作《米示拿》） |
+
+术语：《尊主颂》（*Magnificat*）、《颂主曲》（*Benedictus*），全书统一；Luke-Acts 写「路加－使徒行传」，不加英文；「对观福音」「对观问题」「两源说」保留；Catholic doctrine 写「无染原罪」。
