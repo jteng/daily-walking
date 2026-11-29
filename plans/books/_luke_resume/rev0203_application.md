@@ -115,3 +115,16 @@ Retired frames: none found in either file. 02's side-door scene does not become 
 
 - 02: should-fix 0, consider 2. Verdict: lands well.
 - 03: should-fix 0, consider 7. Verdict: lands well.
+
+## Applied (reviser)
+
+- 03 C1+C4: applied together with C4's opening (「他今天能走的一步，并不复杂，却不容易：先在神面前说实话……」 / "The step open to him today..."); this also clears the Chinese reviewer's S10.
+- 03 C2: applied as suggested, after 「……哪怕回老家没那么体面。」 in both languages.
+- 03 C3: applied; the pulpit-reading device is gone, reworded as 「此刻他坐在板房里，主日听过的一句话总在心里打转：税吏问约翰「我们当做什么呢」。这话叫他很不舒服。」 to keep the timeline (the call was last Sunday) and one colon.
+- 03 C5: applied in both languages; the preceding zh sentence now also says 「我最熟悉」 to match the English "I".
+- 03 C6: applied (the second clause dropped, subject made 「税吏」 / "the tax collectors" because the sentence now follows the Lao Cao line).
+- 03 C7: applied, merged with the Chinese reviewer's C13 (「……不再欺压人，也乐意分给缺乏的人」 / "...and gladly share with those in need").
+- 03 Calvin-line note: applied (「叫人称义的只是信心，但叫人称义的信心不是孤单的」).
+- 02 C1: applied (5:24 in place of 1:77), plus the Chinese reviewer's one-line confession at the red light.
+- 02 C2: applied as suggested in both languages.
+- Cross-chapter notes (06, 07, 08-11): not applied, outside 02-03 by instruction.

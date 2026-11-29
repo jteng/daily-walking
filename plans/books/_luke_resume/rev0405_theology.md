@@ -128,3 +128,32 @@ This also keeps 「西门还不是门徒」 / "Simon was not yet a disciple" fro
 - 05: Peter's confession and Isa 6:5. "Their theology was right: only God can forgive sins", with the visible healing proving the invisible authority, which is a clear implicit claim to deity. The touch that cleanses rather than defiles. Luke's added 「悔改」 handled well: the table is a call, not approval. The bridegroom as divine Old Testament imagery. Fasting that "does not buy grace". The meditation's even-handed picture of both "sides" at the table, 1 Cor 6:11, and the refusal to make the job the ticket to grace.
 
 Verdict: 04 ready after must-fix items; 05 ready (no must-fix; apply should-fix S1-S4 before the application review).
+
+## Applied (reviser)
+
+- 04 M1: applied (zh/en) — Gen 3:6 now has the woman see and take and give to her husband; meditation now reads 「吃了不该吃的」 / "ate what he should not eat".
+- 04 S1: applied (zh/en) — the conditional assumes the premise; "since" called an overtranslation.
+- 04 S2: applied (zh/en) — three readings with symmetric labels (spiritual and both-and added); Yoder title given with the English and the year.
+- 04 S3: applied (zh/en) — a step for a card already lent (take it back, report it to the bank and police, not to buy God's welcome).
+- 04 S4: applied (zh/en) — the gospel-ground sentence moved to the end of para 2; para 3 opens with 「所以」 / "So".
+- 04 C1: applied — "purposed that his Son be tested" (Deut 8:2).
+- 04 C2: applied in zh (「像人子的」「被领到亘古常在者面前，得了权柄、荣耀、国度」); en unchanged as advised.
+- 04 C3: applied — 「他的路要通到耶路撒冷（13:33）」.
+- 04 C4 and the 11Q13 note: applied (LXX Lev 25:10 *aphesis*; 11Q13 quotes Lev 25:13 and draws on Isa 61:1-2). Lev 25:13 is written out in full, because a bare (25:13) was read as Luke 25:13 and failed the reference tests.
+- 04 C5: applied — 4:14-15 and Matt 4:13 added to the earlier-visit view.
+- 04 C6: applied — P75, Sinaiticus, Vaticanus; Metzger on copyists changing the reading to "Galilee".
+- 04 C7: applied (en) — "every word that comes from the mouth of God" in both places.
+- 04 C8: applied (zh/en) — local emergency line added; helpline kept generic; no 12356 number printed.
+- 04 size trims (both languages, kept under ~35 KB): dropped the sunset point (4:40), 22:28, the 4:20 posture note, the 1:3 parenthesis, John 4:34, the Acts preview, the 3:22 clause in the chapter outline, and the closing sentence of the Jerusalem paragraph. Matthew's then/again sentence was condensed.
+- 05 S1: applied (zh/en) — reviewer's wording verbatim; also covers C7 (the Macau claim was removed).
+- 05 S2: applied (zh/en) — 5:24 forgiveness and his life given added at the end.
+- 05 S3: applied (zh/en) — Jesus' own first hint (Simeon 2:34-35), Isa 53:8 echo; "by force" dropped from en so zh/en match.
+- 05 S4: applied (zh/en) — Mark 1:16-20 / Matt 4:18-22 and 4:38 / John 1:40-42 added to point 5; heading now names Mark too.
+- 05 C1: applied — "many" conservative scholars.
+- 05 C2: applied — 「认识还有限」 / "understanding still limited", summary line matched.
+- 05 C3: applied — zh notes the CUV 「私下议论」 and the shared root; en says "a compound of the same verb".
+- 05 C4: applied — 「所亲爱的医生」 / "the beloved physician".
+- 05 C5: applied (en list now 5:11, 28; 14:33; 18:22; compare 18:28); zh list left as is, which the reviewer said works in Chinese.
+- 05 C6: applied — 「背景在」 / "draws on".
+- 05 also: 「一连四次」 / "four objections" corrected to three (only three are listed once the ch. 6 sentence was removed). Size trims: the roof-tiles note (Mark 2:4) and the ch. 6 Sabbath sentence.
+- Checks: check_cuv_quotes flags only meditation dialogue (not Scripture); build OK; pytest 37 passed; books.json restored. Sizes: 04 35,420 B; 05 35,429 B.

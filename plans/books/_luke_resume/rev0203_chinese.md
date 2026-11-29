@@ -147,3 +147,14 @@ Reviewer: chinese-reviewer. Scope: ::zh body only. Text inside Scripture quotati
 - 03「悔改不是离开世界去修道」；「果子不是赦罪的价钱，却是悔改真实的证据」；「约翰的伟大，正在于他知道自己不是中心」。
 - 03「父说话，子在祷告，圣灵降下：三位一体的神在约旦河边同时显明」；「亚当被称为神的儿子，不是说他和耶稣一样有神性」区分清楚。
 - 03 默想：腊月、板房、十八个同县工人、「回老家过年总得像个样子」「上头拖我，我只好拖下面」，面子与人情写得真实；保护被欠薪者去劳动监察、法律援助的一句很好；末段「有一身债、一肚子借口的人」「那位无罪的，早已走进约旦河，排在像他这样的人中间」，以基督收尾，有福音的力度。
+
+## Applied (reviser)
+
+- S1-S5 (02): all applied as suggested; S2 English now names YHWH ("the LORD").
+- S6-S9 (03): all applied as suggested; S9 English changed to "the price of that pardon was paid".
+- S10 (03): applied via the application reviewer's C4 wording 「他今天能走的一步，并不复杂，却不容易：」 (no 对他来说), English matched.
+- S11 (03): applied, reworded 「拿工人的血汗钱去买回乡的面子，不能用行规来推脱；在神面前，这就是罪。」 so that 「这一行」 is not used three times in one paragraph (the new confession step already quotes 「这一行谁不是这样」); English matched.
+- C1-C10 (02): all applied as suggested; C2 and C4 English adjusted to match; C8 English applied; C10 English now "one person, fully God and fully man".
+- C11 (02): applied both parts (「这样的神，值得我们赞美」 and the red-light confession, English added), alongside the application reviewer's 5:24 change.
+- C12-C22 (03): all applied; C13 merged with the application reviewer's C7; C16 adoptionism gloss added in both languages; C20 applied as the application reviewer's C6; C14 English left as "only a clause" (already natural).
+- New ::zh (C3 scene, C5 question, confession step, idol line) checked against the guidance: no 对…来说, no 它, one colon per sentence; the two confession phrases in 「」 are the character's own words (prayer), flagged by check_cuv_quotes as non-CUV as expected.
