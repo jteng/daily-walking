@@ -253,3 +253,18 @@
 - 11-c1, c2 (with en), c3, c4 (Hebrew and LXX both "finger"; en added), c5 (with en "some ... So many"; paragraph split), c6, c7, c8, c9 (上香; en "light incense"), c10: applied.
 - 11-c11: applied in merged form with the application S2 sentence (tell her about this stronger Lord when she is ready; pray until then).
 - New ::zh wording checked against the guidance (no 对…来说, no 它 chains, quote marks only on CUV words or dialogue); meditation paragraph 4 split in two for length.
+
+---
+
+## Recheck（11 章默想修订稿）
+
+结论：`/home/user/daily-walking/plans/books/luke/11.md` 默想：修改后可用（should-fix 1 条，改完即可）。
+
+修订后的默想读来自然。新加的几处写得好，应当保留：「不必挑日子，也不必有什么仪式：它本来就没有护住过她」，正好针对择日、仪式的民间习惯；认罪改成「承认自己曾把一部分的倚靠放在那个符上」，说得清楚了；「两个人一起为他流泪」和「今晚她不必和妈妈争辩」，处理哀伤很有分寸；结尾「她属于他，不是因为她今晚够勇敢，而是因为他比壮士更壮」有力。
+
+### R-1 「这些话，还有这位更壮的主，……她可以慢慢地讲给她听」
+- **级别：** should-fix
+- **位置：** 11.md，默想第 5 段：「这些话，还有这位更壮的主，等妈妈愿意听的时候，她可以慢慢地讲给她听；在那以前，她可以为妈妈祷告。」
+- **问题：** 「讲……主给她听」搭配不当（话可以讲，主要介绍）；句首把两个宾语提前，读来像英文语序；「她……她」也要停下来分谁是谁。
+- **建议改写：** 「等妈妈愿意听的时候，她可以慢慢地把这些话告诉妈妈，也把这位更壮的主介绍给她；在那以前，她可以为妈妈祷告。」
+- English: no change in meaning.
