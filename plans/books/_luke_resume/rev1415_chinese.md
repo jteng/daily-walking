@@ -116,3 +116,16 @@
 - 15章「小儿子要的是父亲的东西，不是父亲」，以及大儿子「其实想要的是同一样东西」，句子简洁，罪说得清楚。
 - 15章对哈纳克的回应条理分明；凯勒「真正的长子」一段把十字架带了进来。
 - 15章默想：县城金店、「红着脸替她挑的」、「阿姨笑得直拍腿」、「像一位很有修养的长辈，不会把她赶出门，却也不会因为她而高兴」，最后一句准确说中了许多华人信徒对神的误解。产后抑郁的提醒（「这不是信心软弱，而是需要帮助」）对华人教会很有必要。
+
+## Applied (reviser)
+- 14-1: superseded by application 14-C1's rewrite of the same sentence (two clauses split, single 这不是 clause).
+- 14-2, 14-3, 14-4, 14-5: applied as suggested; en aligned ("very strength of Jesus' word", split Bock sentence, "only respectable guests", "no longer need to justify myself over that day").
+- 15-1, 15-2, 15-3, 15-4: applied as suggested; en aligned for 15-1 and 15-2.
+- 15-5: applied in the application 15-S1 form (需要认罪, 向丈夫说对不起, 抱抱女儿说妈妈错了); the "next Sunday" return was removed by 15-S1, so not added.
+- Consider 1-7 (14章): all applied (因安息日治病; removed *a son or an ox*, 不论哪一种读法; 套在第一世纪; Augustine sentence split + 罗马将领博尼法斯 / "the Roman general"; 拈香祭祖 + "ancestral rites"; 德国牧师潘霍华 and 神为这恩典付上; 自闭症（孤独症） first, then 自闭症).
+- Consider 8 (预尝): not changed; 预尝 is the standard theological term for foretaste, 预演 would weaken it.
+- Consider 9-13 (15章): applied (浪子的比喻 / "prodigal son"; unfinished-ending wording; 失丧的人也可能就在神的家里 + en; heading 寻找的妇人 / "The seeking woman" with 1:5-38; 避免直接提神的名).
+- Consider 14: Sirach sentence restructured and 读进 → 套在; written 第三十三章19至23节 (a bare 33:19 broke test_zh_references_exist); 父母在不分家 half-sentence not added (length; file already ~36.8 KB).
+- Consider 15: applied (对罪不在乎…担当罪的代价 + en); Keller's book now 「在他论这个比喻的书里（2008）」 since the Chinese title could not be verified; en keeps *The Prodigal God*.
+- Consider 16: both applied (那摆在他前面的喜乐 / "the joy set before him"; 不只是被勉强容忍).
+- Checks: check_cuv_quotes lists only character dialogue; build and all 37 tests pass; books.json restored. Sizes 14.md 36.6 KB, 15.md 36.8 KB (sink-trap detail cut from 15's meditation to save space).

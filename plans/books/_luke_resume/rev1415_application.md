@@ -89,3 +89,12 @@ en: If you are like that coin, lost inside God's own house: a believer for years
 - 深读 15:8-10 §5 keeps the weight on the God who seeks ("all the coin did was be found") while still affirming real turning.
 - The adoration ending rests on Christ, not on a task: Heb 12:2 is used for the joy set before him, which is a fresh angle (other books cite 12:2 for "endured the cross"), and the joy in heaven is "his own".
 - The elder brother is left open, and the Keller "true elder brother" point keeps Christ's cost at the centre without closing the story.
+
+## Applied (reviser)
+- 14-S1: applied (new ending on 17:25, "rejected Lord"; Heb 13:12 removed), zh and en.
+- 14-S2: applied via the S1 rewrite ("wounded family that has not come back for eight months").
+- 14-C1: applied as suggested (zh and en); it supersedes Chinese 14-1 on the same sentence.
+- 15-S1: applied (church return dropped; confession kept, "opening herself to a God who rejoices"); Chinese 15-5 merged in (需要, apology to the daughter).
+- 15-S2: applied as suggested, zh and en.
+- 15-C1: applied ("lost inside God's own house… sank slowly into the dark"), merged with Chinese consider 16b (不只是被勉强容忍).
+- Newly written meditation text: 14's final paragraph (last four sentences) and 15's paragraph 5 (confession, coin sentence, postnatal line) follow the reviewers' wording; Chinese recheck of those two passages is advised.
