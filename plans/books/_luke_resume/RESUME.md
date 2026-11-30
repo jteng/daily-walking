@@ -66,3 +66,4 @@ Only `plans/books/luke/book.json` exists so far. The build already runs with it 
 - Batch 2 (04-07): COMPLETE and published (224cc95, Luke = 8 entries). 08-09 in theology review; 10-11, 12-13 drafting.
 - 2026-11-29 19:20 UTC: limit pause; resumed 08-09 reviser and 10-11, 12-13, 14-15 drafters.
 - 2026-11-30 10:40 UTC: limit pause; resumed 14-15 theology review, 10-11 Chinese review, 16-17 drafter. 10-11 application report done.
+- Batches 3+4a (08-13): COMPLETE and published (f05b702, Luke = 14 entries). 14-15 in app+Chinese review; 16-17 drafting; 18-24 not started.
