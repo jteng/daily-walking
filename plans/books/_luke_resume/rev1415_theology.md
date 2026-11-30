@@ -168,3 +168,29 @@ These reach about 35.2 KB.
 - 15: one parable in three parts (singular 15:3); Ezek 34:16 as background; both readings of the "ninety-nine righteous"; the open ending kept open; the four-point rebuttal of Harnack; the father who comes out to both sons; Bailey hedged in most places; the meditation's postnatal-depression care line, Zeph 3:17, and the 15:10 / Heb 12:2 ending as briefed.
 
 Verdict: 14.md ready after must-fix items; 15.md ready after must-fix items.
+
+## Applied (reviser)
+
+- 14-M1: applied (last of the Sabbath healings, third to provoke dispute; 4:31-39 added), zh+en.
+- 14-M2: applied (Augustine's appeal to the magistrate named as misuse; 2 Cor 5:20 CUV/ESV verbatim).
+- 14-S1: applied (hisser likened to 14:7 guests and 14:12 host, not the excuse-makers).
+- 14-S2: applied (2:7 and 22:19 ending replaced by Heb 13:12 / "Still there is room" ending for Lele).
+- 14-S3: applied (Bailey hedged as "suggests"; Gen 19:3 and Luke 24:29 added, CUV/ESV verbatim).
+- 14-C1: applied (Alexandrinus and later majority added; judgment attributed to the committee).
+- 14-C2: applied ("as in 6:9").
+- 14-C3: applied (1QSa 2:3-9 named).
+- 14-C4: applied (settings differ clause).
+- 14-C5: applied ("foretaste of the Lord's feast").
+- 14-C6: applied ("to help him, not to send him away"; mother's own exhaustion and doctor).
+- 14-C7: applied ("atones for us").
+- 14-C8: applied (a) point 6 folded into 要点, (b), (c), (d); since additions outweighed the estimate, also cut: the meditation's repeated "not to fill up seats" line, "list of 14:13" sentence, 18:14 cross-reference, condensed 14:7-14 point 2 and meditation para 4 opening, the 9:54-55 sentence (now covered by 2 Cor 5:20), and shortened the 14:31 ESV quotation. Result 36.2 KB (in line with other Luke chapters).
+- 15-M1: applied (no "Trinity"; 7.208 added).
+- 15-M2: applied (Son pays the cost; Rom 5:8 as the Father's love shown).
+- 15-S1: applied (Sinaiticus, Vaticanus, Bezae vs P75, Alexandrinus, majority; committee; "on the text most scholars adopt").
+- 15-S2: applied (apocryphal, second century BC); verse numbers written as 第三十三章（19至23节） / "chapter 33, verses 19–23" because a bare 33:19 is parsed as Luke and fails the reference test.
+- 15-C1: applied.
+- 15-C2: applied (shoes hedged; "no clear evidence").
+- 15-C3: applied (22:20 and 22:37 added, one clause each, CUV/ESV verbatim).
+- 15-C4: applied (15:12 「把产业分给他们」 / "divided his property between them" anchors the inheritance point).
+- 15-C5: applied (a), (b) (point 2 retitled 在家里失落 / "Lost inside the house"), (c). Result 36.2 KB; C3/C4 additions kept rather than cutting further substance.
+- Checks: check_cuv_quotes flags only meditation dialogue; build OK; tests 37 passed; plans/books.json restored.
