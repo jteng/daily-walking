@@ -84,3 +84,15 @@ Brief compliance: both open in the assigned scene with the assigned name (小褚
 
 - 10.md: should-fix 0, consider 3. Verdict: lands well.
 - 11.md: should-fix 2, consider 3. Verdict: lands well after should-fix items.
+
+## Applied (reviser)
+
+- 11 S1: applied (no-ceremony disposal, then the 11:2 prayer to the Father with 11:11/11:13 paraphrase); merged with Chinese 11-6 so the confession names part of her trust placed in the amulet.
+- 11 S2: applied both paragraphs (ache as well as chill; weeping together; no argument tonight; truth held by Ye and told when her mother is ready), zh and en; mother's question given as indirect speech, not in quote marks.
+- 11 C1: applied (她所敬拜的).
+- 11 C2: applied, zh and en.
+- 11 C3: no change to 11, as the report says; noted for 12-13.
+- 10 C1: applied to the 10:30-37 要点, zh and en.
+- 10 C2: applied, zh and en.
+- 10 C3: applied, zh and en.
+- Size: 11.md is now ~37 KB after small trims (Exod 8:19 aside in the meditation, Metzger clause, merged prayer/telling sentence); 10.md ~36 KB.

@@ -237,3 +237,19 @@
 
 - `/home/user/daily-walking/plans/books/luke/10.md`：修改后可用
 - `/home/user/daily-walking/plans/books/luke/11.md`：修改后可用
+
+## Applied (reviser)
+
+- 10-1: applied (呼应 / 使人想起; 0 回响 left).
+- 10-2: applied, zh and en (Kenneth Bailey first, Bailey after).
+- 10-3: applied (西奈抄本); 04 not touched (outside this task).
+- 10-4: applied, zh and en.
+- 10-5: applied (律法师, 反问), on the sentence after the application C2 rewrite.
+- 10-6: applied.
+- 10-7: applied, zh and en.
+- 10-c1 to c13: all applied; c4 with matching en change, c11 with en "tighter"; c9 merged with 10-1/10-2.
+- 11-1, 11-2, 11-3 (with en), 11-4, 11-5 (with en "whose?"): applied.
+- 11-6: applied inside the application S1 rewrite (confession now names part of her trust put in the amulet), zh and en.
+- 11-c1, c2 (with en), c3, c4 (Hebrew and LXX both "finger"; en added), c5 (with en "some ... So many"; paragraph split), c6, c7, c8, c9 (上香; en "light incense"), c10: applied.
+- 11-c11: applied in merged form with the application S2 sentence (tell her about this stronger Lord when she is ready; pray until then).
+- New ::zh wording checked against the guidance (no 对…来说, no 它 chains, quote marks only on CUV words or dialogue); meditation paragraph 4 split in two for length.
