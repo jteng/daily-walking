@@ -129,3 +129,11 @@
 - Consider 15: applied (对罪不在乎…担当罪的代价 + en); Keller's book now 「在他论这个比喻的书里（2008）」 since the Chinese title could not be verified; en keeps *The Prodigal God*.
 - Consider 16: both applied (那摆在他前面的喜乐 / "the joy set before him"; 不只是被勉强容忍).
 - Checks: check_cuv_quotes lists only character dialogue; build and all 37 tests pass; books.json restored. Sizes 14.md 36.6 KB, 15.md 36.8 KB (sink-trap detail cut from 15's meditation to save space).
+
+## Recheck（应用审阅改写后：14章默想结尾、15章默想第5段）
+
+两处改写都通顺，没有 should-fix。两个文件都是**通顺可用**。
+
+可选的 consider（不改也可以发布）：
+- 14.md 默想末段：「他被人推了出去」，被推出哪里没有说。可改为「他被人弃绝，推到城外」，与前一句的17:25和比喻里的「城外」相呼应。英文意思不变。
+- 15.md 默想第5段：「如果你也像那块钱，是在神自己的家里失落的，信主多年，没有走远，只是慢慢沉到了暗处；或者你在远方……你在神眼中也不只是被勉强容忍的人」，这一句偏长。可在分号处断开：「……只是慢慢沉到了暗处。也许你在远方，比她走得更远、更久。不论哪一种，你在神眼中都不只是被勉强容忍的人。」英文意思不变。另外，「向一位……的神敞开自己」略带翻译腔，可改为「她是来到一位因找着她而欢喜的神面前」。
