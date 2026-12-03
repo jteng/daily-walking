@@ -188,3 +188,20 @@ None.
 - 21: the widow passage keeps both readings and refuses to use the text to press the poor. 21:16 and 21:18 are reconciled through 12:4. The three Olivet readings are fair, and full preterism is marked as outside the creeds. Luke's separation of 21:20-24 from 21:25-28 is drawn out. Watchfulness is defined as prayer, not date-setting. The meditation lets grief be grief (Ezra 3:12) and then grounds forgiveness and repentance in Christ's bearing of sin, ending on 21:33.
 
 **Verdict:** 20.md ready (apply the two should-fix items); 21.md ready after must-fix items.
+
+## Applied (reviser)
+
+- 20-S1: applied in zh and en (hope wording, "knew them as" per C4).
+- 20-S2: applied in zh and en (Calvin's twofold government, 3.19.15; 4.20.1); in zh, quote marks dropped from 两种治理 and 转化观 (glosses, not CUV).
+- 20-C1: applied as a short parenthesis (Gen 2:18; Eph 5:32) in zh and en.
+- 20-C2: not applied: Letter 92 wording could not be checked against the text here, and the file is at its size limit.
+- 20-C3: applied (贡税，包括人头税 / tribute, including the poll tax).
+- 20-C4: applied in section 3 and in the meditation.
+- 20 size: to stay near 35 KB, cut three repeats (Sadducees' mistake in point 2, "no one second" in point 3, marriage's purpose in the meditation); content unchanged elsewhere.
+- 21-M1: applied in zh and en as given.
+- 21-S1: applied in zh and en as given.
+- 21-S2: applied in zh and en; 艾迪生·赖特 still needs adding to the brief's name table (reviser limited to 20/21) and Chinese-reviewer confirmation.
+- 21-S3: applied the Bock wording (his BECNT reading of 21:32 as the generation that sees the end signs is well known), but the page was not checked here; coordinator may fall back to 「一些学者这样读」 if unconfirmed.
+- 21-C1, C2, C3, C4, C5, C6: applied as given in zh and en.
+- 21-C7: applied the front-wall alternative (ties to the brick, removes any cross-removal echo) and added (参约2:19-21) / (see John 2:19–21) at the first "temple of his body"; the Chinese reviewer may revisit.
+- Checks: check_cuv_quotes now flags only meditation dialogue; build and 37 tests pass; books.json restored. Sizes: 20.md ~35.5 KB, 21.md ~35.5 KB.

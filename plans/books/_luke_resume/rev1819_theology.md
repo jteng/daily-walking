@@ -183,3 +183,40 @@ Every 「」 in ::zh and every "..." in ::en was checked by script against Chine
 - Language parity: the two bodies match closely in both files. Nothing substantive is present in one language and missing in the other.
 
 **Verdict: 18 ready after must-fix items; 19 ready after must-fix items.**
+
+## Applied (reviser)
+
+**18.md** (35.8 KB → 35.7 KB)
+- M1 applied (常燔祭 / daily burnt offering, Exod 29:38–42, atonement reading hedged as "many take"); meditation wording changed in zh and en; 要点 / The point now says 开恩可怜 / "be merciful" instead of "make atonement".
+- M2 applied: ESV Acts 5:4 "did it not remain your own?" (zh already correct CUV).
+- S1 applied: CCC 1989 moved to Trent ch. 7.
+- S2 applied: atoning sacrifice named as the ground in the 18:9-14 point.
+- S3 applied: "third of Luke's three main passion predictions".
+- S4 applied: forgiveness is not the same as restored trust over money.
+- C1 applied: Calvin's *Antidote* (1547) cited.
+- C2 applied: "later rabbinic writings (the Babylonian Talmud)".
+- C3 applied: "in the vicinity of" added as a further harmonizing view.
+- C4 applied: "many take" added to "the sinner".
+- C5 applied: "received by faith" / 藉着信领受 added at Rom 3:25.
+- Cuts 1-4 applied.
+- Extra: 「（18:26-27）」 changed to 「（路18:26-27）」 so it no longer inherits 太23:24.
+
+**19.md** (36.1 KB → 35.6 KB)
+- M1 applied: convicted thief vs confessing man (Lev 6:5; Num 5:6–7).
+- S1 applied: sentence on the master's real judgment (19:24) added to the meditation.
+- S2 applied: Xiao Xue goes to the pastor and hears the church; "so you won't make the same mistake" removed.
+- S3 applied: peace-in-heaven point hedged; the 13:35 sentence cut (cut 1).
+- S4 applied: Herzog title given with the English, covers Matt 25 and Luke 19; "some have applied" removed.
+- S5 applied: tomb identified as Joseph's own new tomb (Matt 27:60).
+- C1 applied: Blomberg dropped, Bock kept.
+- C2 applied: *Ant.* 17.13.1 cited; deposed AD 6.
+- C3 applied: 15上 / 15a.
+- C4 resolved by cut 3: Num 19:2 sentence removed.
+- C5 applied: Acts 21:20 added.
+- C6 applied: 首先是他的道 / "his word first of all".
+- C7 applied: 约主前4年 / around 4 BC.
+- Cuts 1-6 applied.
+
+**Checks**
+- check_cuv_quotes: only the meditation dialogue is flagged.
+- Build passed; 37 tests passed; plans/books.json restored.
