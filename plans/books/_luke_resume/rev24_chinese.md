@@ -96,3 +96,20 @@
 ## 文件结论
 
 - `/home/user/daily-walking/plans/books/luke/24.md`（::zh）：**修改后可用**
+
+## Applied (reviser)
+- should-fix 1: applied (split sentence; 「西方本未加插的经文」, without quote marks since not CUV); English restructured with the same sense.
+- should-fix 2: applied (Mark 16:7 vs 24:6 contrast, CUV/ESV verbatim) in both languages.
+- should-fix 3: applied; English unchanged.
+- should-fix 4: applied (split, 「那两个门徒」), English "the two disciples'" to match; opening now follows application C4.
+- should-fix 5: not applied as written: the paragraph was replaced by application S2, which moves confession to the Lord (four chapters in a row already end on confession to a family member); kept a firmer call: 「你今天就可以把它带到他面前」.
+- consider 1, 2, 3, 5, 6, 7, 8, 9, 10: applied (English adjusted for 6, 8, 10; 3 and the 编委会 wording Chinese only).
+- consider 4: superseded by application C5 (要点 rewritten).
+- consider 11: applied (主日崇拜 / 崇拜中).
+- consider 12: superseded by application C3 (ledger sentence rewritten 「为了退学费、还贷款，他们卖掉了房子」).
+- consider 13, 14: applied (Chinese only).
+- consider 15: superseded by application S1 (children count removed; Christ alone).
+- consider 16: 「没有因此不再和你同行」 removed with S2; 「这样求助，不是信心软弱」, 「如今他们才看见……还要大」, 「不再只是一个应许，而成了一群人敬拜中的欢喜」 applied, English matched.
+- Kept-list item 「张着口，声音却出不来」 was replaced per application C1 (echo of Revelation 15).
+- Size: Simeon/2:32 sentence and the duplicated angel quote in the overview were trimmed to keep near 37 KB.
+- Newly written meditation passages: only the reviewers' rewrites, checked against the Chinese guidance (fixed one doubled 可是).

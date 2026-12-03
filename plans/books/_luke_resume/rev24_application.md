@@ -87,3 +87,14 @@ The meditation follows its assignment: adoration shape, 罗弟兄 and his wife o
 - The ending: "nothing happened", then Luke's last scene, then the joy that is "no longer a promise but a people's worship". It is God-centered and joyful, it closes the whole Gospel, and it ends on Christ, not on a task.
 
 **plans/books/luke/24.md: lands well after should-fix items.**
+
+## Applied (reviser)
+- S1: applied as written (comfort now rests on the Friday of the cross and the living Christ, not the children count).
+- S2: applied as written (closing named as not his sin nor God's punishment; sin narrowed to using God's name against his wife and the year of complaining; bridge line removed); added one clause "you can bring it to him today" (Chinese review S5); English uses "neither was his to control" to avoid "hands".
+- C1: applied (sings along, catches himself working out the rent), with 崇拜 per Chinese review.
+- C2: applied (willow at the river bend replaces the bridge).
+- C3: applied (debt ledger trimmed to one sentence).
+- C4: applied (he heard them out, then asked).
+- C5: applied in both languages.
+- C6: applied in both languages.
+- Newly written meditation passages: yes, but only the reviewers' own rewrites (S1, S2, C1-C4, C6) plus small connective edits; no other new passage.
