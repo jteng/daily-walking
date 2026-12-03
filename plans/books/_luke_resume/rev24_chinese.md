@@ -113,3 +113,15 @@
 - Kept-list item 「张着口，声音却出不来」 was replaced per application C1 (echo of Revelation 15).
 - Size: Simeon/2:32 sentence and the duplicated angel quote in the overview were trimmed to keep near 37 KB.
 - Newly written meditation passages: only the reviewers' rewrites, checked against the Chinese guidance (fixed one doubled 可是).
+
+---
+
+## Recheck（只查默想，应用审阅改写之后）
+
+**结论：通顺可用。** should-fix 0 条。
+
+改写后的默想读起来自然，第一轮的五条 should-fix 都已解决：「必须」一段已拆成短句，「他们」也写明了是那两个门徒；认罪的呼召现在很清楚，指代也不再混乱。新写的几处很好，应当保留：「唱到一半，发现自己在心里算这个月的房租」；「他把自己的计划当成了神的应许」；「幼儿园关门，本身不是他的罪，也不是神的惩罚」；「不是每一次失败都是罪；是罪的地方，主已经为你预备了赦免」。
+
+可选的小改（consider，英文都不必改）：
+1. 「他拿神的名压住妻子的那句话」可以读成「压住了妻子说的那句话」，意思有歧义。可改为「他拿神的名压住妻子的那一句『神不会让它倒』」，或「他拿神的名压住妻子的劝告」。
+2. 「罗弟兄夫妇的盼望，可以不再压在一间幼儿园上」，「盼望压在」搭配不顺。可改为「罗弟兄夫妇的盼望，可以不再系在一间幼儿园上，而是放在这一位身上」。
