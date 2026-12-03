@@ -160,6 +160,7 @@ Per batch: draft → theology → (application ∥ Chinese) → revise → re-re
 | Kenneth Bailey | 肯尼斯·贝利 | |
 | John Howard Yoder | 约翰·尤达 | 04章 |
 | Joachim Jeremias | 约阿希姆·耶利米亚斯 | 08章 |
+| Colin H. Roberts | 科林·罗伯茨 | 17章 |
 | Gergesa (place) | 格革撒 | 08章 |
 | Bruce Metzger | 布鲁斯·麦慈格 | 已用 |
 | Craig Blomberg | 克雷格·布鲁姆伯格 | |

@@ -115,3 +115,20 @@
 
 - /home/user/daily-walking/plans/books/luke/16.md：修改后可用
 - /home/user/daily-walking/plans/books/luke/17.md：修改后可用
+
+## Applied (reviser)
+
+- 16-1 applied: Emmaus = 24:27 (CUV verbatim, no comma after 话), Jerusalem = 24:45, zh and en.
+- 16-2 applied: steward / rich man made explicit, zh and en.
+- 16-3 applied: 不肯听 / 不肯看 (en already "would not hear… or see").
+- 16-4, 16-5 (incl. 词根; en split too), 16-6 (en: "a Jewish way of avoiding God's name, meaning that God himself receives you"), 16-7 (en matched), 16-8 (《尊主颂》; en "Mary's song, the *Magnificat*"), 16-9 (en "the church father Tertullian"), 16-10, 16-11 applied.
+- 16-12 applied: relief explained (zh+en); the 「如果」 sentence rewritten as statement, merged with the application review's change (adds "连他想让神迹替自己开口的心思").
+- The praised prayer ending ("坐在我们父子中间") was removed by application should-fix 1; new ending checked for 的-stacking, translationese and quote marks.
+- 17-1 applied: guard against 佛在心中 / 心即理 added, zh and en (en: Buddhist saying and Wang Yangming).
+- 17-2 applied: English words removed from ::zh.
+- 17-3 applied (shortened to 「他们见了祭司，却没有回到医治他们的那一位面前」 since the preceding clause already says they went as told); notice sentence split; en matched.
+- 17-4 to 17-12 applied (17-5 en "If anyone"; 17-11 鹰/vultures moved to its own paragraph in both languages).
+- 17-13 applied (en already "then had to say goodbye").
+- 17-14: no change; the application review did not flag the 人情 angle as a repeat.
+- Name list: 科林·罗伯茨 not added to luke_brief.md (reviser was limited to editing 16.md and 17.md); flag for the next brief update.
+- The praised 17 ending ("那双为他走到耶路撒冷的脚前") was replaced per application should-fix 3; new wording checked.

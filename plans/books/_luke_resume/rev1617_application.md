@@ -140,3 +140,15 @@ en: At his feet, those who have not been healed can also give glory to God; the 
 - Luke 13, 14, 15 (and 17 before revision) all end with "on the road to Jerusalem" / 17:25. Chapters 18-24 should not end with the journey or 17:25.
 - An unbelieving relative plus a confession of silence: used in 13 and 16. Keep it out of 18-24.
 - The Emmaus scene (24:13-35) belongs to chapter 24; do not use it in endings before then.
+
+## Applied (reviser)
+
+- 1 [16] applied: prayer now ends on 16:31 as suggested (no Emmaus, 24:27 or "sitting between us"), zh+en.
+- 2 [16] applied: prayer confession now names pushing the words onto a miracle; body sentence replaced; the body's "silence" line also now adds "his wish for a miracle to speak in his place" (zh+en).
+- 3 [17] applied: ending replaced (no 17:25 or Jerusalem road); "not inside that barrier", Lev 13:46 「独居营外」 and 13:45 「不洁净了」 verified CUV; ESV wording "shall live alone" / "outside the camp".
+- 4 [16] applied: 16:1-9 point grounded in the promised "eternal dwellings".
+- 5 [16] applied: 18:14 clause added to the 16:14-18 point.
+- 6 [16] applied (zh dropped the second 却: 「玛门要人事奉它，从不为人舍命」).
+- 7 [17] applied: 17:5-10 point now ends "has given us himself".
+- 8 [17] applied: hope line for the bereaved added, zh+en.
+- Meditation passages newly written: the 16 closing-prayer ending, the 16 confession sentence and the 17 final paragraph (all from the suggested rewrites, lightly adjusted); no other new meditation text.
