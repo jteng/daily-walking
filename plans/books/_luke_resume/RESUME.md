@@ -75,3 +75,4 @@ Only `plans/books/luke/book.json` exists so far. The build already runs with it 
 - 18-19, 20-21: drafts lost with the old container (never committed); redrafting from scratch.
 - 22-24: not started.
 - 16-17: three reviews complete (Chinese recheck applied by coordinator). 14-17 ready to publish.
+- 14-17: COMPLETE and published (5274787, Luke = 18 entries).
