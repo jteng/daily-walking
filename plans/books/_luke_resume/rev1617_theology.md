@@ -150,3 +150,23 @@ Cut about 1.5-2 KB, in both languages:
 ## Note for the coordinator
 
 Correct `luke_brief.md` section 3 ("16" and "17") so later reviewers are not misled. Derrett holds the interest reading, Fitzmyer the commission reading, Bailey the generosity gamble; Marshall and Bock should not be listed under fraud. Walvoord reads "taken" in Matt 24:40-41 as judgment, not rapture.
+
+## Applied (reviser)
+
+**16.md** (36.2 → 35.6 KB)
+- M16-1 applied as given (Tertullian, *On the Soul* 7, corporeality and Hades), zh and en.
+- S16-1 applied: "fourth needs the least" + Derrett/Fitzmyer reply on 16:1; fraud bullet now 「他们指出」 / "They point out that".
+- S16-2 applied as given (Gen 2:24; Matt 19:4-8), zh and en.
+- S16-3 cuts 1-4 applied (CCC dropped, WCF 24.5-6 short form; Hades/Rev 20:13-14 moved to head of point 4 without 「还要注意」; healing-crusade sentences and the "need not wait for a miracle" sentence cut).
+- Extra cuts to reach ~35 KB: 3:19-20 Herod sentence, "24:44 fulfilled" sentence in 16:16 (24:44 stays in point 5), dogs sentence, John 12:10 sentence in meditation, shorter "this chapter discusses" line.
+- C16-1 applied (呼应 / "echoes"). C16-2 applied (暗示 / "suggest"). C16-3 applied (16:25 real comfort and anguish). C16-5 applied (en: "ridiculed" here, "scoffed" at 23:35). C16-6 applied (同一个字根 / "word family"). C16-7 applied (Calvin written 1534, published 1542; school of Hillel in both languages).
+- C16-4 not applied: could not verify Fitzmyer's translation with the tools at hand; kept 「也有学者」.
+
+**17.md** (35.3 → 35.8 KB)
+- M17-1 applied: three bullets (judgment with Walvoord as 约翰·华尔伏; salvation with John 14:3, Matt 24:31, different verb in Matt 24:39; popular rapture), 「几种读法都同意」 / "All these readings agree". Walvoord sentence lightly smoothed in zh (no parenthesis). Name-form clash with 1thessalonians/04 (约翰·沃尔沃德) left for the Chinese reviewer.
+- M17-2 applied as given. M17-3 applied as given.
+- S17-1 applied (P75, Sinaiticus, Vaticanus; Bezae; Metzger's assimilation). S17-2 covered by M17-1 ("like Noah and Lot" dropped).
+- Cuts to offset additions: double blank line, shorter "this chapter discusses" line, mustard-tree and mustard-seed restatement sentences, helpers sentence in meditation shortened, "He was a foreigner…" sentence (made in deep reading) cut.
+- C17-1 applied (*On Prayer* 25.1). C17-2 applied (主耶稣却甘心来服事我们 / "the Lord Jesus freely came to serve us"; 22:27 not repeated since cited in the previous sentence). C17-3 applied. C17-4 applied (最重的画面之一). C17-5 applied (再一次 / "again").
+
+Checks: check_cuv_quotes on both files flags only meditation dialogue and 家丑不可外扬; build ok; pytest 37 passed; plans/books.json restored.
