@@ -193,3 +193,33 @@ The fixes add about 900 bytes, so cut about 3,900:
 - 23: the three political charges, the three verdicts of innocence and the Acts parallels. The Barabbas "picture, not doctrine" caution. The three cries of "save yourself" linked to 4:3, 9. "They know not" not meaning innocence (Acts 3:17). The 23:43 discussion with Phil 1:23 and the pointer to chapter 16. *Dikaios* given as both "righteous" and "innocent". The Gospels' choices of last words shown as complementary. In the meditation, Article 1161 is accurate, the money is separated from the debt owed to God, the abuse and police lines are present, and it ends on the Righteous One.
 
 Verdict: 22 ready after must-fix items; 23 ready after must-fix items.
+
+## Applied (reviser)
+
+22.md (36,753 → 35,634 bytes):
+- 22-M1: applied (22:28 now verbatim CUV; en unchanged).
+- 22-S1: applied zh/en as given (1 Cor 6:7 quoted verbatim, Matt 18:15-17 first, lawyer for rights, freedom to let the claim go).
+- 22-S2: applied; literal bullet reworded and the *Unam Sanctam* clause dropped entirely (length cut 2), not moved.
+- 22-S3: applied (both harmonizations, Mark 15:1).
+- 22-S4: applied; Nolland removed (not checked), Brown and Bock kept as "lean toward Luke", "other commentators" for the balanced view.
+- 22-S5: applied, with the preceding sentence trimmed as suggested; second 那一晚 dropped to avoid repetition.
+- 22-C1: applied ("strikes again in person").
+- 22-C2: not applied; added then removed for length, as the report allows.
+- 22-C3: applied (NA28 / Nestle-Aland 28); optional corrector note not added (length).
+- 22-C4: "(so Metzger)" / 据布鲁斯·麦慈格说 applied; optional Ehrman sentence not added (length).
+- 22-C5, C6, C7, C8: applied.
+- Length: cuts 1-6 and 8 applied (7 superseded by C8); also dropped the Exod 12:6 sentence, the two-cups scribal explanation, Prov 27:6, the Heb 5:7 line and the "farewell words at table" sentence.
+
+23.md (38,045 → 36,189 bytes):
+- 23-M1: applied (Luke refs first, Mark 14:30 explained; "earliest manuscripts have little or no punctuation").
+- 23-S1: applied; zh gives the P75/ℵ/B reading without quote marks (not CUV wording).
+- 23-S2, S3, S4: applied.
+- 23-C1: applied (a) Chinese Creed versions omit the line, (b) 23:43, 46 cited by Reformed writers (zh 本章43节和46节), (c) Catechism 632-637 "freed the just"; each tradition cut to one clause, 1 Peter 3 pointer.
+- 23-C2: applied (Bezae after v. 19).
+- 23-C3: not applied (current hedge sufficient; length); Rufus point shortened instead.
+- 23-C4: applied (林后12:4 / 2 Cor 12:3-4, since ESV has "paradise" in 12:3; Rev 2:7 quote dropped).
+- 23-C5: applied in the simple form 「把父亲交给神」 / "leave his father with God" (avoids reusing chapter 13's Gen 18:25 frame).
+- 23-C6, C7 (both places), C8: applied.
+- 23-C9: covered by C1(a).
+- Length: cuts 1-9 applied; also dropped the 23:25 and Acts 3:14 quotes in the Barabbas point, the 23:38 inscription sentence, Libya, "still thinking of others", the outline's save-yourself clause and spices, and shortened the Heb 10:19-20 quote. Still about 1 KB over 35 KB; further cuts would reach material the report lists as "sound, keep".
+- Checks: check_cuv_quotes flags only dialogue, proverbs and Creed wording; build and pytest (37 passed) clean; books.json restored.
