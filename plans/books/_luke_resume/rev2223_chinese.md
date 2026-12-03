@@ -186,3 +186,15 @@
 - 23-13: applied 「别人的决定加在他身上」; for the sin clause, merged with application 23-C3 as 「瞒着家人借债，把一家人拖了进去」, leaving out 「欠人不还」 (he died suddenly, so unpaid debts are not themselves his sin).
 - No new meditation passage was written. New ::zh wording (22-A1 paragraph, 23-C1 and C2 clauses) was checked against the Chinese guidance.
 - To keep the files near 36 KB, two repeated sentences in 23 were trimmed (23:1-25 point 2's restated conclusion, and 「连行刑的人都知道……」).
+
+---
+
+## Recheck（只复查两篇默想，已合并中文审阅和应用审阅的修改）
+
+结论：`luke/22.md` **通顺可用**；`luke/23.md` **通顺可用**。没有 should-fix。
+
+上一轮的修改都已改好：「主的桌子」、律师和私下找对方的先后次序、祷告里的步骤、坟前的话（「不是去祭拜……把审判父亲的事交还给神」）、父亲的罪说得具体、海外读者的法律提醒、「咽下最后一口气」。新加的段落读起来自然，没有翻译腔。
+
+另有两处可以顺一顺的小地方（consider，不改也可以）：
+- 22章新段：「把这笔账从自己手里交出去，不再在心里向他追讨，交给那位说……的主」，「交出去」和「交给」重复。可改为：「把这笔账从自己手里放下，不再在心里向他追讨，交给那位说「伸冤在我，我必报应」的主（罗12:19）。」（英文不用改。）
+- 23章：「交出去的那三千块，就可以出于诚信和感恩，不再是赎价」，主语是钱，跟「出于」搭配不顺。可改为：「那三千块就可以是出于诚信和感恩交出去的，不再是赎价。」（英文不用改。）

@@ -80,3 +80,4 @@ Only `plans/books/luke/book.json` exists so far. The build already runs with it 
 - 20-21: three reviews complete.
 - 18-19: three reviews complete. Publishing 18-21.
 - 24: three reviews complete (Chinese recheck clean).
+- 22-24: three reviews complete. ALL LUKE CHAPTERS COMPLETE. Next: publish 22-24, release, PR.
