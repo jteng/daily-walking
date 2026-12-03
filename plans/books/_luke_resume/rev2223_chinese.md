@@ -167,3 +167,22 @@
 - 23章说明许多华人教会通用的《使徒信经》没有「降在阴间」，照顾到华人教会的实际情况。
 - 23章默想：「父债子还」、追悼会以后堵门的债主、代驾到凌晨、「他自己把生意做砸了，一走了之，我这辈子就搭进去了」，真实而不煽情。「邵弟兄每个月能还三千块；这一笔，他一分也还不上。在那棵木头上，有一位替他还了。」把罪当作债来讲，代赎讲得清楚，是全章最有力量的一句，务必保留。
 - 23章安全提醒（暴力催收要报警；虐待和控制不是该默默背着的十字架）写得自然，没有打断叙事。
+
+## Applied (reviser)
+
+- 22-1 主桌: applied inside the application reviewer's rewrite of that paragraph (22-C2).
+- 22-2: applied (zh 可是/因此; en "Yet Paul…"), together with application 22-C4.
+- 22-3: applied (这两节; 要点 rewritten).
+- 22-4, 5, 6, 7, 8, 10, 11, 12: applied as suggested. In 22-4 the English list was also put in brackets.
+- 22-9: applied (奈斯特尔－阿兰德版第28版).
+- 22 prayer note: applied in the application reviewer's fuller form (face to face, elders, then the law if need be).
+- 22 "keep" note on the prayer ending 「你没有把我请出去……」: replaced, because application 22-C1 retired the "kept at the table" ending.
+- 23-1: applied in both languages (Matthew and Mark do not record "Father, into your hands…").
+- 23-2: applied in both languages (not to offer rites; give the judging of the father to God), so the line is not prayer for the dead.
+- 23-3: applied (also 「西奈抄本原来的抄写者所抄的经文」 for parallelism).
+- 23-4: applied, shortened to 「这句开头从来没有带上「今日」」 to avoid quote marks on non-CUV wording; English unchanged.
+- 23-5, 6, 7, 8, 9, 10, 11, 14: applied. Matching English changes for 7 ("in both natures"), 8 (WLC Q50 wording), 11 and 14.
+- 23-12: applied (有情有义 and the law-differs note); the note does not repeat "consult a lawyer", which follows in the same paragraph.
+- 23-13: applied 「别人的决定加在他身上」; for the sin clause, merged with application 23-C3 as 「瞒着家人借债，把一家人拖了进去」, leaving out 「欠人不还」 (he died suddenly, so unpaid debts are not themselves his sin).
+- No new meditation passage was written. New ::zh wording (22-A1 paragraph, 23-C1 and C2 clauses) was checked against the Chinese guidance.
+- To keep the files near 36 KB, two repeated sentences in 23 were trimmed (23:1-25 point 2's restated conclusion, and 「连行刑的人都知道……」).

@@ -112,3 +112,18 @@ Retired frames and used verses: none of the retired frames show up in either fil
 - The Civil Code line makes clear that the debt "is not a sentence God has laid on him, still less a ransom", and the abuse and violence line is clear and well placed.
 - The old vegetable seller who "stuffed it into his apron without counting it" is a quiet picture of grace inside the story.
 - The ending lands on Christ, the Righteous One alone, with "and mine" bringing the reader under the cross. This is the assigned 23:47 ending, and it does not repeat any earlier Luke ending.
+
+## Applied (reviser)
+
+- 22-A1: applied as a new paragraph before 「石弟兄今天要做的第一件事」; reworded so Shi's sins are borne "on the cross the next day" (not "at that table"), and 「算了」 became 装作没事 / "pretending nothing happened" (no quote marks on non-CUV words).
+- 22-C1: applied (zh and en); also deleted the earlier 「那一晚，争大的……你都服事了」 sentence, which the new ending now repeats.
+- 22-C2: applied, keeping 「忠心到底」 / "faithful to the end" instead of 「干净」 (clashes with John 13:10), and 「主的桌子旁边」 per the Chinese review; the old later sentence dropped.
+- 22-C3: applied as "first to him, then the elders, only if need be the law", merged with the next clause so there are not two 「他若」 in a row.
+- 22-C4: applied (merged with Chinese should-fix 2).
+- 22-C5: applied (noodle place; mortgage replaced by going without pay).
+- 23-A1: applied (resentment that God owes him is the debt; paragraph 6 now permits asking 「为什么是我」).
+- 23-C1: applied (zh and en).
+- 23-C2: applied together with Chinese should-fix 2 (not to offer rites; own him as father; give the judging back to God).
+- 23-C3: applied; the father's sin is worded as 「瞒着家人借债，把一家人拖了进去」 (merged with Chinese consider 13); ending "sin like the father's, hatred like the son's".
+- 23-C4: applied 「先说几句实际的话」; nothing to change in 23's material otherwise (22 was softened instead).
+- No new meditation passage was written. One new paragraph (22-A1) and short new clauses (23-C1, C2) were added inside the existing meditations.
