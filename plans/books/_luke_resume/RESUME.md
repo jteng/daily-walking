@@ -68,3 +68,9 @@ Only `plans/books/luke/book.json` exists so far. The build already runs with it 
 - 2026-11-30 10:40 UTC: limit pause; resumed 14-15 theology review, 10-11 Chinese review, 16-17 drafter. 10-11 application report done.
 - Batches 3+4a (08-13): COMPLETE and published (f05b702, Luke = 14 entries). 14-15 in app+Chinese review; 16-17 drafting; 18-24 not started.
 - 14-15: three reviews complete (recheck clean).
+
+## Status 2026-12-03 (new container after weekly-limit pause)
+- Published: 00-13 (f05b702). Complete, unpublished: 14-15.
+- 16-17: drafted; theology review restarting.
+- 18-19, 20-21: drafts lost with the old container (never committed); redrafting from scratch.
+- 22-24: not started.
