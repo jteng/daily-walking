@@ -132,3 +132,31 @@
 - 17-14: no change; the application review did not flag the 人情 angle as a repeat.
 - Name list: 科林·罗伯茨 not added to luke_brief.md (reviser was limited to editing 16.md and 17.md); flag for the next brief update.
 - The praised 17 ending ("那双为他走到耶路撒冷的脚前") was replaced per application should-fix 3; new wording checked.
+
+## Recheck
+
+这次只复查新加的默想文字（16章：倒数第二段的认罪句，和收尾的祷告；17章：倒数第二段末句，和最后一段）。其余部分不再审阅。
+
+### luke/16.md：修改后可用（should-fix 1，consider 1）
+
+**R16-1（should-fix）**
+- 位置：默想倒数第二段第一句，「这十二年的沉默，那年饭桌上讲得太急、太冲，连他想让神迹替自己开口的心思，这些都可以带到主面前。」
+- 问题：「连……的心思」放在一串并列成分中间，后面没有接「也/都」，语法不完整；后面再用「这些」总括，就更累赘了。
+- 建议改写：「这十二年的沉默，那年饭桌上讲得太急、太冲，还有他想让神迹替自己开口的心思，都可以带到主面前。」
+- EN: no meaning change.
+
+**R16-2（consider）**
+- 位置：祷告末句，「讲这比喻的你，就是那从死里复活的；你不是被请来表演的神迹，你是活着的主，你的话今天还在找人，像当年找着我一样。」
+- 问题：「讲这比喻的你」是英文式的定语（you who told this parable）；后半句连用三个「你」，句子又长。
+- 建议改写：「讲这个比喻的是你，从死里复活的也是你。你不是被请来表演的神迹，而是活着的主；你的话今天还在找人，就像当年找着我一样。」同一段「我把该自己说的话推给你」→「我把自己该说的话推给你」。
+- EN: no meaning change.
+
+### luke/17.md：修改后可用（should-fix 1）
+
+**R17-1（should-fix）**
+- 位置：默想倒数第三段末句，「那位听见麻风病人呼求的主，自己也死过，又复活了，他要叫一切属他的人得着最后的洁净。」
+- 问题：本章正文特别说明「大麻风」不一定是今天说的麻风病，默想的其他地方也都写「长大麻风的」。这里写成「麻风病人」，前后不一致。另外，这一句由三个小句松散地连在一起。
+- 建议改写：「那位听见长大麻风的人呼求的主，自己也死过，又复活了；到那日，他要叫一切属他的人得着最后的洁净。」
+- EN: if the English says "lepers" here, match the chapter's wording ("those with leprosy / skin disease" as used elsewhere); otherwise no change.
+
+最后一段（「不在那道栏杆里面，而在这一位的脚前」「不必再喊『不洁净了』」「他医治了侯弟兄，又为他舍了自己」）通顺有力，代赎讲得清楚，保留。

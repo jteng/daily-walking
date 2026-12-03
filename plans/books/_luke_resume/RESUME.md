@@ -74,3 +74,4 @@ Only `plans/books/luke/book.json` exists so far. The build already runs with it 
 - 16-17: drafted; theology review restarting.
 - 18-19, 20-21: drafts lost with the old container (never committed); redrafting from scratch.
 - 22-24: not started.
+- 16-17: three reviews complete (Chinese recheck applied by coordinator). 14-17 ready to publish.
