@@ -93,3 +93,16 @@ Retired-frame scan: clean in both files (no accusing voice, phone, 吃亏, sleep
 **One-line verdicts**
 - `plans/books/luke/20.md`: lands well after should-fix items
 - `plans/books/luke/21.md`: lands well after should-fix items
+
+## Applied (reviser)
+
+- 20-S1: applied (zh+en); ending now firstfruits = Jesus, Ps 110 (20:42), Rom 6:9 verbatim; 1 Cor 15:23 quote removed; cut "那位舅舅没有再笑" for space.
+- 20-S2: applied; photo gesture replaced by taking her hand.
+- 20-C1: applied, reworded: 「他爱你，不是拿你和谁比着爱」 / "not measured against anyone else" (「一对一」 read like tutoring, and this ties to his sin of comparing); widow sentence slightly shortened.
+- 20-C2: kept 20's apology as advised (handled through 21-C2).
+- 20-C3: applied (en shortened: "all three will have eyes for him more than for one another").
+- 21-S1: applied; next sentence picks up with 「这位主……」 / "This Lord..." instead of repeating 「那位说话的主」.
+- 21-C1: applied (zh 「老人哀哭的时候，先陪他哭，再谈地铁」).
+- 21-C2: applied; the apology script removed, one admission kept (with 长执会 per Chinese review).
+- 21-C3: applied, with (诗90:1)/(Ps 90:1) added.
+- No meditation passage was newly written; only the sentences above were replaced or added.

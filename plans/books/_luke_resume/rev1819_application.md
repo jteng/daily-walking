@@ -120,3 +120,18 @@ Checked against: WORKFLOW.md (themes used, retired frames, safeguarding wording,
 
 - 18.md: lands well after should-fix items
 - 19.md: lands well after should-fix items
+
+## Applied (reviser)
+
+- 18 S1: applied (closing line on Christ lifting the head) plus the optional older-brother sentence ("the Lord who bowed his own head in his place"), zh and en.
+- 18 C1: applied; merged with the Chinese 18-C10 timing fix ("后来有一天晚上" / "One night some time later"), so the folding night is distinct from the list night.
+- 18 C2: applied ("或者你一直低着头……" / "Or perhaps you have kept your head down…").
+- 18 C3: applied; 「有财宝在天上」「来跟从我」 checked as CUV 18:22 substrings.
+- 18 C4: no change (variety note only).
+- 19 S1: applied; 「顺服」 left unquoted ("不必以为顺服就是留在伤害里") per the quote-marks rule, 「家丑不可外扬」 kept as a slogan.
+- 19 S2: applied; the King's gift is phrased "反倒为这个怕他的仆人舍了自己" / "gave himself" to avoid repeating 命 after the sowing sentence, which now also carries Chinese 19-C11 (bore judgment).
+- 19 C1: applied as the opening of the new paragraph (Chinese 19-C9 split): "那天晚上，他心里那位主人的脸开始换了回来。"
+- 19 C2: applied (19:28 sentence deleted; "比喻讲完，耶稣骑着一匹……").
+- 19 C3: applied ("不要求她回复").
+- 19 C4: applied, merged with Chinese 19-C6 wording.
+- Meditation passages: no new meditation was written; only the sentences above were added or rewritten inside the existing meditations.

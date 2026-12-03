@@ -142,3 +142,21 @@
 - 19：「撒该要看耶稣，原来是耶稣先来找他。」「驴驹有它的主人，却有一位更大的主要用它。」「小薛把那位长老的脸，放到了神的脸上。」这些句子短而有力，应当保留。
 - 19：长老当众说「误人子弟」，以及之后的冷处理，正是华人教会常见的伤害；第80段区分了纠正错误和羞辱人，并提到属灵虐待，分寸恰当。
 - 19：19:41-44 指出哭着说话的是一位犹太人，可以防止反犹的解读。
+
+## Applied (reviser)
+
+- 18-S1: applied; en "for pride is hidden even in that list".
+- 18-C1: both applied; en adjusted ("the first thing people let go").
+- 18-C2, C3, C4, C5, C6, C7: applied as suggested (C2 keeps 英文标准版).
+- 18-C8: applied; en "the family of God, brothers and sisters".
+- 18-C9: both applied.
+- 18-C10: all four applied (站在自己的清单上; 他是藉着信心领受的; sentence order swapped in zh and en; 「后来有一天晚上」, combined with application C1).
+- 19-S1, S2, S3, S4: applied; S3 quotes also added in en; S4 en now "first of all God's word".
+- 19-C1, C2 (en matched), C4, C5, C7 (en matched), C8: applied.
+- 19-C3: applied as 「凯撒没有给他王号，只封他管理父亲一半的领土」 (no English term inside ::zh); en adds "over half his father's kingdom". Theology already lists Archelaus as ethnarch in en.
+- 19-C6: applied, merged with application C4.
+- 19-C9: applied (new paragraph from 「那天晚上」, which also takes application C1).
+- 19-C10: applied (「一匹」, opening 「可是」 dropped, en "Yet" dropped); the 19:28 sentence was removed by application C2.
+- 19-C11: applied inside the sowing sentence, coordinated with application S2.
+- 19-C12: no change needed; towel/handkerchief kept.
+- New ::zh wording was checked against the Chinese guidance. No meditation passage was newly written.

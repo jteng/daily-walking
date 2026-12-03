@@ -161,3 +161,37 @@
 - 21章：「神看奉献，不是看数目，而是看奉献以后还剩下什么」；也提醒教会不可拿这段经文催逼穷人奉献，对华人教会很切合。
 - 21章默想：红砖礼拜堂、刻着1994的砖、写字楼会议厅墙上的公司标语、用胶带粘过的讲台圣经，细节真实。「他把那面墙当成了自己一生的凭据」一句，把拜偶像的根挖了出来。默想说「为拆掉的礼拜堂难过，不是小信」，也说「他担当了……拍桌子的那一下」，既安慰人也呼召人悔改，平衡得好。
 - 两章的三种传统和三种读法，各方标签对称，用语也是华人教会熟悉的（两个国度论、转化观、部分过去派、时代论）。
+
+## Applied (reviser)
+
+20章
+- 1 路牌: applied (zh+en "is a signpost pointing to").
+- 2 欠下的话: applied, plus 「他欠现在的老伴一句道歉」 (en matched).
+- 3 舅舅: applied (first mention 「孩子们的舅舅，也就是头一位老伴的弟弟」; en "his children's uncle"); one later 「那位舅舅」 was cut by application 20-S1.
+- 4 的字连用: applied as suggested.
+- 5 两者: applied (两个国度).
+- 6 举报: applied (知情的人……向警方报案；教会不可为了面子替他遮掩; en matched).
+- 7 第18节: applied (en "the next verse, verse 18").
+- 8, 9: applied.
+- 10 括号: applied; sentence placed right after 「完成了它的使命（参罗7:2）」 rather than at paragraph end, where it would follow the angels/Luke 24:39 point; en moved likewise.
+- 11 被: applied (更纯净、更宽广; en "grow purer and wider").
+- 12 他指谁: applied (这位神……、……、……).
+- 13: all three applied (加尔文; 也没有人只算第二 / "count as merely second"; 爱却不会失落 / "will not be lost").
+- New ::zh from the application pass (20-C1, 20-C3, 20-S1) checked against the guidance; 20-C1's 「一对一」 replaced by 「不是拿你和谁比着爱」.
+
+21章
+- 1 长执会: applied in all four places (incl. 「在长执会上拍桌子」); en unchanged.
+- 2 被神证明: applied both places.
+- 3 主要来: applied (en "no longer looks up for the Lord's coming").
+- 4, 5: applied.
+- 6 括号: applied (zh only; en parenthesis reads fine).
+- 7 经文出处: applied as 「本章20-24节」「25-28节」 rather than bare 21:20-24, because a bare reference after 徒1:11 in the preceding item could be linked as Acts 21.
+- 8 博克: applied (en "Bock" too).
+- 9 分段: applied before 「这是报应的日子」 (en split likewise), and 「他说这话时」.
+- 10 自称: applied (宣称基督已经再来; en "claim Christ has already returned").
+- 11 要点: applied (一句也不落空 / "not one of Jesus' words fails").
+- 12 时间线: applied (女儿受洗、出嫁; en matched).
+- 13: comma splice applied; the 「那位说话的主……」 sentence was rewritten by application 21-S1 and then split per this item; (诗90:1) added.
+- New ::zh from 21-S1, 21-C1, 21-C2, 21-C3 checked against the guidance.
+
+Checks: check_cuv_quotes flags only dialogue in both files; build + 37 tests pass; books.json restored. Sizes 36.4 KB (20) and 36.0 KB (21). No meditation passage was newly written.
