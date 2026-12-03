@@ -96,3 +96,18 @@ Every CUV and ESV quotation in both bodies was checked with scripts/bible_lookup
 - Language parity is good throughout. No claim appears in one body and not the other, apart from the km gloss (harmless).
 
 **Verdict: ready after must-fix items.**
+
+## Applied (reviser)
+- M1: applied in zh/en (Vaticanus all; Sinaiticus all except 24:51b, "see below").
+- S1: applied as worded (Theophilus/two volumes, "many commentators (Bock)", 24:44 or 24:50, other view named as not forced).
+- S2: applied (a) after 24:46-48 with 22:19-20, 22:37/Isa 53:12; (b) meditation "necessary" sentence and the 24:47 forgiveness line in the confession paragraph.
+- S3: applied; replaced "they know… is God" with the 4:8 argument and enthronement (Acts 2:33; Dan 7:13); dropped the duplicate 4:8 quote in the same sentence.
+- C1: applied as suggested.
+- C2: applied to the 要点 / The point ("a mark that"); "often discounted" kept.
+- C3: not applied, for file size (hedge kept as is).
+- C4: English wording fixed ("most quoted of them"); 4QMMT not added, for size.
+- C5: applied (formal witness list, no women).
+- C6: not applied, for size (John 20:3-10 already cited at 24:12; Bethany/Olivet left to Acts 01).
+- C7: applied ("走回自己的村子" / "walking back to their village").
+- C8: noted for the application reviewer; no change.
+- Trims to stay near 35 KB: removed 24:32 quote, the km gloss, Noah's-ark and 140-children details, a repeated "third day" and "prophet mighty" sentence and the repeated "city that crucified him" line in the meditation, shortened the v40 note. File now 35,705 bytes; CUV check shows only existing glosses/dialogue; build and 37 tests pass.
