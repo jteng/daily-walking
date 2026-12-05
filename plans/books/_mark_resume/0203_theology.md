@@ -150,3 +150,42 @@ ZH and EN match. EN's note on 3:3 ("literally 'rise into the middle'") matches Z
 - 03: 3:4's "refusing to do good is doing harm" and the irony of 3:6. Holy anger mixed with grief, and hardness of heart applied to the disciples too. "Made twelve" and the twelve tribes (Exod 24:4) are hedged. "First with him, then sent" is grounded in 6:7. Judas is named in the list. The sandwich structure is clear. The strong man is tied to Isa 49:24-25. The unforgivable-sin paragraph is very good: consistent with Luke 12 (Augustine Sermon 71; Calvin *Inst.* 3.3.22). "Not because Christ's blood is not enough", the pastoral line for the anxious, and John 6:37 all stay. The περιβλέπομαι link between 3:5 and 3:34 is accurate. 3:35 is guarded against works-righteousness in the 深读.
 
 **Verdict: 02: ready after must-fix items. 03: ready after must-fix items.**
+
+---
+
+## Applied (reviser)
+
+Sizes after revision: 02.md 36,053 bytes (was 36,749); 03.md 35,928 bytes (was 36,583). `check_cuv_quotes.py`: only meditation dialogue flagged. Build + `pytest tests/ -q`: 37 passed; `plans/books.json` restored.
+
+### 02
+- **M1** Applied as suggested, both languages: Wenham named with "a short 1950 note in the *Journal of Theological Studies*" / 「1950年在《神学研究期刊》的一篇短文」, **no page number**: I could not verify p. 156 here. Objection now cites Abiathar's absence from 1 Sam 21 and the temporal use with a person's title (Luke 3:2, CUV 「亚那和该亚法作大祭司」). "Same construction" changed to "same preposition".
+- **M2** Applied: D and W named (伯撒抄本和华盛顿抄本, both forms already used in earlier books), with the note that nearly all textual critics keep the phrase as original and why.
+- **M3** Applied: 「持圣经无误立场的福音派学者」 / "Evangelical scholars who hold to the inerrancy of Scripture", plus the Packer-style line that an unresolved difficulty is a reason for patient study, not proof of error.
+- **M4** Applied, merged with the suggested Ehrman cut: one comment at the end of the paper, "in effect / 大意是".
+- **S1** Applied: passive "is taken away", with "the Greek Old Testament uses a related verb" / 「同一个字根的动词」.
+- **S2** Applied: WCF 21.7-8 (Presbyterian and Reformed Baptist; Acts 20:7, Rev 1:10) set against the Augsburg Confession art. 28 (Col 2:16-17). 《奥格斯堡信条》 matches the form used twice in earlier books.
+- **S3** Applied: the ending now names his sins (the bowls, the curses, the contempt) as carried to the cross in his place, plus the authority to forgive them "on earth, in that stairwell".
+- **S4** Applied in the meditation: 「为了这样的宣告」 / "For claims like this". The 2:6-12 要点 is left as it was (reviewer: fine).
+- **C1** Applied (Lev 4:20; 2 Sam 12:13).
+- **C2** Applied, so the 深读 now states substitution ("in our place / 代替我们").
+- **C3** Applied: "probably at Nob"; "links, and even reverses" with 1 Chr 24:6.
+- **C4** Applied (Lev 24:9).
+- **C5** Applied ("plucking grain counted as reaping").
+- **C6** Not applied. No other chapter writes a reference like "（2:3-5a）", and the tooltip parser may mishandle the trailing "a". The quotation itself stops at 「耶稣见他们的信心」, so the extent is clear.
+- **Cuts** Applied: the rising-challenges list; the 2:13-17 Levi detail (it now points to Luke 05 and 2:14-15); Ehrman shortened to one sentence; the piano sentence; the list of those who cannot come, cut to one sentence; one of the two carriers-are-sinners sentences. Further trims to stay near 35 KB: the crowd-and-miracles sentence (2:2), the roof detail, the "rude" sentence, the Deut 5:15 closing sentence, new cloth cut to one sentence, the 2:26 要点 shortened, small meditation trims.
+
+### 03
+- **M1** Applied: Sinaiticus and Vaticanus have the clause; many others lack it; it may come from Luke 6:13. In ZH the ESV clause is paraphrased without quote marks, per WORKFLOW.
+- **M2** Applied: Matthew "whom Matthew's Gospel calls the tax collector (Matt 10:3)"; "tolls for Herod's Rome-backed regime" / 「罗马扶植的希律政权」. The meditation's "probably fishermen and a tax collector" is unchanged.
+- **S1(a)** Applied in the 3:34 paragraph, and in the same spirit in the closing paragraph ("came to him empty-handed / 空着手来到他面前").
+- **S1(b)** Applied, but **without Heb 2:11**: WORKFLOW lists Heb 2:11 "not ashamed to call them brothers" as already used in the 2 Thessalonians 3, Hebrews 2 and Hebrews 11 meditations. The line reads: forgiven at the cross, "where the one who calls us brothers and sisters bore our sins" / 「那位称我们为弟兄姊妹的，替我们担了罪」. That echoes 3:34-35 itself.
+- **S2** Applied (1:31; 5:41 against 6:17; 14:1, 46).
+- **S3** Applied with Jeremias (约阿希姆·耶利米亚斯, as in the Luke name table).
+- **C1** Applied (Mishnah *Yoma* 8.6; Luke 13:14).
+- **C2** Applied ("same root").
+- **C3** Kept as is.
+- **C4** Applied ("are said to have come (3:31)").
+- **C5** Applied ("one of its roots / 根源之一").
+- **C6** No change needed; 3:8 is not quoted.
+- **C7** Not applied: changing the wording needs James 00 changed too, and that is outside these files. Flag it for a later James 00 pass if wanted.
+- **Cuts** Applied: brothers bullets cut to one line each (supporting sentence dropped, "takes the first view" kept); geography; the "they = people in general" sentence; the weekly schedule; the third step option. Also trimmed: the Jas 2:19 quotation (now a reference only) and the 3:6 Herodians point.
