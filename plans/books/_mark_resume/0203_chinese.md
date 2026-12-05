@@ -196,3 +196,42 @@ Verdicts: **02 修改后可用** (should-fix 5, consider 9). **03 修改后可�
 
 - `plans/books/mark/02.md`：**修改后可用**（should-fix 5，consider 9）。
 - `plans/books/mark/03.md`：**修改后可用**（should-fix 7，consider 7）。
+
+---
+
+## Applied (reviser)
+
+Sizes: 02.md 36,043 bytes; 03.md 35,568 bytes. Quote check: dialogue only. Build + pytest: 37 passed. `books.json` restored. Book-wide decisions (brief §2) followed: 夹心结构, 弥赛亚秘密, and no Chinese title for Ehrman's book.
+
+### 02
+- **02-1** Resolved by application 02-S3 instead (a rota of eight, "一个多月以后"); the earlier "一个多月没有再来" stays.
+- **02-2** Applied (词根).
+- **02-3** Applied in the short form: 「没有说出是谁赦免；许多人认为这是所谓神性被动式，意思是赦罪的是神」. EN now also says the passive "does not name who forgives".
+- **02-4** Applied.
+- **02-5** Applied, merged with application 02-S1: short final sentences, one stairwell mention, 「被指为「僭妄」，定了死罪」.
+- **02-6** Applied.
+- **02-7** Applied: 「这个称呼」 replaces 它, and 「公开这样称呼自己」. The pointer is now 「（参导读：弥赛亚秘密）」, using the brief's book-wide form without 的; 03 matches.
+- **02-8** Applied (EN: "a new patch sewn onto old religious rules").
+- **02-9** Applied (EN adjusted to match).
+- **02-10** Applied: two sentences, with 参 instead of 引.
+- **02-11** Applied.
+- **02-12** Applied.
+- **02-13** Applied with the brief's decision: 「他的一本畅销书（*Misquoting Jesus*，2005）」, not 《制造耶稣》. EN: "one of his best-selling books (*Misquoting Jesus*, 2005)".
+- **02-14** Applied.
+- **02-15** Applied: 「叫躺在褥子上的那个人「小子」」; the paragraph split before 「如果你是抬人的那一个」 (EN too); 「每周排人替她照顾半天」.
+
+### 03
+- **03-1** Applied.
+- **03-2** Applied, ZH and EN.
+- **03-3** Applied, ZH and EN.
+- **03-4** Applied, merged with application C4.
+- **03-5** Superseded by application C1: the last lines were rewritten, and 「坐在他周围的她」 is gone.
+- **03-6** Superseded by application S1(b): the sentence was replaced.
+- **03-7** Applied, (a) and (b).
+- **03-8** Book-wide decision: 夹心结构 (both places in 03); see the brief. 00 needs the same term; that is for the 00 reviser.
+- **03-9** Applied (EN: "gathered about Jesus").
+- **03-10** Applied.
+- **03-11** Applied.
+- **03-12** Applied.
+- **03-13** Applied (EN: "Chinese-speaking churches").
+- **03-14** Applied: the paragraph split before 牧养上要说清楚 (EN too). 「你是被他要的……」 was removed under application 03-S1(c) to avoid repeating Mark 01; its replacement is 「他不缺人手；他要的是你」.

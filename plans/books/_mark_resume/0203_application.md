@@ -119,3 +119,27 @@ EN: The child had asked Sister Zhu what she liked best about Jesus; here is the 
 
 - `plans/books/mark/02.md`: **lands well after should-fix items**
 - `plans/books/mark/03.md`: **lands well after should-fix items**
+
+---
+
+## Applied (reviser)
+
+Sizes after revision: 02.md 36,043 bytes (was 36,053); 03.md 35,568 bytes (was 35,928). Quote check: only dialogue flagged. Build + pytest: 37 passed. `books.json` restored.
+
+### 02
+- **02-S1** Applied, merged with Chinese 02-5: the ending now says the Son of Man *has forgiven* him "in that narrow sixth-floor stairwell". The second stairwell mention and "no longer a trouble to anyone" are gone, and the sins are named as carried to the cross. ZH uses 「被指为「僭妄」，定了死罪」 (Chinese 02-5).
+- **02-S2** Applied: the carriers need "the word of forgiveness Jesus spoke first to the man on the bed", and you can carry someone "because someone once brought you to Jesus, and he did not turn you away". No quote marks on 抬 (Chinese 02-4).
+- **02-S3** Applied (the rota of eight, "a little over a month later"). Chinese 02-1 addresses the same contradiction; this version keeps the "more than a month" earlier in the story. I dropped "bruise not quite gone" as implausible after a month.
+- **02-C1** Applied (「归荣耀与神」; "a room full of questions ended in praise").
+- **02-C2** For the coordinator: add to the After Mark notes that Mark 2:10 / Luke 5:24 now ends two meditations (Luke 05, Mark 02).
+- **02-C3** Kept as is; the comfort line stays before the pride line.
+
+### 03
+- **03-S1** (a), (b) and (c) applied as suggested. (b) also resolves Chinese 03-6. (c) replaces 「你是被他要的，不是被他雇的」 (the Chinese reviewer liked that line; I took the application wording, "He is not short of hands; it is you he wants", to cut the overlap with 01 and the repeated hired-hand image, C3).
+- **03-S2** Applied: the Bible-and-prayer-list sentence is deleted.
+- **03-S3** Applied: one step (sit through a whole sermon); the kitchen change and the apology serve it.
+- **03-S4** Applied ("sitting among the congregation"; "handing one job you have always kept to yourself").
+- **03-C1** Applied: the child's question is answered, and 3:34 stays as the last words. This also resolves Chinese 03-5.
+- **03-C2** Applied (「从大堂后面溜出去」; 「讲道开始的时候，朱姊妹没有起身」).
+- **03-C3** Handled through S1(c) and C1: the hired-hand image is now used once in the reader paragraph and once at the end, with 上司 kept in the child scene.
+- **03-C4** Applied, merged with Chinese 03-4: 「那不只是脾气急，而是罪，需要悔改，也需要赦免。这份赦免，是他在十字架上替你担罪成就的。」
