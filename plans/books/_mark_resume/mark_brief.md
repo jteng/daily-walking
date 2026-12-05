@@ -111,3 +111,10 @@ Two Opus drafters per batch. While a batch is in review, draft the next; keep 3-
 | 4 | 12-16 | 12, 13 | 14, 15, 16 |
 
 Per pair: draft → theology → (application ∥ Chinese) → revise → re-review if large → book-publisher (quote check, build in a temporary worktree of HEAD without unreviewed drafts, tests, log rows, commit) → push, PR, merge. After each batch, add to section 5 any new names, verses and endings actually used, and keep "After Mark" notes in RESUME.md for WORKFLOW at release.
+
+## Notes from reviews (read before drafting later chapters)
+- Mark 14:27 ("strike the shepherd", 06) and 14:65 (spat on, 07) are now meditation verses: not pivots or endings in 14.
+- The sentence shape "he bore [this person's] sins on the cross" closes 01, 02, 04 and 06: vary how the cross is brought in (a scene from the passion, a verse, a question), and name Christ, not 「有人」.
+- Endings on "for me / and me" are in 00, 01: vary. "He will finish what he has begun" is too close to the retired "he will surely do it".
+- Confessing to the pastor as the step is in 04 and 05: vary.
+- John 10:11 is John 10's pivot: not used.
