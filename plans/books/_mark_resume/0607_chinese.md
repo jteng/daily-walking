@@ -307,3 +307,53 @@ Matching ::en changes were made wherever meaning changed. Sizes: 06 35.8 KB, 07 
 - 希腊文旧约 → 七十士译本 in 7:31-37 point 2.
 
 **Not here (coordinator):** 00.md 低加波利 and 03.md 英王钦定本.
+
+## Recheck
+
+Reviewer: chinese-reviewer, 2026-12-05. Scope: the ::zh 默想 of 06 and 07, with a focus on the passages the reviser rewrote, plus a spot-check of my earlier should-fix items. I checked with grep: in the ::zh, the 06 S1-S4 and 07 S1-S7, S9 wording is now in the text, and none of the old sentences remain. 06-S5 (the safety rules now sit in her letter) and 07-S8 (14:65, with Christ named) are properly superseded by the merged rewrites. The quote checker flags only invented dialogue and the 7:21-22 quotation that runs across a verse boundary (it is verbatim CUV). 14:27 and 14:65 are verbatim CUV substrings.
+
+Verdicts: **06 修改后可用** (should-fix 2, consider 2). **07 修改后可用** (should-fix 1, consider 1). These are small sentence-level fixes. Once they are in, both files are 通顺可用.
+
+### 06
+
+**06-R1 (should-fix). 翻译腔：「当过代课老师的她」**
+- 位置：默想第二段，「当过代课老师的她，就租下了这间屋子。」
+- 问题：这是「定语 + 她」的欧化句式，原稿「她当过……代课老师」更自然。
+- 建议改写：「她以前当过代课老师，就租下了这间屋子。」
+- EN: none (matches "She had once been a substitute teacher").
+
+**06-R2 (should-fix). 14:27 那段的句子缺谓语**
+- 位置：默想第六段，「他自己被击打，为那些想叫众人散开、后来又四散逃走的门徒，也为一个当众骂过孩子、说过要关门的人。」
+- 问题：「为……，也为……」后面没有动词，句子像没有说完。
+- 建议改写：「他自己被击打，是为了那些想叫众人散开、后来又四散逃走的门徒，也是为了一个当众骂过孩子、说过要关门的人。」
+- EN: none.
+
+**06-R3 (consider). 「一帮一帮」那段，冒号后面缺主语**
+- 位置：默想第五段，「接着，耶稣叫众人「一帮一帮地坐在青草地上」：不让饿着肚子的人站着挤着抢，而是像一家人坐下来等开饭。」
+- 建议改写：「接着，耶稣叫众人「一帮一帮地坐在青草地上」。他不让饿着肚子的人站着挤着抢，而是让他们像一家人一样坐下来等开饭。」
+- EN: none.
+
+**06-R4 (consider). 写给牧师的那封信，句子太长**
+- 位置：默想第八段，「晚上，她给牧师写了一段话，照实说了缺多少钱、缺几个人：照顾孩子的地方……这是教会该一起承担的责任。」
+- 问题：一个冒号带出三条规矩和一段理由，在手机上不好读。安全规矩本身写得清楚，应当保留。
+- 建议改写：「晚上，她给牧师写了一段话，照实说了缺多少钱、缺几个人。她写道：照顾孩子的地方至少要有两个大人同在，不能让大人单独和孩子关在屋里，发现孩子受虐待要报警；现在她一个人看四十个孩子，不只是她累，孩子也不安全，这是教会该一起承担的责任。」
+- EN: none.
+
+改写得好：走到男孩家、当着奶奶的面说「那天是阿姨不对，明天还来吧」，长辈向孩子认错，在华人处境里很有力量；14:27 把「羊就分散了」和「想叫众人散开」连起来，福音很清楚；「他不会跟你翻旧账。」通顺；结尾的祷告简洁，可以保留。
+
+### 07
+
+**07-R1 (should-fix). 人称前后不一致**
+- 位置：默想第七段，「如果你自己就是那个只会点头的人，……教会也可以请他坐到前面，把经文印给他，说话时面对着他。」
+- 问题：前半句对读者说「你」，后半句的「他」没有可以指的人（这一段里没有提到吕伯伯）。英文已经写作 "such people"。
+- 建议改写：「教会也可以请这样的弟兄姊妹坐到前面，把经文印给他们，说话时面对着他们。」
+- EN: none (already "such people").
+
+**07-R2 (consider). 14:65 那段，「叫他说预言，没有人要听他」意思不清**
+- 位置：默想第六段，「（14:65），叫他说预言，没有人要听他。」
+- 问题：「叫他说预言」和「没有人要听他」放在一起像是矛盾。其实他们是在戏弄他，并不是真要听他说话。
+- 建议改写：「（14:65），戏弄他说「你说预言吧」，却没有一个人真要听他的话。」（「你说预言吧」是和合本14:65的原文，可以加引号。）
+- EN: optional "mocking him to prophesy, though no one truly wanted to hear him".
+
+改写得好：开头删去了绞车房的细节，更紧凑。「吕伯伯当年对母亲吼」比原来的「叹气」准确。用唾沫抹舌头与「吐唾沫在他脸上」的对照很有力，基督的名字也点明了。「你需要在神面前认这个罪」，呼召清楚。「戴上它不是承认自己没用，而是接受神赐的帮助」，正对着华人老人的面子。结尾「到那日也要对他说：「开了吧！」」收得好，可以保留。
+- Coordinator applied R1-R4 (06) and R1-R2 (07, with the optional en change).
