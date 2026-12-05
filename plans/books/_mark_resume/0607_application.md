@@ -108,3 +108,21 @@ EN: The way out is not one more rule but the new heart of the next section.
 
 - `plans/books/mark/06.md`: lands well after should-fix items.
 - `plans/books/mark/07.md`: lands well after should-fix items.
+
+## Applied (reviser)
+
+Sizes after revision: 06 35.8 KB, 07 35.9 KB. check_cuv_quotes: only speech, slogans and the cross-verse 7:21-22 quote are flagged. Build + pytest: 37 passed. `plans/books.json` restored.
+
+**06**
+- S1 applied:
+  - The boy "has not come back since" / 「到现在还没有回来」.
+  - The safeguarding sentences and 「更要」 are cut from the reader paragraph.
+  - New step: she goes to the boy's home and, in front of his grandmother, says 「那天是阿姨不对，明天还来吧。」
+  - The letter to the pastor now carries the safety rule as the reason she needs helpers. This is merged with Chinese 06-S5: 「这是教会该一起承担的责任」.
+- S2 applied: John 10:11 is replaced by 14:27 「我要击打牧人，羊就分散了」, with the scattered disciples, and "for me" is removed from the final prayer.
+- C1, C2, C3 applied in both languages.
+
+**07**
+- S1 applied: the three-sighs paragraph now has Lü shouting, and the 14:65 bridge (spat on, face covered, told to prophesy, no one listening). This is merged with Chinese 07-S8: the closing clause names Christ, 「那些话的罪，基督已经在十字架上替他担当了」. The care-line sentence is shortened as offset.
+- S2 applied: the ending is now 「到那日也要对他说：『开了吧！』那时，吕伯伯会和低加坡里的众人一样说：他所做的事都好。」 "Finish what he has begun" is removed.
+- C1, C2, C3 applied in both languages. For C3 the "new heart of the next section" clause sits after the new Chinese-custom sentence (Chinese 07-C1).

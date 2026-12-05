@@ -277,3 +277,33 @@ Verdicts: **06 修改后可用** (must-fix 0, should-fix 5, consider 10). **07 �
 - 默想：矿上的绞车、饭桌上的「算了，爸」、收进抽屉的助听器（「戴着它就是承认自己老了」，这是华人老人的面子）、当年对母亲说的「跟你说了也白说」，代际之间的罪一层一层揭开，真实而有力。儿子说「爸，以前是我不耐烦」，吕伯伯「拍了拍儿子的胳膊」：华人父子之间的和好，正是这样含蓄。验配助听器和教会可以做的具体事，也写得务实。
 
 **结论（07）：修改后可用。**
+
+## Applied (reviser)
+
+Matching ::en changes were made wherever meaning changed. Sizes: 06 35.8 KB, 07 35.9 KB. Tests: 37 passed.
+
+**06**
+- S1: 同一个名字 / 词根.
+- S2, S3, S4 applied.
+- S5: merged with application 06-S1. The safety rule moved into her letter to the pastor, together with 「她一个人看四十个孩子，不只是累，孩子也不安全，这是教会该一起承担的责任」, so it no longer stands in the reader paragraph.
+- C1: 影子 and 令人想起.
+- C2–C6 applied. C5 is the Salome note, also in en. C6 is 「经过」的意思.
+- C7: the Elisha sentence was first rewritten without brackets, then deleted in both languages to hold size (the reviewer allowed this).
+- C8: merged. The meditation prayer asks for courage to apologize face to face, and the story shows her doing it.
+- C9 「不会跟你翻旧账」 applied.
+- C10 号称为王 applied.
+- 希腊文旧约 → 七十士译本 throughout 06, per the coordinator.
+
+**07**
+- S1–S7, S9 applied.
+- S8: merged with application 07-S1 (14:65 bridge; Christ named).
+- C1 applied (funeral paper-burning and ancestral rites; 谁可以上台 dropped), en too.
+- C2 applied.
+- C3 per the coordinator's decision: 「不少和合本印本和英文钦定本有这一节，意思与4:9、23的「有耳可听的，就应当听」相同」. Only the verified 4:9/4:23 CUV wording is quoted; 7:16 itself is not quoted.
+- C4 applied: 泰尔就是推罗.
+- C5 applied: 见导读的弥赛亚秘密, without quote marks.
+- C6–C12 applied. In C9 I dropped the reviewer's comma after 「开了吧！」 to avoid 「！」，.
+- C13: moot. The application rewrite replaced the sentence.
+- 希腊文旧约 → 七十士译本 in 7:31-37 point 2.
+
+**Not here (coordinator):** 00.md 低加波利 and 03.md 英王钦定本.
