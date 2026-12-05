@@ -118,3 +118,4 @@ Per pair: draft → theology → (application ∥ Chinese) → revise → re-rev
 - Endings on "for me / and me" are in 00, 01: vary. "He will finish what he has begun" is too close to the retired "he will surely do it".
 - Confessing to the pastor as the step is in 04 and 05: vary.
 - John 10:11 is John 10's pivot: not used.
+- Write 七十士译本 (not 希腊文旧约) and 英文钦定本 (not 英王钦定本). 7:16: the repo's CUV XML lacks it, but many printed 和合本 editions carry 7:16 (「有耳可听的，就应当听！」): say so in a hedged way («不少和合本印本有这一节»), with ℵ and B lacking it.
