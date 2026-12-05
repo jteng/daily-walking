@@ -159,3 +159,32 @@ Fix:
 - Language parity is otherwise good.
 
 **Verdict:** 06 ready (apply should-fix). 07 ready after must-fix items.
+
+## Applied (reviser)
+
+Both languages unless noted. Sizes after revision: 06 35.7 KB, 07 35.7 KB. check_cuv_quotes: only meditation speech, slogans, and the cross-verse 7:21-22 quote are flagged. Build + pytest: 37 passed. `plans/books.json` restored.
+
+**06**
+- S1 applied: the staff harmonization (the Matthew verb means "acquire", Matt 10:9-10) plus the alternative. In zh the verb is glossed without quote marks, because the CUV text of Matt 10:9 has 带, not 预备.
+- S2 applied: "echo" in place of "comes from", "after he learned he would die", with 1 Kgs 22:17 and Ezek 34:5 added.
+- S3 applied (zh): Exod 34:6 now notes that the CUV has only 「在他面前宣告」.
+- C1 applied: the note that Mark never calls Joseph Jesus' father.
+- C2 applied: "the same root" / "a form of the same word".
+- C3 applied: only 「青」 is unique to Mark (Matt 14:19 has 草地).
+- C4 applied: "John suggests why".
+- C5 partly applied: the two Ezekiel promises (34:15, 34:23) are added to point 1. Not applied: the "Salome is not the one in 15:40" note, which would add length for little gain since 06 does not name Salome in Mark's own text.
+- Book-wide decisions: 「夹心结构」 used in both places.
+
+**07**
+- M1 applied: "in the earliest manuscripts", with the note on CUV 9:24 「求主帮助」 and the "sir" sense.
+- S1 applied: "among the Phoenicians" wording, and the gloss 推罗人（和合本马可福音作「泰尔」） at the first prose mention.
+- S2 applied: Isa 35:5-6 is primary, and Gen 1:31 is reduced to "some".
+- S3 applied: the chapter-shape paragraph now says the healing was in the largely Gentile 低加坡里, and that "many take" 8:1-10 to be in Gentile country.
+- C1 applied: "some of which" went into the Mishnah, and "probably a generalization".
+- C2 applied: the citations *Ant.* 4.73, *Ag. Ap.* 1.167 and *Nedarim* 9.1. The Mishnah reference is written with a period so the build does not link it as Mark 9:1.
+- C3 applied: (a) the note on the KJV's Greek participle form; (b) "marks the words off in parentheses as an explanation".
+- C4 applied: the point line now covers both the blood that cleanses and the Spirit who gives the new heart.
+- C5 applied: the ellipsis is removed from the zh quote of 1 Tim 5:8.
+- C6 applied: the prayer-groan reading is added as the secondary view.
+- Book-wide decisions: 低加坡里 in prose (three places), 推罗 in prose with 泰尔 kept inside quotations. Neither file contains 「弥赛亚秘密」 or any name from the 0001_chinese §0 table except 威廉·莱恩 (06) and 犹太史家约瑟夫 (both), and both forms already match.
+- Small trims were made in both files to hold size, with no change of substance.
