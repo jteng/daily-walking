@@ -235,3 +235,32 @@ Sizes: 02.md 36,043 bytes; 03.md 35,568 bytes. Quote check: dialogue only. Build
 - **03-12** Applied.
 - **03-13** Applied (EN: "Chinese-speaking churches").
 - **03-14** Applied: the paragraph split before 牧养上要说清楚 (EN too). 「你是被他要的……」 was removed under application 03-S1(c) to avoid repeating Mark 01; its replacement is 「他不缺人手；他要的是你」.
+
+## Recheck
+
+Chinese reviewer, 2026-12-05. I reread the ::zh meditations of 02 and 03 in full, concentrating on the new sentences the coordinator listed. I also spot-checked the earlier should-fix items in the 深读 sections.
+
+**Earlier should-fix items.** In 02, items 02-1 to 02-5 are all done or properly replaced. 02-1 is now fixed by the rota of eight and 「一个多月以后」, so the timeline holds. In 03, items 03-1 to 03-7 are done or properly replaced. In the 深读 I found none of the following left: 字根, 属神的被动, 两者, the quoted 「抬」, 「造了」 or 「他的朋友」, or the brackets that made 特土良 look Protestant. I accept the book-wide decisions (夹心结构, 弥赛亚秘密, no Chinese title for Ehrman's book). Writing *Misquoting Jesus* in italics inside ::zh has precedent in the Luke chapters, for example *The Cross and the Prodigal* and *The Gagging of God*.
+
+**New sentences.** They read naturally and the rhythm suits a phone screen. 「他不缺人手；他要的是你」 and 「他不是一位隔着墙吩咐帮工的主人」 are both strong. 「那不只是脾气急，而是罪，需要悔改，也需要赦免」 says clearly what the sin is. 02 ends with forgiveness in the stairwell, and the past-tense 「赦免了他」 fits Brother Hu's prayer just before it.
+
+### should-fix (1)
+
+**R-1 02 默想, the referent of 「他」 is unclear**
+- Where: 「你能去抬他，是因为你自己也曾被人带到耶稣面前，而他没有嫌弃你。」
+- Problem: two clauses earlier, 「他」 means the person who cannot come by himself. A reader can take the second 「他」 as that same person, when it should mean Jesus.
+- Replacement: 「你能去抬他，是因为你自己也曾被人带到耶稣面前，而耶稣没有嫌弃你。」
+- EN: make sure the English says "Jesus did not despise you" (not "he").
+
+### consider (1)
+
+**R-2 03 默想 ending, a slight jump in time**
+- Where: 「那个孩子问朱姊妹最喜欢耶稣什么；答案就在这里。」
+- Problem: the child asked earlier in the story. Without 「过」 the sentence reads as if he is asking now.
+- Replacement: 「那个孩子问过朱姊妹，最喜欢耶稣什么；答案就在这里。」
+
+### Recheck verdict
+
+- `plans/books/mark/02.md`: **通顺可用** once R-1 is fixed (one word to change).
+- `plans/books/mark/03.md`: **通顺可用** (R-2 is optional).
+- Coordinator applied recheck R-1 (02, zh and en: Jesus) and R-2 (03, 问过).
