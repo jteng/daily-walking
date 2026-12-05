@@ -108,3 +108,14 @@ Severity counts: **00**: must-fix 0, should-fix 0, consider 3. **01**: must-fix 
 ## Verdicts
 - `plans/books/mark/00.md`: **lands well** (3 consider items).
 - `plans/books/mark/01.md`: **lands well** (4 consider items; A1-A3 also save a little space).
+
+## Applied (reviser)
+
+Date: 2026-12-05. Both languages changed in parallel.
+- 00-A1: applied, merged with the Chinese reviewer's request to keep 「她认得的字不多，可是她认得这一位」. Now: 「……可是她认得这一位；更要紧的是，这一位一直认得她。」 EN: "She knew few characters, but she knew him; and, more than that, he had always known her."
+- 00-A2: applied. The two sentences are swapped, so the meditation ends on "Jesus Christ, the Son of God, who cried out and breathed his last for us."
+- 00-A3: applied in the EN. Paragraphs 1-4 are in the past tense; the night at 15:39 stays in the present.
+- 01-A1: applied, merged with Chinese 01-C12. The step now grounds sharing the load in 「我们可以往别处去」 as a later fruit (过些日子 / "in time"), with 请同工分担 / "ask his co-workers". The 1:17 citation is gone.
+- 01-A2: applied. The new ending is 「他出来，正是为了那些把他挤到饭桌边上的人。」 / "He came out for the very people who had pushed him to the edge of the dinner table."
+- 01-A3: applied (「回到那位喜悦他、差他来的父面前」 / "to be with the Father who delighted in him and had sent him").
+- 01-A4: applied (「杨弟兄不必，你也不必，……」 / "and neither do you").

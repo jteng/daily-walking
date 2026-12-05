@@ -225,3 +225,37 @@ None.
 
 - `plans/books/mark/00.md`: 修改后可用 (2 must-fix, 8 should-fix, 11 consider)
 - `plans/books/mark/01.md`: 修改后可用 (0 must-fix, 4 should-fix, 12 consider)
+
+## Applied (reviser)
+
+Date: 2026-12-05. I made the matching ::en change wherever the meaning moved. Book-wide terms from mark_brief.md §2 are applied: 夹心结构 (00 How to Read §9; the EN keeps "sandwiches", Edwards' term), 弥赛亚秘密 (00 §7 heading), 亚历山大的革利免 / 革利免, 乔尔·马库斯.
+
+**00**
+- M1: applied in both places. The second becomes 「也有人引用革利免的说法，认为马可写书时彼得还在传道。」
+- M2: applied. Full names are now at the first mention (end of the date section), the bare surnames in §5. The EN matches.
+- S1: applied. The EN now has "when Jesus dies" in place of "at the end of the book".
+- S2-S6: applied.
+- S7: applied. EN: "the soldiers crown Jesus with thorns".
+- S8: applied.
+- C1, C2, C4, C5, C7, C8, C11: applied.
+- C3: not applied. As the coordinator instructed, this keeps the theology-reviewed wording 「以前或前后」, since the theology report does not address it.
+- C6: applied (普里埃内, sentence split).
+- C9: applied (一道难解的谜). EN: "not a riddle to be solved".
+- C10: applied. Added 「他今天仍呼召我们回转跟从他」 / "who still calls us today to turn and follow him".
+
+**01**
+- S1-S4: applied. S3's second clause also reads 「耶稣的打鱼人，是要把人……」, to avoid two 却是 in a row.
+- C1, C3, C6, C7, C8: applied.
+- C2: applied. EN: "God through this man opened what stood between God and humanity".
+- C4: applied in both places.
+- C5: applied. EN: "turning from sin and our own way".
+- C9: applied, merged with theology 01-C1: 「可是决定他方向的，不是众人的需要，而是父的差遣（参9:37；12:6）。」 The EN matches.
+- C10: applied, with the matching EN.
+- C11: applied. EN: "a few words before a meal".
+- C12: applied, merged with application 01-A1 (请同工分担 / "his co-workers").
+- To keep 01 within its size, I also dropped the Zebedee "hired servants" sentence (1:20) in both languages.
+
+**Checks:**
+- check_cuv_quotes flags only non-Scripture phrases: Priene, Kähler and speech in 00 (离世以后 and 彼得还在传道 are no longer in quotation marks), and the meditation speech in 01.
+- Build plus pytest: 37 passed. plans/books.json restored.
+- Sizes: 00 is 35,477 B; 01 is 36,035 B, down from 36,195.
