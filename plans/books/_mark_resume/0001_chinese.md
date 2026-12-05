@@ -259,3 +259,29 @@ Date: 2026-12-05. I made the matching ::en change wherever the meaning moved. Bo
 - check_cuv_quotes flags only non-Scripture phrases: Priene, Kähler and speech in 00 (离世以后 and 彼得还在传道 are no longer in quotation marks), and the meditation speech in 01.
 - Build plus pytest: 37 passed. plans/books.json restored.
 - Sizes: 00 is 35,477 B; 01 is 36,035 B, down from 36,195.
+
+## Recheck (chinese-reviewer)
+
+**Earlier items, spot-checked in the chapter files:** all are in.
+- 00: M1 革利免 (both places), M2 乔尔·马库斯 with full names at first mention, S1 「竟由一个外邦人」, S2, S3, S4 「第一个这样承认他的人」, S5 「马丁·凯勒说过」, S6 「耶稣被捉拿」, S7 「兵丁给耶稣」, S8 「人才能正确地明白」.
+- 01: S1 「缺漏的原因」, S2 「里基·沃茨等学者」, S3 「那段话紧接在」, S4 「可能才是原文」.
+
+**The new sentences in the meditations:**
+- 00, paragraph 4: 「她认得的字不多，可是她认得这一位；更要紧的是，这一位一直认得她。」 This reads naturally, and the turn from her knowing him to his knowing her is strong (compare Gal 4:9). Keep it. 「不是一道难解的谜，而是一个消息」 is fine, and the exam image is gone.
+- 00, paragraph 5: 「他今天仍呼召我们回转跟从他。」 Clear and short.
+- 00, last two sentences: after the swap, the meditation ends on 「神的儿子耶稣基督，为我们喊叫断气」, which is better than the earlier ending on the worshippers. Fluent.
+- 01, paragraph 4: 「回到那位喜悦他、差他来的父面前。」 Fluent.
+- 01, step paragraph: 「耶稣说的是「我们可以往别处去」，他没有叫谁一个人扛起所有的担子……请同工分担。」 Clear. The quotation is CUV 1:38.
+- 01, ending: 「他出来，正是为了那些把他挤到饭桌边上的人。」 This echoes Yang's own confession, ends on Christ, and has no translationese. Keep it.
+- 01: 「饭前几句话」 is now the same in both places.
+
+**One consider (optional):**
+- 01, gospel paragraph. The comma-enclosed 「你也不必」 breaks into the sentence the way an English parenthesis does. The next clause then switches back to 「他可以」, so it is unclear who is meant.
+  - Original: 「杨弟兄不必，你也不必，先把祷告补足，才能回到神面前；他可以今天就带着这几年的忙乱和骄傲回来，父仍在那里等他。」
+  - Replacement: 「杨弟兄不必先把祷告补足，才能回到神面前，你也一样；今天就可以带着这几年的忙乱和骄傲回来，父仍在那里等着。」
+  - EN: none. The meaning is the same.
+
+**Verdict:**
+- `plans/books/mark/00.md`: 通顺可用
+- `plans/books/mark/01.md`: 通顺可用 (one optional consider)
+- Coordinator applied recheck consider (01 gospel paragraph) as suggested.
