@@ -198,3 +198,49 @@ Checks run:
 
 - **00.md:** ready after must-fix items (must-fix 2, should-fix 1, consider 6).
 - **01.md:** ready after must-fix items (must-fix 3, should-fix 3, consider 8).
+
+## Applied (reviser)
+
+Reviser: original drafter. Date: 2026-12-05. Both languages changed in parallel for every item.
+
+**00.md**
+- 00-M1: applied. Changed to "Syria, near Palestine" (zh 叙利亚一带，靠近巴勒斯坦). The coordinator had already corrected the brief.
+- 00-M2: applied ("more than a third" / 三分之一以上).
+- 00-S1: applied. The secrecy commands now arise in the church's tradition before Mark, and Mark takes them up.
+- 00-C1: applied. The EN now quotes Isa 40:9 and 52:7 separately; the ZH was unchanged.
+- 00-C2: applied. Added the gloss (that is, without formal rabbinic training / 意思是没有受过拉比的训练) to Acts 4:13.
+- 00-C3: applied. Added one sentence for the post-70 view (Marcus, Theissen). Lane keeps no precise year.
+- 00-C4: applied ("many find this persuasive; others think the evidence is thin").
+- 00-C5: applied (拉丁借词).
+- 00-C6: applied.
+  - (a) How to Read §4 cut to one sentence.
+  - (b) The "beginning" sentence cut to one clause.
+  - (c) One sentence cut from meditation paragraph 5.
+  - Also dropped the repeated 15:39 quotation in Key Verses §4, the 8:18 quotation in How to Read §5, and one sentence in Author §3.
+- Size: 35,282 B.
+
+**01.md**
+- 01-M1: applied the full fix. *katadiōkō* (NT hapax) is now kept apart from *zēteō*. The references are now 3:21, 32; 11:18; 12:12; 14:1 (8:11 dropped), with 16:6 as the exception.
+- 01-M2: applied the full fix. Jer 16:16 is now described as judgment (Jer 16:17-18), following the promise of return (Jer 16:14-15).
+- 01-M3: applied. §5 now reads "some interpreters see a foreshadowing" (see Heb 13:12) and gives Mark's own reason. The 要点 / point was rewritten as suggested.
+- 01-S1: applied. Added Moses (Exod 34:28) and Elijah (1 Kgs 19:5-8). The "Israel failed" sentence is gone. "Stood firm" now rests on 1:24, 34 and 3:27.
+- 01-S2: applied (*egeirō* is common; "some interpreters").
+- 01-S3: applied. Added the 1:43 "sternly charged" point; the explanation now reads "most who hold this view… disease and the power of evil".
+- 01-C1: applied (9:37; 12:6).
+- 01-C2: applied. Added "God addresses 'you': the Father sends, the Son comes."
+- 01-C3: applied. Added Joel 2:28 for "outpouring".
+- 01-C4: not applied. The Ps 91 third reading was left out to save space; the two listed readings stand.
+- 01-C5: not applied. Low priority, and it would add length.
+- 01-C6: applied ("accepted by the Father 'in the Beloved' (Eph 1:6)" / 「在爱子里」).
+- 01-C7: applied ("the whole town had gathered at the door, and many were healed").
+- 01-C8: applied.
+  - (a) Removed the 本章讨论 / "This chapter discusses" paragraph.
+  - (b) Merged the sundown point into §3.
+  - (c) Cut the 1:1 variant explanation to one clause.
+  - (d) Cut the 「这样的骄傲会把人累垮」 sentence.
+  - (e) Kept the crowd's-needs line only in §3.
+  - (f) "Metzger's committee" became "most textual critics" / 多数经文鉴别学者.
+  - Further cuts: the KJV "in the prophets" sentence, the "God's reign (Isa 52:7)" clause, the Jas 2:19 quotation (reference kept), the 1:35 wilderness-echo sentence, the Zebedee sentence, and parts of meditation paragraphs 1-3, 5 and 7.
+- Size: 36,195 B. It is still about 1.2 KB over 35 KB, because M1, M2, M3 and S1 added text.
+
+**Checks:** check_cuv_quotes on both files flags only the same non-Scripture phrases as before (patristic, Priene and Kähler citations, characters' speech). The abbreviation-before-reference check shows only intended book abbreviations. Build plus pytest: 37 passed. plans/books.json was restored with git checkout.
