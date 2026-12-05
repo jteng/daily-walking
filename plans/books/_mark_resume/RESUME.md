@@ -12,14 +12,14 @@ Columns: draft / theology / application / Chinese / published. `—` not started
 
 | File | Batch | Draft | Theology | Application | Chinese | Published |
 |---|---|---|---|---|---|---|
-| 00 | 1 | wip | — | — | — | — |
-| 01 | 1 | wip | — | — | — | — |
-| 02 | 1 | wip | — | — | — | — |
-| 03 | 1 | wip | — | — | — | — |
-| 04 | 2 | — | — | — | — | — |
-| 05 | 2 | — | — | — | — | — |
-| 06 | 2 | — | — | — | — | — |
-| 07 | 2 | — | — | — | — | — |
+| 00 | 1 | ok | ok | ok (fix: 0001_application.md) | fix (0001_chinese.md) | — |
+| 01 | 1 | ok | ok | ok (fix: 0001_application.md) | fix (0001_chinese.md) | — |
+| 02 | 1 | ok | ok | fix (0203_application.md) | fix (0203_chinese.md) | — |
+| 03 | 1 | ok | ok | fix (0203_application.md) | fix (0203_chinese.md) | — |
+| 04 | 2 | wip | — | — | — | — |
+| 05 | 2 | wip | — | — | — | — |
+| 06 | 2 | ok | wip | — | — | — |
+| 07 | 2 | ok | wip | — | — | — |
 | 08 | 3 | — | — | — | — | — |
 | 09 | 3 | — | — | — | — | — |
 | 10 | 3 | — | — | — | — | — |
@@ -39,3 +39,5 @@ Only `plans/books/mark/book.json` is committed so far. A check build adds an emp
 3. Start batch 2 drafting while batch 1 is in review. Commit WIP drafts often.
 
 ## Log
+- 2026-12-05 ~15:30 UTC: 5-hour limit hit. 00-01: theology applied; app+Chinese reports done, reviser (drafter A) interrupted before editing. 02-03: theology applied; app+Chinese reports done, not applied. 04-05: drafts nearly done (final trim). 06-07: drafts done; theology review interrupted (no report yet).
+- Decisions: 「夹心结构」, 「弥赛亚秘密」, 革利免, 乔尔·马库斯, no Chinese title for *Misquoting Jesus* (mark_brief §2).
