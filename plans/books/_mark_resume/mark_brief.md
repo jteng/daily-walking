@@ -22,7 +22,7 @@ Files: `plans/books/mark/00.md` … `16.md`; `plans/books/mark/book.json` exists
 - **可 is Mark's abbreviation and a very common character.** A bare reference right after 可 (不可、可以、可见、可是、可能) is read as Mark (「可见3:5」 → Mark 3:5, wrong if another book was meant; and inside a Mark chapter it can double the book name). Put another word in between (「可见本章第5节」, 「保罗在3:5说」). Likewise 太 (Matthew: 太多、太久), 路 (Luke: 走路、道路), 约, 但, 来, 加, 得, 多.
 - Matthew and Luke parallels in ::zh: 太N:N, 路N:N. A bare same-book reference right after another book's reference inherits that book: put Mark refs first or write 本章N节 / 可N:N. In ::en a bare ref after another Gospel's ref needs "Mark".
 - **CUV / ESV versification and text.** The CUV XML prints 9:44, 9:46, 11:26 and 16:9-20; it has no 7:16 or 15:28 (shown as —). The ESV omits 7:16, 9:44, 9:46, 11:26, 15:28 and double-brackets 16:9-20. 9:29: CUV and ESV both "prayer" only (no "and fasting"). 1:2 CUV 「先知以赛亚书上」. 1:41 has a disputed variant (*orgistheis*, Codex Bezae): no meditation rests on 1:41.
-- Spellings (CUV): 马可, 加利利, 迦百农, 伯赛大, 格拉森, 推罗、西顿 (and 叙利腓尼基族), 低加波利, 该撒利亚腓立比, 耶利哥, 巴底买, 伯法其, 伯大尼, 客西马尼, 各各他, 亚利马太的约瑟, 抹大拉的马利亚, 撒罗米, 希罗底, 亚比亚他, 彼拉多, 巴拉巴, 古利奈人西门（亚力山大和鲁孚的父亲）. 撒玛利亚 in prose.
+- Spellings (CUV): 马可, 加利利, 迦百农, 伯赛大, 格拉森, 推罗、西顿 in prose (WORKFLOW rule; the CUV XML has 泰尔 in 3:8 and 7:24, 31 — keep 泰尔 inside quotations), 叙利腓尼基族, 低加坡里 (CUV spelling; never 低加波利), 该撒利亚腓立比, 耶利哥, 巴底买, 伯法其, 伯大尼, 客西马尼, 各各他, 亚利马太的约瑟, 抹大拉的马利亚, 撒罗米, 希罗底, 亚比亚他, 彼拉多, 巴拉巴, 古利奈人西门（亚力山大和鲁孚的父亲）. 撒玛利亚 in prose.
 - Target ~35 KB per file; aim at 33 KB in the draft (Luke drafts ran 35-37 KB).
 
 ## 2. Shared framework (00 sets it out; chapters point back)
