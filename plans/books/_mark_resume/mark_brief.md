@@ -31,7 +31,7 @@ Files: `plans/books/mark/00.md` … `16.md`; `plans/books/mark/book.json` exists
 
 **Date.** (a) c. 65-70, after Peter's death or during Nero's persecution, before or around 70 (Irenaeus's "after the departure"; Hengel, France, Lane, Edwards; most); (b) late 50s / early 60s, if Luke used Mark and Luke-Acts is c. 62 (Robinson; some take Clement's "while Peter was preaching"). Mark 13 can be genuine prediction. Same options as Luke 00 and Acts 00; keep them consistent.
 
-**Place and readers.** Rome (Latinisms: 12:42 κοδράντης, 15:16 πραιτώριον, 15:39 κεντυρίων; explains Jewish customs 7:3-4; translates Aramaic 5:41; 7:34; 15:34): most. Galilee or Syria (Joel Marcus, Gerd Theissen): a minority. Readers facing suffering (8:34-38; 13:9-13).
+**Place and readers.** Rome (Latinisms: 12:42 κοδράντης, 15:16 πραιτώριον, 15:39 κεντυρίων; explains Jewish customs 7:3-4; translates Aramaic 5:41; 7:34; 15:34): most. Syria near Palestine (Joel Marcus, Gerd Theissen) or Galilee (Willi Marxsen, Werner Kelber): minorities. Readers facing suffering (8:34-38; 13:9-13).
 
 **Synoptic problem.** Point back to Luke 00 (导读) in one or two sentences: Mark is first on the two-source and Farrer-Goulder views and third on the Griesbach view. No re-argument.
 
