@@ -41,3 +41,4 @@ Only `plans/books/mark/book.json` is committed so far. A check build adds an emp
 ## Log
 - 2026-12-05 ~15:30 UTC: 5-hour limit hit. 00-01: theology applied; app+Chinese reports done, reviser (drafter A) interrupted before editing. 02-03: theology applied; app+Chinese reports done, not applied. 04-05: drafts nearly done (final trim). 06-07: drafts done; theology review interrupted (no report yet).
 - Decisions: 「夹心结构」, 「弥赛亚秘密」, 革利免, 乔尔·马库斯, no Chinese title for *Misquoting Jesus* (mark_brief §2).
+- After Mark: 2:10 / Luke 5:24 (Son of Man's authority to forgive) now ends Luke 05 and Mark 02: no third ending on it.
