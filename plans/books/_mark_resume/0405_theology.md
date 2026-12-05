@@ -162,3 +162,39 @@ Fix: EN: "But the question she asked on her knees he has already answered, as he
 
 ---
 Counts: **04**: must-fix 0, should-fix 3, consider 10. **05**: must-fix 3, should-fix 3, consider 12.
+
+## Applied (reviser)
+
+Date 2026-12-05. Every must-fix and should-fix item is applied in both languages, with the reviewer's wording except where noted. Verses added for the fixes were checked with `bible_lookup.py` first: Ps 106:9; Jer 9:17; Matt 9:23; Num 24:16; Gen 14:19-20; Acts 16:17; 19:13; Jas 3:7; Luke 7:50; Ezek 17:23; Mark 16:5.
+
+**04.md**
+- S1: Ezek 17:23 is now the lead text, and Ezek 31:6 and Dan 4:12 are named as felled proud trees.
+- S2: the aorist "hear" of the other soils and the stronger "accept" are added. The ::zh says 不定过去时 (WORKFLOW form) and 不是同一个词 (WORKFLOW: 词, not 字).
+- S3: "照原样" and "soften / as spoken" are removed.
+- C1: 原文 is added, and Ps 106:9 is cited in both languages.
+- C2: "word for word" with Jonah 1:10; "nearly so" with 1:16.
+- C3: the reference is now Matt 12:40-41, with the third-day rising added.
+- C4: Peter is now "among the disciples who said it".
+- C5: the Targum's later date is noted, with its older synagogue renderings.
+- C6: the question begins to be answered at 8:29 and is answered fully at 15:39.
+- C7: "a rare harvest".
+- C8: the gloss 「自己」 has no quote marks now.
+- C9: the cushion is now an eyewitness detail.
+- C10: the ingathering clause is added.
+
+**05.md**
+- M1: Rabbi Judah, the c. AD 200 date, Jer 9:17 and Matt 9:23.
+- M2: the Luke 8:43 variant is noted; Col 4:14 is now Paul's statement; the motive is labeled a guess.
+- M3: 能 / ἴσχυεν is linked to the 「壮士」 of 3:27, and 制伏 to taming animals (Jas 3:7). The ::zh says 词根 and 用的词 (WORKFLOW: 词). The EN parity line is also applied.
+- S1: Gen 14:19-20, Num 24:16, Dan 3:26 and Acts 16:17; "several times", not "often".
+- S2: 15:24 now shares a word with 5:27-30, not the same garment. "Bearing our sins and our shame" is added, and "nothing to cover him" is removed.
+- S3: Luke 7:50 is used in the EN ending to show the saved / made well step, with the matching ::zh parenthesis.
+- C1: 夹心结构 and 弥赛亚秘密 are written without quote marks.
+- C2 through C11: all applied ("under Roman rule"; "a formula" with Acts 19:13; Deut 14:8 for uncleanness; "in the woman's story"; Matt 9:22 and Luke 8:48 for the same event; Decapolis "mostly east of the Jordan" in ::zh; the pigs request granted; 也许 / "perhaps"; 少年人 at 16:6 to match the EN; "the name Jesus had given her before everyone").
+- C12: not applied. The 5:23 παρακαλεῖ link and the 1:7 "mightier" echo would each add a sentence, and the file is already over the size target. The 3:27 strong-man link (M3) carries the same thread.
+
+**Checks**
+- check_cuv_quotes: only speech, the slogan and the prayer are flagged.
+- Build and pytest: 37 passed. `plans/books.json` was restored afterwards.
+- Every new reference resolves to the intended book.
+- Sizes after trimming elsewhere to stay size-neutral: 04 35,712 bytes; 05 36,555 bytes.
