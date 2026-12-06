@@ -76,3 +76,6 @@ Saved by the coordinator from the reviewer's reply (the reviewer may not write f
   - C5: applied.
   - C6: applied as 「羞于再到神面前」, not 「再进神的家」, to keep 13 distinct from Luke 02 (application note).
   - C7: applied. 「他低声说」 is in. After Ps 121:4 I added 「神的儿子成了会疲倦的人，那一夜却为他的门徒醒着。」, worded with 神的儿子 rather than 神 to keep the incarnation precise. 「那天凌晨老人在台阶上躺了二十分钟」 is in.
+
+## Recheck
+12-R1 (should-fix) applied: 「这些年的骄傲和推托，也在他所担当的罪里面；他的血能把这一切洗净。」 13: 通顺可用.
