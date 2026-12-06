@@ -242,3 +242,12 @@ If you have the NA28 apparatus to hand: Codex Bezae (D), Θ and 565 move "for it
 Counts: 14.md: 1 must-fix, 0 should-fix, 3 consider. 15.md: 0 must-fix, 1 should-fix, 5 consider. 16.md: 2 must-fix, 2 should-fix, 5 consider.
 
 Size: 14 changes are net neutral with the offset given. 15-C1/C2 add about 250 bytes, offset by the cut given. 16 has about 1.6 KB of headroom; M1, M2, S1 and S2 together add about 1.2 KB.
+
+## Applied (reviser)
+
+All must-fix and should-fix items are applied in both languages, with the reviewer's wording.
+- 14: M1 (14:50 is "one of the barest"). C1, C2 (Jaubert balance, with the 1 John 2 pointer cut as the offset) and C3 (「改革宗（例如加尔文）」).
+- 15: S1 (「本研读所用的和合本经文」). C1 (both halves of Calvin's 2.16.11), C2 (Colwell caveat, with point 4's last sentence cut as the offset), C3 (opening of a psalm) and C5 (「许多释经者」; 「有人指出」 on the mock coronation).
+- 16: M1 (Codex Bobiensis alone; Greek manuscripts and versions with both endings), M2 (the poison line has no parallel; quoted verbatim from CUV 16:18), S1 (γάρ / Mark's explanatory habit in the 深读; meditation now says 「值得留意」 / "notice the order") and S2 (husband's body; 1 Cor 15:20, verified). C1 (rolling stones uncommon), C2 (perfect participle hedged, 1 Cor 2:2 and Gal 3:1), C3 (惧怕、惊奇) and C4 (baptism commanded, Matt 28:19).
+- Not applied: 15-C4 (the John 19:14 "third hour" manuscripts were not verified here) and 16-C5 (unverified, as instructed).
+- Checks: check_cuv_quotes flags only meditation dialogue and 降在阴间. Build and tests pass (37). books.json restored. Sizes: 14 = 35.1 KB, 15 = 35.1 KB, 16 = 34.8 KB.
