@@ -174,3 +174,40 @@ Net changes if all must-fix and should-fix items are applied with the suggested 
 
 - **12:** ready after must-fix items (12-M1; should-fix 12-S1, 12-S2 recommended before publishing).
 - **13:** ready after must-fix items (13-M1; should-fix 13-S1 recommended before publishing).
+
+## Applied (reviser)
+
+Applied in both languages. Sizes after revision: 12 = 35.8 KB, 13 = 35.8 KB.
+
+**12**
+- 12-M1: Shen now agrees that "Jesus is the Son of God who died on the cross for sinners".
+- 12-S1:
+  - The meditation now says "led out and crucified".
+  - The Matthew/Luke order and Heb 13:12 「在城门外受苦」 were added to 深读 point 4.
+  - The 11:9 Hosanna sentence was dropped as the offset.
+- 12-S2: the reviewer's Ps 110 sentence replaces the old hedge. The "See further Luke 20" pointer was dropped.
+- 12-C1 and 12-C2: applied.
+- 12-C4: the 「不必先……才」 shape is replaced by 「他的血足以洗净，连这十年的拖延也包括在内」 / "these ten years of delay included".
+- 12-C3: no change needed.
+- Further trims to offset the additions:
+  - Mark's "they marveled" line and the Tertullian sentence (Luke 20 pointer kept).
+  - The explanation that Scripture then had no chapter divisions.
+  - The gloss on the word Shema.
+
+**13**
+- 13-M1: the reviewer's kenosis wording is applied. It now says "divine attributes" and "added, not subtracted; attributes inseparable from God".
+- 13-S1: the flight objection was added to the AD 70 bullet. The "driven from home" line was dropped as the offset.
+- 13-C1: applied ("truly did not know, and willingly accepted that limit").
+- 13-C2: John 21:17 is replaced by John 2:25 「他知道人心里所存的」.
+- 13-C3: the evening failure is now the Lord's announcement at table.
+- 13-C4: applied ("Matthew 24:15 has the neuter").
+- Not applied:
+  - 13-C5: Mark 08 already cites Tacitus.
+  - 13-C6: left to the application reviewer.
+  - The optional midnight note in point 4: left out for length.
+- Small trims elsewhere to offset the additions. "Two days later" now reads "two days after this discourse".
+
+**Checks**
+- check_cuv_quotes.py: only meditation dialogue is flagged.
+- The build and 37 tests pass.
+- plans/books.json was restored after the build.
