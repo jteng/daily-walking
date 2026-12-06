@@ -119,3 +119,32 @@ Further small offsets if needed: paragraph 2, 「到了早晨，扫地的大姐�
 ## Verdicts
 - **12.md:** lands well after should-fix items (12-S1).
 - **13.md:** lands well after should-fix items (13-S1).
+
+## Applied (reviser)
+
+Applied in both languages. Sizes after revision: 12 = 35.9 KB, 13 = 36.2 KB.
+
+**12**
+- 12-S1:
+  - (a) The fear is now "he could no longer sit in the pew as the judge", combined with Chinese 12-C2 ("a sinner who needed saving").
+  - (b) The notebook prayer and the baptism class replace the conversation with his daughter. No pastor appears in the scene.
+  - (c) The next paragraph now opens "what Mr. Shen wrote that night".
+  - The thumbs-up was dropped as the offset.
+- 12-C1: added "perhaps baptized long ago".
+- 12-C2: applied, combined with Chinese 12-C3. The reader is now told to confess sin and repent, and the sentence ends 「他的血洗得净」 / "his blood washes them clean".
+- 12-C3: Shen now teaches philosophy. Sermon critiques are now about arguments, and "he could lecture for an hour on that sentence".
+- Offsets: the Isa 5:2 quotation, the Hos 6:6 quotation and the "most quoted OT text" sentence were shortened to references.
+
+**13**
+- 13-S1:
+  - (a) The Exodus paragraph now has both halves of Exod 12:42 (CUV and ESV verbatim), "first the LORD keeps watch; then his people", and "took on a deeper meaning".
+  - (b) Added the coming master and "longing to see his face".
+- 13-C1: the first listing of the four hours in the meditation is collapsed. "He knew their weakness better than they did" is dropped, and paragraph 2's morning line is shortened.
+- 13-C2: noted. I added no "coming back to church" line. Chinese 13-C6 is worded as 「羞于再到神面前」 / "ashamed to come before God again", not "God's house", to keep 13 distinct from Luke 02.
+- The ending now avoids 「为的是那些睡着的人」. It closes on 「那要回来的家主，就是那一夜醒着的主」 / "The master of the house who is coming back is the Lord who stayed awake that night."
+- Offsets: the Tacitus detail is shortened to a pointer to Mark 08, the 1 Maccabees sentence is compressed, and a few small trims were made in the meditation.
+
+**Checks**
+- check_cuv_quotes.py: only meditation dialogue and Shen's prayer are flagged.
+- The build and 37 tests pass.
+- plans/books.json was restored after the build.

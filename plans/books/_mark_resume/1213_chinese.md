@@ -46,3 +46,33 @@ Saved by the coordinator from the reviewer's reply (the reviewer may not write f
 
 ## 应当保留
 12：园主的忍耐；「我没问仪式，我问你信不信耶稣」；「园主的忍耐比你的长」；报警不可为面子遮掩；不可用寡妇逼穷人奉献。13：逼迫是福音传开的道路；点名东方闪电；岗亭、大字版新约等细节；四更对上受难之夜；物业也该安排轮休；最后的祷告。
+
+## Applied (reviser)
+
+**12**
+- Should-fix: S1-S6 applied as worded. English was changed where the meaning changed:
+  - S2: "give to God the self that bears his image".
+  - S3: "applying the Shema's 'God' and 'Lord' to the Father and to Jesus".
+  - S4: "the King of the kingdom stood before him".
+- Consider items:
+  - C1: applied.
+  - C2: applied ("a sinner who needed saving"), folded into the application rewrite of the fear sentence.
+  - C3: applied, folded into application 12-C2.
+  - C4: applied.
+  - C5: applied.
+  - C6: applied in Chinese.
+
+**13**
+- Should-fix:
+  - S1: applied 「耶稣说」. The sentence 「他比门徒更清楚……」 was dropped per application 13-C1.
+  - S2: applied.
+  - S3: applied. The final sentences now use 主 throughout. The ending clause was replaced (application note on "for them" endings) with 「那要回来的家主，就是那一夜醒着的主。」
+  - S4-S7: applied.
+- Consider items:
+  - C1: applied, with 13:10 added to the English shape paragraph.
+  - C2: applied.
+  - C3: applied.
+  - C4: applied.
+  - C5: applied.
+  - C6: applied as 「羞于再到神面前」, not 「再进神的家」, to keep 13 distinct from Luke 02 (application note).
+  - C7: applied. 「他低声说」 is in. After Ps 121:4 I added 「神的儿子成了会疲倦的人，那一夜却为他的门徒醒着。」, worded with 神的儿子 rather than 神 to keep the incarnation precise. 「那天凌晨老人在台阶上躺了二十分钟」 is in.
