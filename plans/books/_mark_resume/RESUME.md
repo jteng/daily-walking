@@ -12,18 +12,18 @@ Columns: draft / theology / application / Chinese / published. `—` not started
 
 | File | Batch | Draft | Theology | Application | Chinese | Published |
 |---|---|---|---|---|---|---|
-| 00 | 1 | ok | ok | ok | ok | ok (branch; PR #52 awaiting merge) |
-| 01 | 1 | ok | ok | ok | ok | ok (branch; PR #52 awaiting merge) |
-| 02 | 1 | ok | ok | ok | ok | ok (branch; PR #52 awaiting merge) |
-| 03 | 1 | ok | ok | ok | ok | ok (branch; PR #52 awaiting merge) |
-| 04 | 2 | ok | wip | — | — | — |
-| 05 | 2 | ok | wip | — | — | — |
-| 06 | 2 | ok | ok | wip | wip | — |
-| 07 | 2 | ok | ok | wip | wip | — |
-| 08 | 3 | — | — | — | — | — |
-| 09 | 3 | — | — | — | — | — |
-| 10 | 3 | — | — | — | — | — |
-| 11 | 3 | — | — | — | — | — |
+| 00 | 1 | ok | ok | ok | ok | ok (live, PR #52 merged) |
+| 01 | 1 | ok | ok | ok | ok | ok (live, PR #52 merged) |
+| 02 | 1 | ok | ok | ok | ok | ok (live, PR #52 merged) |
+| 03 | 1 | ok | ok | ok | ok | ok (live, PR #52 merged) |
+| 04 | 2 | ok | ok | fix (0405_application.md) | fix (0405_chinese.md) | — |
+| 05 | 2 | ok | ok | fix (0405_application.md) | fix (0405_chinese.md) | — |
+| 06 | 2 | ok | ok | ok | ok | publishing |
+| 07 | 2 | ok | ok | ok | ok | publishing |
+| 08 | 3 | wip | — | — | — | — |
+| 09 | 3 | wip | — | — | — | — |
+| 10 | 3 | wip | — | — | — | — |
+| 11 | 3 | wip | — | — | — | — |
 | 12 | 4 | — | — | — | — | — |
 | 13 | 4 | — | — | — | — | — |
 | 14 | 4 | — | — | — | — | — |
@@ -43,3 +43,4 @@ Only `plans/books/mark/book.json` is committed so far. A check build adds an emp
 - Decisions: 「夹心结构」, 「弥赛亚秘密」, 革利免, 乔尔·马库斯, no Chinese title for *Misquoting Jesus* (mark_brief §2).
 - After Mark: 2:10 / Luke 5:24 (Son of Man's authority to forgive) now ends Luke 05 and Mark 02: no third ending on it.
 - 00-03 published to branch (13e864d, 20e78e9; Mark = 4 entries). PR #52 open; merging was blocked by the session's permission check, user asked to merge or allow merging.
+- 2026-12-06 11:30 UTC: resumed after limit pause (reset 03:50). PR #52 merged by the user (00-03 live). Merging is blocked for this session: each new publish needs a PR the user merges, unless permission is granted.
