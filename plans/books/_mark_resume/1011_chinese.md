@@ -86,7 +86,7 @@ Checked against `0001_chinese.md` §0 and `mark_brief.md` §1-2 and its closing 
 
 **10-C8. The 14:24 sentence now trails after the debate about the extent of the atonement** (深读 10:32-45, point 5): move 「设立圣餐时，他又说他的血「为多人流出来」（14:24）。」 to just before 「至于基督的死……」. This keeps the point on substitution and ends on the pointer to 1 John 2.
 
-**10-C9. 「进时城，人们就要欢呼」: 就要 reads as "is about to", and the colon does not show the link** (深读 10:46-52, point 2)
+**10-C9. 「进城时，人们就要欢呼」: 就要 reads as "is about to", and the colon does not show the link** (深读 10:46-52, point 2)
 - Replacement: 「这一次耶稣没有叫他住口；接着进城时，众人也要欢呼「那将要来的我祖大卫之国」（11:10）。」
 
 **10-C10. 「为了给孩子洗澡，她冲婆婆吼过」 can be misread as "in order to bathe the baby"** (默想, paragraph 3)
