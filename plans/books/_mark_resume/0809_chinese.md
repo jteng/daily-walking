@@ -179,3 +179,38 @@
 **08:** M1 applied (（12:10）). S1-S7 all applied; S2, S4, S5 with matching English ("see Mark 2"; "at that meeting eleven years ago"; "confess this before God and repent"). C1-C10 all applied (C7 adds *opisō mou* in English too; C9 English "his living as a driver was gone"). The paragraph touched by S4 also takes the application reviewer's 08-C1 ending (8:34), and the cross paragraph follows application 08-S1.
 **09:** S1-S4 applied (S1 English: "that word the disciples did not want to hear"). C1-C6, C8-C11 applied (C2 English sharpened too; C11 English shortened to match). C7: superseded by the coordinator's choice of 区图书馆 (application 09-S3). The step paragraph follows application 09-S1, so C6's 星期 is used there (星期 only; 星期三 no longer occurs).
 Build + pytest 37 passed; books.json restored.
+
+## Recheck
+
+范围：只复查改写后新写的默想句子和要点。CUV 引文检查：所有标为 NOT FOUND 的都是人物的对白，或者没有加引号的俗语。新加的经文引文（8:34；15:13）都和和合本一致。
+
+### plans/books/mark/08.md
+
+没有 must-fix 或 should-fix。下面这些新句子都通顺：
+- 讲 8:34 的那一句（「那位讲员的话，耶稣从来没有说过……」）
+- 「三月里的一个晚上」那一段
+- 祷告里的「求你赦免我，也不要让我儿子因为我离开你。」
+- 「血还没有流，他已经说明是为谁流的；潘弟兄刚才求的赦免，就在这杯里。」
+
+**结论：通顺可用。**
+
+### plans/books/mark/09.md
+
+**R09-S1（should-fix）。巴拉巴那一段的末句。**「心服口服」通常用于被别人的道理说服，放在这里不贴切。「就带着」读起来像是在叙述她已经这样做了，而英文的意思是「她可以」。
+- 原句：「她用不着等自己心服口服了再来，就带着那句话和那份不甘心，求他赦免。」
+- 改写：「她不必等到心里完全服了才来；她可以带着那句话和那份不甘心，求他赦免。」
+- EN: none (the English "She does not have to wait until her heart agrees; she can bring…" already matches).
+
+下面这些新句子都通顺：
+- 「孟姊妹三十九岁，在区图书馆上班」
+- 巴拉巴那一段的其余部分（15:11、13；「全耶路撒冷没有人要他」）
+- 「也许你在这样的屋子里做过一阵……」
+- 「你可以告诉一个信得过的人，也可以报警。」
+- 行动的那一段（「想带查经并没有错，错的是那句话」写得好）
+- 「阿姨在屋那头哄着别的孩子」
+- 结尾（「那位曾经没有人要、甘心作众人末后的主」）
+- 9:33-41 和 9:42-50 的要点
+
+**结论：改了 R09-S1 以后通顺可用。**
+
+计数：08 must-fix 0，should-fix 0；09 must-fix 0，should-fix 1。我没有跑 build，books.json 没有改动。
