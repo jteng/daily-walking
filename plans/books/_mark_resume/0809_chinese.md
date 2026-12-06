@@ -173,3 +173,9 @@
 
 - `plans/books/mark/08.md`：修改后可用（must-fix 1，should-fix 7，consider 10）
 - `plans/books/mark/09.md`：修改后可用（must-fix 0，should-fix 4，consider 11）
+
+## Applied (reviser)
+
+**08:** M1 applied (（12:10）). S1-S7 all applied; S2, S4, S5 with matching English ("see Mark 2"; "at that meeting eleven years ago"; "confess this before God and repent"). C1-C10 all applied (C7 adds *opisō mou* in English too; C9 English "his living as a driver was gone"). The paragraph touched by S4 also takes the application reviewer's 08-C1 ending (8:34), and the cross paragraph follows application 08-S1.
+**09:** S1-S4 applied (S1 English: "that word the disciples did not want to hear"). C1-C6, C8-C11 applied (C2 English sharpened too; C11 English shortened to match). C7: superseded by the coordinator's choice of 区图书馆 (application 09-S3). The step paragraph follows application 09-S1, so C6's 星期 is used there (星期 only; 星期三 no longer occurs).
+Build + pytest 37 passed; books.json restored.

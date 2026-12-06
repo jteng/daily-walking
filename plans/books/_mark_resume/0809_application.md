@@ -141,3 +141,14 @@ EN: Perhaps you too have ranked kinds of service; perhaps you served in a room l
 ## Verdicts
 - 08.md: lands well after should-fix items.
 - 09.md: lands well after should-fix items.
+
+## Applied (reviser)
+
+- 08-S1: applied as written (14:24 cup answers his prayer; sin list and 「三天后，他复活了」 removed), both languages.
+- 08-C1: applied (speaker's promise set against 8:34). 08-C2: applied (March evening; reads on through Mark). 08-C3: applied (son in the prayer).
+- 09-S1: applied as written (learns from the retired auntie at the door; "not switching this season"; wanting to teach not wrong); auntie placed in the closing scene. Chinese 09-C6 merged (这个星期).
+- 09-S2: applied (Barabbas, 15:11, 13 verified; ending → 「曾经没有人要、甘心作众人末后的主」). 
+- 09-S3: applied (区图书馆 / district library), per coordinator.
+- 09-C1, C2, C3, C4: applied.
+- Size offsets: 08 dropped the twelve/seven guess sentence (「比较稳妥的是」 → 「要紧的是」); 09 dropped the 9:50 closing sentence, "God remembers the smallest things", "sternest sayings" and shortened the innocence sentence.
+Sizes: 08 35.3 KB, 09 35.7 KB. Quote check: speech/prayer flags only. Build + pytest: 37 passed; books.json restored.
