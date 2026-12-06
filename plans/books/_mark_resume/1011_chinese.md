@@ -191,3 +191,58 @@ None.
 **Cuts for size, both languages**
 - Mark 10: the 本章脉络 sentence restating the two requests; the "pastors… parents" line at 10:42-44; and in the meditation, "those people were not necessarily bad".
 - Mark 11: "these arrangements were useful in themselves"; "answering a question with a question was a rabbinic method".
+
+---
+
+## Recheck (revised sentences only)
+
+Scope: only the sentences the coordinator listed. No text inside Scripture quotation marks is changed. Every replacement is no longer than the original.
+
+### plans/books/mark/10.md
+
+No must-fix.
+
+The following read naturally and need no change:
+- 「在一家外贸公司做跟单」
+- 「为了给孩子洗澡的事」
+- 「耶稣要巴底买亲口说出来。」
+- the crisis paragraph
+- 「你也可以去找你身边的那一位……」
+
+**10-R1 (should-fix). 「这些也求你可怜我」: 可怜 goes with a person, not with "these things", so the clause is awkward** (默想, the prayer)
+- Original: 「我冲婆婆吼过，对丈夫说过狠话；这些也求你可怜我，赦免我。」
+- Replacement: 「我冲婆婆吼过，对丈夫说过狠话，求你可怜我，赦免我这些罪。」
+- EN: none (check that the English reads "have mercy on me and forgive me these sins").
+
+**10-R2 (should-fix). 「他早就知道，却没有转身。」 now follows 「她这几个月说过的狠话，也都在那杯里」, so it reads as if what he knew was her words, not the road to death** (默想, last paragraph)
+- Original: 「那条路的尽头，那杯是他一个人喝的：被交给外邦人，被戏弄，被杀。她这几个月说过的狠话，也都在那杯里。他早就知道，却没有转身。他没有嫌她喊得太晚、喊得不好听；」
+- Replacement: 「那条路的尽头，那杯是他一个人喝的：被交给外邦人，被戏弄，被杀；他早就知道，却没有转身。她这几个月说过的狠话，也都在那杯里。他没有嫌她喊得太晚、喊得不好听；」
+- EN: move "He knew it all along and did not turn back" to directly after "mocked, killed", if the English has the same order.
+
+### plans/books/mark/11.md
+
+No must-fix.
+
+The following need no change:
+- 「如果你自己就是坐在后排、散会就走、没有人问过你名字的人……」
+- 「耶稣在8:31说要弃绝他的，正是这三种人；他们合起来，就是公会的成员。」
+
+**11-R1 (should-fix). 「那颗……的心，也能……得赦免」: in Chinese church usage, sins are forgiven and the heart is cleansed or renewed. "A heart forgiven" is an odd pairing, and the sin is not named as sin** (默想, the cross paragraph)
+- Original: 「梁执事那颗把祷告挤成两分钟、把那家人放在最后一排的心，也能在这位主面前得赦免，因为主在十字架上是替他被拆毁的。」
+- Replacement: 「梁执事把祷告挤成两分钟、把那家人放在最后一排，这罪也能在这位主面前得赦免，因为主在十字架上是替他被拆毁的。」
+- EN: "Liang's squeezing prayer into two minutes and putting that family in the back row: this sin too can be forgiven…" (if the English says "his heart … forgiven").
+
+**11-R2 (should-fix). 「四个人」 does not add up: 梁执事, his wife, the mother and the child make four, but the family is 一家四口, and the earlier text gives no sign that the father and the second child were out** (Saturday paragraph)
+- Original: 「四个人在那间十平方米的屋子里低下头，」
+- Replacement: 「大家在那间十平方米的屋子里低下头，」
+- EN: "four of them" → "they all" (if present).
+
+The rest of the Saturday paragraph reads well. He confesses to God aloud in front of her (「是我的错」), prays for the child by name, and 「补上了那个迟了六个礼拜的祷告」 is a good closing line. Keep all of it.
+
+### Recheck verdict
+
+- `plans/books/mark/10.md`: 修改后可用 (must-fix 0, should-fix 2). Both are one-clause edits. No re-review is needed after they are applied.
+- `plans/books/mark/11.md`: 修改后可用 (must-fix 0, should-fix 2). Both are one-clause edits. No re-review is needed after they are applied.
+
+## Recheck applied
+10-R1, 10-R2, 11-R1, 11-R2 applied in both languages.
