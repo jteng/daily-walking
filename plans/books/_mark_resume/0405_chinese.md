@@ -130,3 +130,26 @@ Scope: the `::zh` body of `plans/books/mark/04.md` and `plans/books/mark/05.md`.
 - The prayer, ending with 「我是你的女儿吗？」, and the short line 「小组长没有往后退。」
 
 **05.md verdict: 修改后可用** (0 must-fix, 5 should-fix, 4 consider). Net size change: about zero (S3 and S5 add about 25 characters, and the C items are length-neutral).
+
+## Applied (reviser)
+
+Date 2026-12-06.
+
+**04.md**
+- M1 applied: 拿1:16 / "Jonah 1:16", with the duplicate reference dropped. Both now resolve to Jonah at build.
+- S1: superseded by application S3, which rewrote that clause as 「也是那位沉到审判的大水底下、又从那里上来的神的儿子。」 The long 的-chain is gone.
+- S2 and S3 applied.
+- C1-C7 applied.
+- C8: the first half is applied (「无论是哪一种……」). The second half lapsed: the pastor scene was replaced (application S2) by Xia and his wife kneeling to confess together.
+- C9 applied in both languages.
+
+**05.md**
+- S1 and S2 applied.
+- S3 applied in both languages, with Luke 7:50 removed. The ::zh ending now reads 「……和那天在人群里一样；那里的「救」，不只是病好了，也是整个人蒙拯救：」.
+- S4 applied, merged with application S3 (Isa 53:3).
+- S5 applied in both languages.
+- C1 and C2 applied; C2 also in the EN.
+- C3: superseded by application C2: 「也许你也有一样藏起来的病；也许你就是那个往后退了半步的人。停下来寻找躲藏者的主，也不撇下退了半步的人。」
+- C4 applied.
+
+New meditation sentences (from the application review) are listed in the coordinator report for a recheck.
