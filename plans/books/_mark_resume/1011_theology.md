@@ -240,3 +240,28 @@ No must-fix items.
 - **11.md:** ready after must-fix items (11-M1). Also apply 11-S1.
 
 Counts: 10.md: 0 must-fix, 1 should-fix, 7 consider. 11.md: 1 must-fix, 1 should-fix, 7 consider.
+
+## Applied (reviser)
+
+All items applied to both languages unless noted.
+
+- **10-S1:** office point added to the safeguarding sentence (zh/en).
+- **10-C1:** "innocent party" added (1 Cor 07 not changed in this pass).
+- **10-C2:** Herodias alternative added (Josephus).
+- **10-C3:** *anti* "basic sense: in place of, in exchange for" (zh without inner quote marks).
+- **10-C4:** only "your faith has made you well" said to match 5:34.
+- **10-C5:** "perhaps the same people" hedge in the 深读; meditation unchanged.
+- **10-C6:** Rabbouni hedged ("often taken as warmer, more reverent").
+- **10-C7:** 120、110.
+- To offset size in 10, I cut the clause "many take it of the suffering that will engulf him" after "baptize = overwhelmed" (10:38).
+- **11-M1:** zh now reads 「马可在全书开头引过玛拉基书3:1的上半节（可1:2），那节接着说：「……」（玛3:1）」. Checked with add_book_to_body: it resolves to 可1:2 / 玛3:1.
+- **11-S1:** 「旧约里分别出来归神用的牲畜」 with 申21:3 added (zh/en).
+- **11-C1:** eunuch "monument and a name" kept separate from the foreigners brought to the mountain.
+- **11-C2:** "some" plus the 1:2-3 link instead of "the LORD himself" from the place name.
+- **11-C3:** zh note that the CUV of Isaiah reads 万民 (same word in the original).
+- **11-C4:** Mount of Olives (Zech 14:4) added as a third reading of 11:23.
+- **11-C5:** one-cleansing view split into the majority (thematic) and the minority (John's timing original), shortened.
+- **11-C6:** *palin* named; m. *Berakhot* 9.5 and the cultic-vessel reading of 11:16 added.
+- **11-C7:** "because on the cross he was destroyed in Deacon Liang's place" added.
+
+Sizes: 10.md 35.5 KB, 11.md 35.5 KB. check_cuv_quotes: only speech and slogans are flagged. Build plus pytest: 37 passed; books.json restored.
