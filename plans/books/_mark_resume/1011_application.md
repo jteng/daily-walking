@@ -116,3 +116,17 @@ EN: On any of these readings, God can do what people think impossible.
 - The "不必先……才能回到神面前 / 才配" formula is in 01, 06, 09, 10 and 11: retire it after this batch.
 - Confession prayers ending 「求你赦免我」 are in 02, 05, 08 and 10, and in-person apologies to a slighted person in 03, 06, 09 and 11: vary both in 12-16.
 - Logistics companies and accountants are now used (08, 09, 10).
+
+## Applied (reviser)
+
+All items are applied to both languages, with the Chinese-review fixes folded in.
+
+- **10-S1:** Yuan is now 外贸公司跟单 / an order coordinator at a foreign-trade company. This keeps her away from the logistics jobs in 08 and the earlier 09.
+- **10-S2:** the crisis line now names her own thought as the signal to get help. Chinese 10-S6 is folded in: 急救或报警电话（在中国大陆是120、110）, 当地的心理援助热线.
+- **10-S3:** the ending is rewritten on the cup (10:38), and the "third day" tag is dropped. To avoid the "listing sins before the blood" shape (Notes, 08-09 review), her sins are folded into one phrase: 「她这几个月说过的狠话，也都在那杯里」 / "The harsh words she has spoken these months were in that cup too."
+- **10-C1:** the prayer now reads 「这些也求你可怜我，赦免我」.
+- **10-C2:** reduced to 「耶稣要巴底买亲口说出来」.
+- **11-S1:** the forgiveness sentence now names the heart, not the meetings, as one subject, not a list: 「梁执事那颗把祷告挤成两分钟、把那家人放在最后一排的心，也能在这位主面前得赦免，因为主在十字架上是替他被拆毁的。」 The 「不必先……」 clause is removed.
+- **11-C1:** the step is the late prayer: confession within prayer in the family's hearing, then prayer for the boy by name. The woman's line is kept after the prayer, using Chinese 11-C9's 本地人/外地人 wording in both languages.
+- **11-C2:** the back-row reader is now "whose name no one has asked".
+- **11-C3:** 不论哪一种读法 / "On any of these readings".

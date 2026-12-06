@@ -175,3 +175,19 @@ None.
 
 - `plans/books/mark/10.md`: 修改后可用 (must-fix 1, should-fix 6, consider 12)
 - `plans/books/mark/11.md`: 修改后可用 (must-fix 0, should-fix 5, consider 10)
+
+## Applied (reviser)
+
+**Mark 10**
+- 10-M1 (离婚书篇) and should-fix S1-S6 are applied. For S6, the wording is folded into the application rewrite of the crisis line.
+- Consider items C1-C10 and C12 are applied: 进耶利哥还是出耶利哥; 10:18耶稣的反问; the 要点 with EN; C5 with EN; 第十四、十五章; the 14:24 move in both languages; 8:22-10:52 with a hyphen; 沙买学派/希列学派.
+- C11 is covered by the application rewrite of the ending.
+- For S4, I used the fallback 「「多人的赎价」，原文直译是代替多人的赎价」 to avoid a quoted gloss.
+
+**Mark 11**
+- S1-S5 are applied. S4 follows the application 11-S1 wording, with the subject made explicit (主……替他).
+- C1-C10 are applied. C9 is used in the rewritten Saturday paragraph, in both languages. C6 is reworded as 「耶稣在8:31说要弃绝他的，正是这三种人；他们合起来，就是公会的成员。」
+
+**Cuts for size, both languages**
+- Mark 10: the 本章脉络 sentence restating the two requests; the "pastors… parents" line at 10:42-44; and in the meditation, "those people were not necessarily bad".
+- Mark 11: "these arrangements were useful in themselves"; "answering a question with a question was a rabbinic method".
