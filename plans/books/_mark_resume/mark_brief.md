@@ -120,3 +120,4 @@ Per pair: draft → theology → (application ∥ Chinese) → revise → re-rev
 - John 10:11 is John 10's pivot: not used.
 - Write 七十士译本 (not 希腊文旧约) and 英文钦定本 (not 英王钦定本). 7:16: the repo's CUV XML lacks it, but many printed 和合本 editions carry 7:16 (「有耳可听的，就应当听！」): say so in a hedged way («不少和合本印本有这一节»), with ℵ and B lacking it.
 - A son's guilt toward an aged mother is in 04 and 07: not again. 04-07 all end their story with a church leader (pastor, deacons): vary in 08-16.
+- 本书N:N is read as Joshua (书): write 本书第N章N节 or a bare （N:N）.
