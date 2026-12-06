@@ -142,7 +142,7 @@ No must-fix items.
 **Problem:** 1 Sam 6:7 is a Philistine act in a historical book, not Mosaic law. Deut 21:3 is the second legal text.
 
 **Fix:**
-- zh: 「旧约里分别出来归神用的牲畜，常是「未曾负轭」的（民19:2；申21:3；撒上6:7）。」 Check 申21:3 with `bible_lookup.py 5:21:3`. The CUV phrase there is 「未曾负轭」 too. If the wording differs, drop the quote marks.
+- zh: 「旧约里分别出来归神用的牲畜，常是「未曾负轭」的（民19:2；申21:3；撒上6:7）。」 Checked: CUV 申21:3 also reads 「未曾负轭」, so the quote marks stand. The ESV of Deut 21:3 reads differently ("has not pulled in a yoke"), but the English quotation can stay because Num 19:2 carries it.
 - en: "In the Old Testament, animals set apart for God's use were often ones on which 'a yoke has never come' (Num 19:2; Deut 21:3; 1 Sam 6:7)."
 
 ### 11-C1 (consider). Isa 56: the foreigners are brought to the holy mountain; the eunuchs are given a name
