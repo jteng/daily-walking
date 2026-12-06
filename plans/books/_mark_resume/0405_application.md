@@ -144,3 +144,26 @@ Problem: The guess does nothing for the application, and the paragraph's pastora
 - `plans/books/mark/05.md`: **lands well after should-fix items** (must-fix 0, should-fix 3, consider 3).
 
 For the brief's section 5 / "Notes from reviews" after applying: John 3:16 (04, the 「丧命」/「灭亡」 link) and Isa 53:3 (05) become meditation verses; "guilt toward an aged parent" is in 04 and 07; the small-group hand-holding is 05's step; a spouse confession is 04's step.
+
+## Applied (reviser)
+
+Date 2026-12-06. Applied in both languages unless noted.
+
+**John 3:16 check.** Before using John 3:16, I searched the 默想 / Meditation sections of every book. It is not a pivot or an ending anywhere: john/03 builds its meditation on Num 21:9, and the only other use is a passing 「神爱世人」 in ephesians/03. Isa 53:3 was checked the same way. I looked up both verses with `bible_lookup.py` before quoting them.
+
+**04.md**
+- S1 applied as worded: John 3:16 and 「丧命」 / 「灭亡」 replace the "bore X's sins" list. The ::zh quotes John 3:16 up to 「不致灭亡」 and passes the quote check.
+- S2 applied: Xia tells his wife, and she answers, "I blamed God too". The pastor scene is removed.
+- S3 applied: the triad ends "went down under the waters of judgment and came up again". This replaces the line that the Chinese reviewer's S1 also targeted, so it covers that item too.
+- C1 applied (lament vs unbelief), merged into the same sentence that Chinese C8 touched.
+- C2: no file change. "Guilt toward an aged parent" is already in the brief's "Notes from reviews".
+
+**05.md**
+- S1: the prayer is applied as worded. Forgiveness now covers the master, the tuition and using God as a remedy; the hiding is a separate request, 「不必再躲」.
+- S2: applied. At the small group she holds out her hands, and the leader scene is removed.
+- S3: Isa 53:3 is applied, merged with Chinese S4. The garment sentence now says the match is in the Greek.
+- C1: the Luke 7:50 parenthesis is removed in both languages, merged with Chinese S3. The ::zh now carries the salvation sense of 「救」, as the EN does.
+- C2: applied. It replaces Chinese C3.
+- C3: the guess about Luke the physician is cut, along with the Col 4:14 sentence. The manuscript note stays.
+
+Sizes: 04 is 36,102 bytes and 05 is 36,009 bytes. Quote check, build and pytest all pass (37 passed), and `plans/books.json` was restored.

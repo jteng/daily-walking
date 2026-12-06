@@ -130,3 +130,50 @@ Scope: the `::zh` body of `plans/books/mark/04.md` and `plans/books/mark/05.md`.
 - The prayer, ending with 「我是你的女儿吗？」, and the short line 「小组长没有往后退。」
 
 **05.md verdict: 修改后可用** (0 must-fix, 5 should-fix, 4 consider). Net size change: about zero (S3 and S5 add about 25 characters, and the C items are length-neutral).
+
+## Applied (reviser)
+
+Date 2026-12-06.
+
+**04.md**
+- M1 applied: 拿1:16 / "Jonah 1:16", with the duplicate reference dropped. Both now resolve to Jonah at build.
+- S1: superseded by application S3, which rewrote that clause as 「也是那位沉到审判的大水底下、又从那里上来的神的儿子。」 The long 的-chain is gone.
+- S2 and S3 applied.
+- C1-C7 applied.
+- C8: the first half is applied (「无论是哪一种……」). The second half lapsed: the pastor scene was replaced (application S2) by Xia and his wife kneeling to confess together.
+- C9 applied in both languages.
+
+**05.md**
+- S1 and S2 applied.
+- S3 applied in both languages, with Luke 7:50 removed. The ::zh ending now reads 「……和那天在人群里一样；那里的「救」，不只是病好了，也是整个人蒙拯救：」.
+- S4 applied, merged with application S3 (Isa 53:3).
+- S5 applied in both languages.
+- C1 and C2 applied; C2 also in the EN.
+- C3: superseded by application C2: 「也许你也有一样藏起来的病；也许你就是那个往后退了半步的人。停下来寻找躲藏者的主，也不撇下退了半步的人。」
+- C4 applied.
+
+New meditation sentences (from the application review) are listed in the coordinator report for a recheck.
+
+## Recheck (chinese-reviewer, 2026-12-06)
+
+Scope: the ::zh 默想 of 04 and 05, especially the newly written passages, plus a spot-check of the earlier must-fix and should-fix items.
+
+**Earlier items: all applied correctly.**
+- 04-M1: the Chinese now reads 「和拿1:16也几乎一样」 and the English reads "nearly so in Jonah 1:16". Neither file has a bare 1:16 left.
+- 04-S1/S2/S3 are in, now as 「沉到审判的大水底下、又从那里上来的神的儿子」, 「要渡海的是耶稣自己」 and 「拉扯大」.
+- 05-S1 to S5 are all in. The Luke 7:50 aside is gone, and the ending now explains 「救」.
+- `check_cuv_quotes` flags only the meditation's own speech and the prayer, as expected. 赛53:3 「好像被人掩面不看的一样」 and the 约3:16 clause match the CUV.
+
+**New passages.** All of them read naturally. I found no translationese, and the call to repentance and the gospel ground are both clear.
+- 04, the cross paragraph: 「丧命」/「灭亡」 links 4:38 to John 3:16 well. 「这样的主，不是不顾我们的主」 is a firm ending to the paragraph.
+- 04, the wife's line 「那天晚上，我心里也怪过神」: true to life. It also moves the step away from the pastor without sounding preachy.
+- 04, 「喊出来本身不是罪，喊声里的不信才是」: the line is clear and theologically precise.
+- 05: the prayer, the 15:24 / 赛53:3 contrast (「躲着不叫人看见的是她，被人掩面不看的却是他」), the small-group hand that is not let go, and 「病到第五年，她信了主」 are all good. Keep them.
+
+**Optional (consider only; no English change):**
+1. 04 cross paragraph: 「一个固执不肯撤离、在黑暗里怀疑神管不管他的人，也在其中。」 Here 「在其中」 is a little loose → 「一个固执不肯撤离、在黑暗里怀疑神管不管他的人，也在这「一切信他的」里面。」
+2. 05: 「耶稣要给她的更多：面对面来到他跟前。」 → 「耶稣要给她的更多：叫她面对面来到他跟前。」 This gives the gift a clear grammatical subject.
+3. 05, the 「大师」 line: 骗钱 appears twice in one sentence. 「有人借着「医治」骗钱，可以报警。」 → 「被骗了钱，可以报警。」
+
+**Verdict: 04.md 通顺可用; 05.md 通顺可用.** (0 must-fix, 0 should-fix, 3 consider)
+- Coordinator applied all three recheck considers.
