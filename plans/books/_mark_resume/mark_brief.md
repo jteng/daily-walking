@@ -122,3 +122,9 @@ Per pair: draft → theology → (application ∥ Chinese) → revise → re-rev
 - A son's guilt toward an aged mother is in 04 and 07: not again. 04-07 all end their story with a church leader (pastor, deacons): vary in 08-16.
 - 本书N:N is read as Joshua (书): write 本书第N章N节 or a bare （N:N）.
 - From the 08-09 application review: 14:24 (08) and 15:11, 13 (Barabbas, 09) are now meditation verses. Phrase shapes now overused: listing the character's sins before the blood (02, 08, 11); 「第三天他复活了」 tag (04, 08, 10); 「不必先……才能回到他面前」 (01, 06, 09, 11); the spitting image (07); phoning to apologize and asking someone to sit / be with me (03, 09). Jobs used: 物流园 (08), 物流公司会计 (10).
+
+### From 12-16 application reviews
+- In-person apology to the wronged person now closes 03, 06, 09, 13, 15 (14 rewritten so the other person comes to her): retire this beat for later books.
+- 12 and 15 were too alike (respected man ~50 fearing colleagues; young person's direct question): 12 now turns in his notebook (judging idol), 15 on standing and authority (尊贵的议士), age 52; 12 is philosophy (14 literature).
+- 13 ending 「为的是那些睡着的人」 echoes the "for me" endings; 16 must not end with a figure outdoors whispering 「主啊」 (13's shape).
+- New meditation verses: Exod 12:42, Ps 121:4 (13); Heb 10:19 (15, if applied); 1 Cor 15:20, 15:3 (16).
