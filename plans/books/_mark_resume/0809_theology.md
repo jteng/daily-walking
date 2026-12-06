@@ -132,3 +132,26 @@ Sound: Fudge and Stott (tentative) for conditionalism; Augustine, WCF 33 (and Re
 - The full safeguarding list and the survivor line ("it was not your fault").
 - The meditation's gospel: Christ despised (9:12; 15:19), dying for those who argued over greatness, forgiveness before humility.
 - Language parity good apart from 09 S1.
+
+## Applied (reviser)
+
+**08** (35.2 KB)
+- S1: basket sizes no longer stated; the two words, Acts 9:25 ("could be big enough to hold a man") and Matt 16:9-10 added, both languages.
+- S2: Vincent Taylor (文森特·泰勒) for the doublet view; William Lane and Robert Gundry (威廉·莱恩、罗伯特·冈德里) for two events. Offset applied ("attractive" clause cut).
+- C1: applied: the atoning cross only Jesus bore (10:45; Luke 9).
+- C2: applied, but the LXX number is written in words (「七十士译本编为第一百一十七篇第22节」 / "Psalm 117, verse 22, in the Septuagint's numbering"): "117:22" broke both reference tests (read as Mark 117:22).
+- C3: applied (按手或摸他; sent home, not into the village).
+- C4: applied (参太4:10「撒但，退去吧」 / Matt 4:10 "Be gone, Satan!"; verified).
+- C5: applied (sin is the verdict on Christ and pulling his son away, not lament); "not just words spoken in anger" dropped.
+
+**09** (35.3 KB)
+- S1: applied. ::zh omits the ESV's English words (WORKFLOW: no ESV wording in ::zh); otherwise as suggested. Offset: "Mark's account is the longest..." sentence cut.
+- S2: applied ("in his name").
+- C1: not applied: printed 和合本 editions not confirmed here; coordinator to check a printed copy.
+- C2: applied (西奈抄本的原抄写者 / "the original hand of Codex Sinaiticus") in the 9:29 note.
+- C3: applied (参5:41-42).
+- C4: applied (Matt 25:46, verified).
+- C5: alternative reading (judgment fire, continuing v. 48) applied; scribal addition not re-added (it was cut for size in drafting).
+- C6: applied in 深读 and meditation (no standing; "could not work" removed).
+
+Checks: check_cuv_quotes flags only meditation speech, prayer and 「家丑不可外扬」; build + pytest 37 passed; plans/books.json restored.
