@@ -153,7 +153,7 @@ resume folder before the release commit.
 - A bare reference right after a character that is also a book abbreviation is read as that book: 「记得11:11」 becomes Ruth (得), 「多5:3」 Titus. Put a non-abbreviation word before bare references (「保罗在11:11说」).
 - The tooltip only knows the app's abbreviations: write 1 John as 约一, not 约壹. A bare reference right after another book's reference (「创1:1……1:18」) is read as that book; write 「本章18节」.
 - CUV and ESV versification can differ (e.g. Rom 16:23–24). Check the tooltip target.
-- Spell names and places as the CUV does (克劳第, 非罗罗古, 基利司布). Keep 该撒利亚 to match the Acts chapters.
+- Spell names and places as the CUV does (克劳第, 非罗罗古, 基利司布). Write 凯撒 and 凯撒利亚 (CUV XML) to match Acts; Caesarea Philippi is 凯撒利亚·腓立比.
 
 **Lists.** A "- " list may follow its lead-in line directly (no blank line); the build splits the block into a paragraph and a list. Before 2026-11-12 such lists were rendered inline as " - " text.
 
