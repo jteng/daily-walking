@@ -236,3 +236,9 @@ Per pair: draft → theology → (application ∥ Chinese) → revise → re-rev
 - (00-01 theology) Brief corrections: the CUV word 应验 occurs in ten verses but 26:54, 56 introduce no quotation; scholars count ten formula quotations (1:22-23; 2:15; 2:17-18; 2:23; 4:14-16; 8:17; 12:17-21; 13:35; 21:4-5; 27:9-10). "Son of David" is used of Jesus about ten times (1:20 is Joseph). Pennington rejects the reverential-avoidance explanation. Carson on Isa 7:14 view (b) is unconfirmed. Davies and Allison and Luz think the author an unknown Jewish Christian; do not say they hold a Matthean source.
 - (02-03 theology) Drunk-driving deaths in China are prosecuted by the state: the pressure on families is to sign a 谅解书. Use the 26:28 blood rather than "he bore X's sin" for forgiveness lines.
 - (02-03 application) Retire for the rest of Matthew: the character privately reading "this very chapter" at night (00, 01, 03, 06 already); the formula 「也许你也是这样」 (01, 03, 06; Mark 08, 16); a blood-for-sinners sentence at the same point in every meditation — vary how the cross comes in. 27:42 and 28:6 do not carry Matthew endings. 按手 by a senior on a junior reads as rank in Chinese churches.
+
+### Notes from 04-05 application review (2026-12-10)
+- No more written-verse objects (wall text, scroll, card) carrying a meditation from batch 3 (08+) on.
+- No church-platform pride (speaker, prayer leader, testimony) again until at least 21/23.
+- No 「一个……一个……」 paired-people final image again in Matthew.
+- No more miners (Mark 07, Matthew 04).
