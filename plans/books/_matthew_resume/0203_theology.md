@@ -33,3 +33,23 @@ Size: with C5, net ≈ +250 bytes; if needed cut 「许多人沿用这个说法�
 **03-C4** keep "a Jewish-Christian gospel"; no title.
 
 Keep: Humphreys/汉书; Chrysostom; Herod and Archelaus facts; France NovT 21 (1979); Stendahl; Irenaeus AH 3.9.2, Origen Cels. 1.60; Beale JETS 55 (2012); τότε ἐπληρώθη vs ἵνα/ὅπως at 2:17 and 27:9; lament without explanation; 03 doctrine, Pharisees+Sadducees five times, Ketubbot 96a, δικαιοσύνη ×7, reading (c) hedged.
+
+## Applied (reviser)
+
+All must-fix and should-fix items are applied in both languages, plus consider items 02-C1 to C8 and 03-C1 to C4.
+- 02-M1: the 八九公里 wording, combined with C5 ("Matthew records no one setting out"; the wise-men-travelled sentence is deleted).
+- 02-M2: the 谅解书 / letter-of-forgiveness wording.
+- 02-S1: the Kepler wording.
+- 02-S2: the "did not save himself so that he could save others" sentence.
+- 02-S3: 「不肯受安慰的母亲」.
+- 02-C1 to C8: applied as given. C3 names Theodotion for Dan 5:11 only.
+- 03-S1: imperfect taken as conative.
+- 03-S2: the audience is corrected to chief priests and elders (21:23, 32), Luke 7:30 is added (Pharisees and lawyers), and 12:34 / 23:33 are now said of the Pharisees and scribes.
+- 03-S3: the alternative wording, forgiveness under the 26:28 blood, followed by "Matthew does not use Paul's words, but Paul spells out the grace" before Phil 3:9. The "he bore X's sins" shape is not used.
+- 03-C1: France / Carson nuance.
+- 03-C2: bastazō "remove".
+- 03-C3: 6:1 "alms" variant.
+- 03-C4: kept as is.
+- To hold size: the Stendahl "many have adopted" clause and the Herod-the-Idumean sentence in 2:3-12 were cut.
+
+Final sizes: 02 ≈ 36.1 KB, 03 ≈ 35.6 KB. The quote check shows dialogue and prayers only. Build and tests pass (37); books.json restored.
