@@ -194,3 +194,47 @@ Line numbers below are file lines.
 - 2 Cor 8:9 with 8:20 and 27:35.
 
 **Verdict:** both 04 and 05 are ready after the must-fix items. The should-fix items are recommended before publishing.
+---
+
+## Applied (reviser)
+
+**04 (zh and en):**
+- Must-fix 1: changed to "Matthew's fifth fulfilment quotation (4:14-16; see the Introduction)".
+- Should-fix:
+  - 2: 27:40 is now "一字不差 in the original" (zh).
+  - 3: Moses parallel corrected (Moses fasted on the mountain while receiving God's word).
+  - 4: "In Matthew's account… not from Jerusalem", in §4:12-17's point line and the meditation ("after John's arrest").
+  - 5: "sit" is now idiomatic "dwell"; helplessness comes from the contexts of Ps 107 and Isa 42:7.
+  - 6: the 4:24 caveat is now balanced (medical care; Scripture takes evil spirits seriously; pray and see a doctor).
+- Consider:
+  - 7: the 28:18 link is hedged ("many notice"), and authority is "given to the suffering and risen Messiah".
+  - 8: Luke's connectives make no claim about order.
+  - 9: rabbi-choosing is now 一般.
+  - 10: "ten miracles, as usually counted"; "a group of ten cities".
+  - 11: "the time for his suffering had not yet come (see 26:18)".
+  - 12: the meditation's cross is tied to 27:45, the three hours of darkness, as crucifixion bearing the judgment on sin. I avoided a blood-for-sinners sentence, per the coordinator's note from the 02-03 review.
+  - 13: closed-mine assistance line added.
+- Small trims for length: the Luke 5 parenthesis, the mountains aside, and the Allison sentence shortened.
+
+**05 (zh and en):**
+- Must-fix 1: authorship hedged ("according to the early church's uniform tradition… (10:3)").
+- Should-fix:
+  - 2: Catechism wording as suggested.
+  - 3: Pennington wording as suggested.
+  - 4: self-harm line with pastor, hotline and 120.
+  - 5: the ending is now "those who clutch much, once they open their hands… receive his kingdom as a gift".
+  - 6: 「上个月到了退休年龄」 with no number; the sister's lay-off is now 九十年代末 (plausible if she is in her early fifties).
+- Consider:
+  - 7: Messianic Jewish parenthesis added.
+  - 8: 26:63-64 added; the CUV 26:63 wording was checked and is quoted verbatim, 「我指着永生神叫你起誓告诉我们」.
+  - 9: Wink's "third way".
+  - 10: 出自 → 呼应 / "echo" (the optional Isa 61:7 note was not added).
+  - 11: Luther parenthesis added.
+  - 12: the five blessings are listed in zh (the 六极 note was not added).
+  - 13: left for the application reviewer. The 「如果你也曾……这一节也是对你说的」 formula was replaced with a narrative line about her own unseen pride. 「站在这真相里的人」 is unchanged.
+- Small trims for length.
+
+**Checks:**
+- check_cuv_quotes: only dialogue, the 家丑不可外扬 proverb, and the pencilled 5:3-4 (verbatim CUV joined across verses) are flagged.
+- Build: 266 entries; 37 tests pass; plans/books.json restored.
+- Sizes: 04 is 37.1 KB, 05 is 37.8 KB.
