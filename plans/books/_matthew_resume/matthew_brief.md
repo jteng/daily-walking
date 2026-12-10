@@ -236,3 +236,21 @@ Per pair: draft → theology → (application ∥ Chinese) → revise → re-rev
 - (00-01 theology) Brief corrections: the CUV word 应验 occurs in ten verses but 26:54, 56 introduce no quotation; scholars count ten formula quotations (1:22-23; 2:15; 2:17-18; 2:23; 4:14-16; 8:17; 12:17-21; 13:35; 21:4-5; 27:9-10). "Son of David" is used of Jesus about ten times (1:20 is Joseph). Pennington rejects the reverential-avoidance explanation. Carson on Isa 7:14 view (b) is unconfirmed. Davies and Allison and Luz think the author an unknown Jewish Christian; do not say they hold a Matthean source.
 - (02-03 theology) Drunk-driving deaths in China are prosecuted by the state: the pressure on families is to sign a 谅解书. Use the 26:28 blood rather than "he bore X's sin" for forgiveness lines.
 - (02-03 application) Retire for the rest of Matthew: the character privately reading "this very chapter" at night (00, 01, 03, 06 already); the formula 「也许你也是这样」 (01, 03, 06; Mark 08, 16); a blood-for-sinners sentence at the same point in every meditation — vary how the cross comes in. 27:42 and 28:6 do not carry Matthew endings. 按手 by a senior on a junior reads as rank in Chinese churches.
+
+### Notes from 04-05 application review (2026-12-10)
+- No more written-verse objects (wall text, scroll, card) carrying a meditation from batch 3 (08+) on.
+- No church-platform pride (speaker, prayer leader, testimony) again until at least 21/23.
+- No 「一个……一个……」 paired-people final image again in Matthew.
+- No more miners (Mark 07, Matthew 04).
+
+### Notes from 06-07 application review (2026-12-10)
+- Cross entries used: 00/03 blood; 01 shame; 02 King on cross / death could not hold him; 04 darkness 27:45 + sealed tomb; 05 poverty, stripped garments 27:35; 06 mockery 27:43 + forsaken 27:46; 07 Ps 42:7 waves, storm-struck rock. From 08 on, avoid Matt 27:39-46 in meditations; prefer the Supper words, the curtain, Gethsemane obedience, an Isaiah 53 image, or none.
+- No parent-to-child admission as the step in 08-11 (07 uses it).
+- 05 and 06 are both church interiors; keep 09 from being a third (move scene outside the building if possible).
+- Written prayer (06) used once; don't repeat in batch 3.
+- Ps 42:7 used (07); chapter 14 must not use it or waves as a cross image.
+
+### Notes from 08-09 application review (2026-12-10)
+- Retire from 10 on: the reader-sorting paragraph ("some of you exclude / some of you are excluded", 01/08/09); adoration prayers beginning 「主啊，你……」 said by an old man at day's end (04, 08); endings in fading light on an old man's face or hands.
+- Wednesday church meetings used (06); vary weekdays.
+- Publishing check (coordinator): after every publish, count Matthew entries in the committed plans/books.json yourself (PR #56 shipped unreviewed 04-08 drafts).
