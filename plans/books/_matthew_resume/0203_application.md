@@ -21,3 +21,13 @@ Verdicts: 02 lands well after should-fix (0 must-fix, 2 should-fix, 3 consider).
 - The main character privately reading "this very chapter" at night (00, 01, 03, 06) is becoming a default: keep it out of batch 3 on.
 - 「也许你也是这样」 is in 01, 03, 06 and Mark 08, 16: vary.
 - 27:42 (= Mark 15:31) and 28:6 (= Mark 16:6) should not carry Matthew endings.
+
+## Applied (reviser)
+- 02-S1: the 27:42 and 28:6 sentences are replaced with the given wording (the theology-review S2 insertion is folded into it).
+- 02-S2: applied as given; it takes precedence over Chinese #8.
+- 02-C2: the Rachel's-hope sentence is added.
+- 02-C1 and 02-C3: no change (Stendahl kept, per the theology review).
+- 03-S1, 03-S2 and 03-S3: applied as given. S1 takes precedence over Chinese S2, and S2 is merged with Chinese #7.
+- 03-C2: skipped.
+- Night-reading frame: per the coordinator, 03 no longer has Peng reading the chapter at night. Matthew 3 is now introduced in the narrator's voice, he turns John's sentence over on a morning walk, the step falls "that evening", and the ending follows 03-S3.
+- Both languages are synced. Quote check: only dialogue and prayer are flagged. Build and tests pass (37); books.json restored.

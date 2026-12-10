@@ -256,3 +256,16 @@
 - **Names confirmed:** 克里斯特·斯滕达尔, 马克罗比乌斯《农神节》, 格雷格·毕尔 (full name at each chapter's first mention, then 毕尔), 奥斯卡·库尔曼, 狄奥多田译本.
 - **New proposals:** 伯拉纠 (not 贝拉基); 《巴比伦塔木德·婚书篇》96a.
 - **Section 0 name table started** (copy it into the brief).
+## Applied (reviser)
+- **02:** should-fix 1-7 applied. #8 is superseded by application 02-S2, which uses a similar wording. Consider 9-19 all applied:
+  - #13 uses 「每段都围绕一处旧约经文」 / "each built around", and 「他是谁」「他从哪里来」.
+  - #15 adds the 俏皮话 with the quip.
+  - #17 changes one 「放进了圣经」 to 「记在圣经里」.
+  - #18 replaces 「被控告保罗的人」 and drops the repeated half-sentence.
+  - #19 includes 星期四.
+- **03:** should-fix 1 and 3-6 applied. #6 keeps (21:23、32) per the theology review. #2 is superseded by application 03-S1, which rewrites that sentence. Consider 7-15 all applied:
+  - #7 is merged into application 03-S2.
+  - #10 uses 伯拉纠.
+  - #11 uses 《巴比伦塔木德·婚书篇》96a.
+  - #14: the second half no longer applies, because application 03-S3 replaced the last paragraph.
+- EN is synced where the meaning changed.
