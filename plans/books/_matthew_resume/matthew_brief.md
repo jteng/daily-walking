@@ -249,3 +249,8 @@ Per pair: draft → theology → (application ∥ Chinese) → revise → re-rev
 - 05 and 06 are both church interiors; keep 09 from being a third (move scene outside the building if possible).
 - Written prayer (06) used once; don't repeat in batch 3.
 - Ps 42:7 used (07); chapter 14 must not use it or waves as a cross image.
+
+### Notes from 08-09 application review (2026-12-10)
+- Retire from 10 on: the reader-sorting paragraph ("some of you exclude / some of you are excluded", 01/08/09); adoration prayers beginning 「主啊，你……」 said by an old man at day's end (04, 08); endings in fading light on an old man's face or hands.
+- Wednesday church meetings used (06); vary weekdays.
+- Publishing check (coordinator): after every publish, count Matthew entries in the committed plans/books.json yourself (PR #56 shipped unreviewed 04-08 drafts).
