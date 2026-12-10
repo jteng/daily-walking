@@ -308,3 +308,20 @@
 - /home/user/daily-walking/plans/books/matthew/09.md
 - Name table sources: /home/user/daily-walking/plans/books/_matthew_resume/0203_chinese.md, 0001_chinese.md, 0405_chinese.md, 0607_chinese.md
 - Theology review: /home/user/daily-walking/plans/books/_matthew_resume/0809_theology.md
+## Applied (reviser)
+- **08:**
+  - should-fix 08-1 (sits within the centurion story, zh + en), 08-2 (动了慈心/发怒 variant, zh + en), 08-3/08-4 (merged with application 08-C3, per coordinator), 08-5 (利未记第14章), 08-6 (人竟会宁愿……不要他留下来; en "can actually prefer").
+  - consider C1–C6 (zh); C7 (可能被赶到外边 / "may find themselves thrown outside"); C8 (猪群 = 生意、饭碗、祖传规矩, zh + en).
+  - C9: gloves removed after dressing, 这里要说清楚, bird-simile order, and the ending sentence 两千年前……今天也是对他说的 (zh + en). "A broken marriage" dropped: application 08-S1 wins.
+- **09:**
+  - should-fix 09-1 (faith, not the cloth, zh + en), 09-2 (who asks whom, zh + en), 09-3 (在马太笔下 / "In Matthew, Jesus"), 09-4 to 09-9, 09-10 (家里人 / "families"; boys keep coming to fellowship), 09-11 (zh; en "had no such love").
+  - consider C1–C6. C5 also in en. For C6 the theology-optional Isa 53:8 echo was then removed for size.
+  - C7: 一间教会, 这句话前面的经文里, the 和合本 parenthesis deleted, 也不是说不需要祭.
+  - C8: she says 「那天我对孩子们说了一句不该说的话。」 at the start of her turn at the meeting, not as the ending. The deacon line follows application 09-S1 (那个男孩的父亲，那位执事).
+  - C9: 4.4 without brackets, 从奥古斯丁以来.
+- **Trimmed for size (09):** the optional Isa 53:8 echo and LXX comparative note (both theology extras), the centurion/"two" cross-reference in 9:27-31, Ezek 34:5, and "parents trust her".
+- **Checks:**
+  - Sizes: 08 35.1 KB, 09 36.0 KB.
+  - check_cuv_quotes flags only dialogue, the prayer, the LXX renderings and the meeting admission.
+  - Build OK; books.json restored.
+  - pytest: 36 passed, 1 failed. The failure is 可12:46 in Matthew 10 (another drafter's committed file), not 08/09. It fails the same way with my changes stashed.
