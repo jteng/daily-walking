@@ -35,3 +35,8 @@ Brief errors (coordinator fixes the brief): 应验 count; "大卫的子孙 11"; 
 **C11** Asaph/Amos note is correct.
 
 Size offsets: 00 cut §6's list to five items (~250 B); 01 merge §5 (two spellings) into one sentence (~200 B).
+
+## Applied (reviser)
+- 00: M1 (ten formula quotations listed, CUV 「这就应了」 note), M2 (about ten times), M3 (one Jewish author; 27:25 the crowd's cry, not God's curse; Heermann not added), S1-S7 as worded, C1, C2, C3 (三管轮 / third engineer; engine "kept breaking down"). Offsets: M list cut to five items; intro promise sentence and the 16:21 sentence in Key Verses §3 condensed/removed; one meditation clause cut. 35.9 KB.
+- 01: M2, S8 (without the optional Rom 1:3 sentence), S9 (Carson dropped), S10 (forty-one names; David or Jechoniah counted twice), C5, C6, C7, C8, C9; "ten fulfillment quotations" now "the ten scholars usually count". Offsets: §5 spellings merged into one sentence; opening sentence of 本章脉络 and one Manasseh clause trimmed. C10 not added (size). 36.1 KB.
+- Quote check clean (01 flags only meditation dialogue / clan-rule lines); build and tests pass (37); books.json restored.
