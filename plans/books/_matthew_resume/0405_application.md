@@ -107,3 +107,26 @@ Size estimate for 05 after S1, S2, C3(a)-(c): about 2.3-2.8 KB less, so roughly 
 ## One-line verdicts
 - /home/user/daily-walking/plans/books/matthew/04.md: lands well after should-fix items
 - /home/user/daily-walking/plans/books/matthew/05.md: lands well after should-fix items
+---
+
+## Applied (reviser)
+
+All applied to 04.md and 05.md, in zh and en.
+- **B1 / 04-S2:** the wall text is gone. Each morning the wife reads aloud, using your zh/en text, and the follow-on edits are made (想着这一节; 这两句经文; 心里翻来覆去是老伴念的那两句).
+- **04-S1:** the cross sentence is now the darkness / no-lamp / sealed-tomb text. The later 「他所认识的那个黑……更深」 and its en counterpart are cut. Per the coordinator, the sentence before it now reads 「天国近了，你们应当悔改」 (Chinese review #5).
+- **04-C1:** the occupational-disease paragraph is compressed to your text.
+- **04-C2:** applied to §1 (「替他的百姓站稳」 / "for his people") and to the point line.
+- **04-C3:** superseded by coordinator decision (c). The ending is 「那位不嫌弃边地、亲自来住的主，他自己就是那光。」 (Chinese review #6), which removes the "lord of light" reading more fully than 「那位自己就是光的主」 does.
+- **04-C4:** the 5:13 forward pointer is cut, and the reference list is trimmed to 12:15 only.
+- **Extra 04 trim:** one clause about the town (school/hospital).
+- **B2 / 05-S2:** the testimony-stage sentence is cut and the pride paragraph replaced. It now opens 「她又想到妹妹」 / "Again she thought of her sister", because C3(b) already has her think of her sister.
+- **05-S1:** the paragraph is replaced with your text.
+- **05-S3:** the new 5:21-37 point line is in.
+- **05-C1:** the ending is 「严阿姨也跪了下来；姐妹两个在长椅中间，一排一排往前擦」. The earlier 蹲下来 is kept on purpose, so that the kneeling at the end is the small turn.
+- **05-C2:** applied, with (太8:20) / (Matt 8:20).
+- **05-C3:** (a), (b) and (c) are applied. The full safeguarding list remains at 5:38-48 point 3.
+- **Extra 05 trim:** the duplicate "not earned / need not wait" sentence in the closing paragraph.
+- **Sizes:**
+  - 04 is about 36.6 KB.
+  - 05 is about 37.2 KB, still above target. The Chinese review's additions (the merciful beatitude, the fuller oath sentence, longer recasts) took back part of the savings. I did not cut further into the views lists.
+- **Checks:** check_cuv_quotes flags only dialogue and non-Scripture lines. The build passes with 268 entries, and 37 tests pass. plans/books.json is restored.

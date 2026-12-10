@@ -264,3 +264,44 @@
   - Wording fixes: 「放下手」 should be 「松开手」, plus the sentences that lack a subject.
   - Mechanical fixes: the WCF citation should use dots (19.3-5, 24.5-6), and the cross-reference numerals need to become Arabic.
 - **Overlap with the application review:** whether Guo's unbelief and Mrs. Yan's pride should end in explicit repentance or prayer in the meditations.
+---
+
+## Applied (reviser)
+
+**04: every item applied**
+- #1: 参太2:15.
+- #2: the connectives sentence now turns on *tote*/*palin*; the en is adjusted to match.
+- #3: the colon-stacked sentence is split.
+- #4: applied in zh; the en now opens "On the other hand".
+- #5: 「你们应当悔改」 / "Repent" is restored in the 4:12-17 point line and in the meditation, zh and en. Per coordinator decision (a), there is no separate repentance scene.
+- #6: the ending is 「他自己就是那光」, per coordinator decision (c). This supersedes application 04-C3.
+- #7: U+00B7.
+- #8: Arabic numerals throughout. 「第三章末了……第四章一开始」 is kept.
+- #9: applied.
+- #10: applied, combined with #5. To avoid saying 开口 twice, the final clause is 「是光来到他们中间，对他们说：……」.
+- #11: applied. The reference list is also trimmed to 12:15, per application 04-C4.
+- #12: applied.
+- #13: applied.
+- #14: applied.
+- #15: Zebedee and the 4:23-25 point line are applied. 「百姓最先被掳走」 no longer applies, because application 04-S2 replaced that paragraph.
+- #16: applied.
+
+**05**
+- #1: applied. 「第五章分成三段」 is now 「本章分成三段」.
+- #2 and #3: applied.
+- #4: applied in zh and en.
+- #5: 次等信徒 and 若当中 are in. The 「为了」 sentence was removed entirely when application 05-C3(a) shortened the 5:32 safeguarding to a pointer to 5:38-48 point 3, which already has 为了.
+- #6: superseded by application 05-C2. That rewrite drops the 「放下手」 clause altogether and puts the 2 Cor 8:9 gift ("成为富足") in the main clause.
+- #7: WCF 19.3-5 and 24.5-6.
+- #8: Arabic numerals.
+- #9 and #10: applied. The Catholic bullet is also shortened, per application 05-C3(c).
+- #11: the merciful line (参18:33) is added in zh and en, and the 清心 sentence is recast.
+- #12, #13 and #14: applied.
+- #15: all five applied. The en 5:13-20 point line now reads "then they live as salt and light".
+- #16: applied, and the hotline is kept generic (coordinator decision d).
+- #17: resolved by application 05-C1. Yan crouches first and kneels at the end, so the change of posture is now the deliberate turn, not an inconsistency.
+- #18: (太8:20) / (Matt 8:20).
+- #19: no prayer added, per coordinator decision (b). Her turn is carried by S1 (empty hands held out to God) and C1 (she kneels).
+- #20: no change.
+
+**Checks:** verse_refs resolves 参太2:15, 太12:15, 参太18:33, 太5:38-48 and 太8:20 correctly. check_cuv_quotes is clean apart from dialogue and non-Scripture lines. The build and tests pass, and plans/books.json is restored.

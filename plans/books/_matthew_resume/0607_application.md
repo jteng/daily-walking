@@ -131,3 +131,10 @@ That is the device retired after Luke 01, 02 and 05 ("character meets this very 
 - **Settings:** 05 (cleaning the church) and 06 (a prayer meeting) are both inside a church, back to back. Batch 3 should keep 09's smoking-youths scene from adding a third church interior. It could take place outside the building.
 - **Retired devices:** none of 「也许你也是这样」, a blood sentence or a night reading appears in 06 or 07. The written prayer in 06 is fine once, but do not repeat it in batch 3.
 - **"For me" endings:** none in this pair.
+## Applied (reviser)
+- 06-S1: sermon-series/read-aloud device removed; her long-memorised 「进你的内屋，关上门」 verse returns on the walk home, and the sentence before it lands on her (zh/en as given).
+- 06-C1 added (the thanks were sincere; she came to live on them). 06-C2 appended to the 6:19-34 要点. 06-C3: no change.
+- 06 size: Didache 8.1 clause deleted; doxology paragraph rewritten (Chinese C3), so the duplicate "biblical" clause is gone. Also cut the trumpet/left-hand sentence, the 4:1 sentence in 6:13, the walls sentence in 6:19, and the 6:7-15 clause in the outline (the outline now reads 祷告（包括主祷文）). The closing 「一个受洗半年，一个带了八年」 pair was removed per the 04-05 note on paired-people final images.
+- 07-S1 applied (「倒下的不是他」 / "he was not the one who had fallen"). 07-C1 kept. 07-C2 applied to the 7:1-6 要点. 07-C3 noted for ch. 14.
+- 07 size: Didache 1.1 and the 28:18 closing sentence deleted; also cut Deut 13:1-3, the Judas sentence in 7:21-23 §1, and the dry-riverbed sentence.
+- Sizes: 06 35.9 KB, 07 36.0 KB. Quote check: only dialogue, prayer, the slogan, Hillel and 《论语》. Build and 37 tests pass; books.json restored.
