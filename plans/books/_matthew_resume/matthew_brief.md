@@ -231,3 +231,7 @@ Per pair: draft → theology → (application ∥ Chinese) → revise → re-rev
 4. Surnames as proposed; 葛 in reserve.
 5. Chrysostom: 屈梭多模 (seven earlier books vs three for 金口约翰). W. D. Davies never bare 戴维斯 (write 戴维斯与艾利森 with full names at first mention, as the Chinese reviewer confirms). Stott / Lloyd-Jones titles: the Chinese reviewer confirms or the text gives the English title only.
 6. Batches as proposed.
+
+## Notes from reviews
+- (00-01 theology) Brief corrections: the CUV word 应验 occurs in ten verses but 26:54, 56 introduce no quotation; scholars count ten formula quotations (1:22-23; 2:15; 2:17-18; 2:23; 4:14-16; 8:17; 12:17-21; 13:35; 21:4-5; 27:9-10). "Son of David" is used of Jesus about ten times (1:20 is Joseph). Pennington rejects the reverential-avoidance explanation. Carson on Isa 7:14 view (b) is unconfirmed. Davies and Allison and Luz think the author an unknown Jewish Christian; do not say they hold a Matthean source.
+- (02-03 theology) Drunk-driving deaths in China are prosecuted by the state: the pressure on families is to sign a 谅解书. Use the 26:28 blood rather than "he bore X's sin" for forgiveness lines.
