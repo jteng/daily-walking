@@ -242,3 +242,10 @@ Per pair: draft → theology → (application ∥ Chinese) → revise → re-rev
 - No church-platform pride (speaker, prayer leader, testimony) again until at least 21/23.
 - No 「一个……一个……」 paired-people final image again in Matthew.
 - No more miners (Mark 07, Matthew 04).
+
+### Notes from 06-07 application review (2026-12-10)
+- Cross entries used: 00/03 blood; 01 shame; 02 King on cross / death could not hold him; 04 darkness 27:45 + sealed tomb; 05 poverty, stripped garments 27:35; 06 mockery 27:43 + forsaken 27:46; 07 Ps 42:7 waves, storm-struck rock. From 08 on, avoid Matt 27:39-46 in meditations; prefer the Supper words, the curtain, Gethsemane obedience, an Isaiah 53 image, or none.
+- No parent-to-child admission as the step in 08-11 (07 uses it).
+- 05 and 06 are both church interiors; keep 09 from being a third (move scene outside the building if possible).
+- Written prayer (06) used once; don't repeat in batch 3.
+- Ps 42:7 used (07); chapter 14 must not use it or waves as a cross image.
