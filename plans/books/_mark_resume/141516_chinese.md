@@ -56,3 +56,11 @@ Saved by the coordinator from the reviewer's reply (the reviewer may not write f
 
 ## 应当保留
 14：「枉费」一句；「显摆」里有一点是真的；「耶稣不是说穷人可以不管」。15：「我信数据」；「不只是性格谨慎，而是罪」；先有福音后有行动；面馆认错；职业界限提醒；三一论一段。16：清明细节；「马可没有应许都会滚开」；「只有一座坟……是空的」；「我们今天能读到这件事，本身就说明她们后来说了」。
+
+## Applied (reviser)
+
+- 14: M1 (stray half-width space removed), S1, S2 (with app 14-C1), S3, S4 (both bullets). C1 (ending, with the third 「被预先膏了去安葬的主」 dropped), C2 (圣餐建立在主舍身流血的死上), C3 (Barr sentence), C4, C5 (heading 屋里的「我是」). C6 not applied (size).
+- 15: S1 (inside the app 15-S2 rewrite), S2, S3 (Colwell sentence plus "a son of God"), S4. C1, C2, C3 (last sentence), C4, C5 (both).
+- 16: M1 (last line), M2 (记念那位从死里复活的主), S1 (grave talk, plus the optional answer to the son, folded into the app 16-S3 rewrite), S2 to S5. C1 (meditation keeps only the order sentence), C2 (app wording: death and the sin that makes death fearful), C3 (印证), C4 (14:28 sentence; Freer Logion).
+- 《古旧十架》 was removed deliberately during the size trim of the first draft.
+- Quotes checked (only dialogue and 降在阴间 flagged). Build and tests pass; books.json restored.

@@ -150,3 +150,17 @@ EN: But Mark tells us how large the stone was only after saying it had been roll
 - 12 and 15 both centre on a respected professional man near fifty who hides from colleagues, then speaks one sentence of confession; 15-S1 separates them by diagnosis and age.
 - 13 and 16 are both adoration chapters ending with a figure standing outdoors whispering 「主啊，……」; 16-S3 changes the frame.
 - Heb 10:19 (坦然) becomes a meditation verse in Mark 15 if 15-S2 is applied.
+
+## Applied (reviser)
+
+All should-fix items are applied in both languages.
+- 14-S1: the brother comes to her at the prayer meeting; she no longer goes to apologize. 14-S2: the number is removed, and "leave her name off the card" is added.
+- 15-S1: Ding is 52, and his idol is the weight his word carries in the department. 15-S2: the curtain paragraph is rewritten around Heb 10:19 「坦然」, verified as 58:10:19; the 「先……才能」 opening is gone.
+- 16-S1, S2 and S3: the last line is 「主啊，你不在坟墓里，你活着。」 The largest stone is named as death and sin, and God raised the crucified Jesus. The closing paragraph is rewritten: no talking to the headstone, a direct answer to the son, and the word "got out" after 16:8.
+
+Considers:
+- 14-C1 (merged with Chinese 14-S2), 14-C2 (phone scene now face to face).
+- 15-C1 (apology kept).
+- 16-C1 (16:5-8 要点 now ends on the 16:7 promise), 16-C2 (meditation's repeat of the 深读 trimmed).
+
+For 15, §4 (the title counted five times) is folded into §3 to offset the size. Sizes: 14 = 35.7 KB, 15 = 35.5 KB, 16 = 35.4 KB. Build and tests pass; books.json restored.
