@@ -174,3 +174,51 @@ Cuts a–k total about 2.5 KB. Adding a trim of the 7:1-6 §4 closing sentence (
 - **The 07 meditation:** the rock is Christ, not my effort; the developer and the bank get no policy commentary; the lawful-petition line is right.
 
 **Verdict:** 06 ready; 07 ready (apply the should-fix items, and make the size cuts before publishing).
+---
+
+## Applied (reviser)
+
+**06 (zh and en):**
+- Should-fix: S1–S4 applied as worded.
+  - S1: merit wording now names Catechism 2010 and WCF 16.5–6, with "differ on whether it is merit".
+  - S2: the fathers' eucharistic reading is now older than the Vulgate; the zh 由此 is gone.
+  - S3: "has not truly received God's forgiveness" (18:34–35), plus the solemn-warning line.
+  - S4: "forsaken in our place, our hypocrisy included".
+- Consider C1–C6 applied:
+  - C1: most scholars judge 6:13b not original; ESV footnote; CUV readers are not misled.
+  - C2: Latin fathers (Augustine) read "evil".
+  - C3: "a Pharisee" in Luke 18:12, and en "only".
+  - C4: Didache "hypocrites" probably means non-Christian Jews.
+  - C5: Isa 26:20 added (CUV 「进入内室，关上门」 checked).
+  - C6: mud brick or mud-mortared stone.
+- Cuts:
+  - Didache three-times-a-day clause.
+  - 「连自己也不必一直记着账」.
+  - The 26:44 example.
+  - The meditation's generalizing sentence ("such people are not only in the front row…"), which also removes a reader-address device.
+- Size: 37.0 KB.
+
+**07 (zh and en):**
+- Should-fix: S1–S4 applied.
+  - S1: Isa 28:16 applied to Christ, with Rom 9:33 and 1 Pet 2:6.
+  - S2: the 7:23 paragraph is reworded as suggested.
+  - S3: Lev 19:18 with 太22:39. I wrote 太22:39 explicitly, because a bare 22:39 after 利19:18 would be read as Leviticus.
+  - S4: "the judgment we deserved".
+- Consider:
+  - C1: 两种理解.
+  - C2: Hillel story date added.
+  - C3: new heart through his death and resurrection.
+  - C4: Deut 30:15 now leads. The reviewer's suggested zh wording was not CUV; I used the looked-up CUV text 「看哪，我今日将生与福，死与祸，陈明在你面前」 / ESV "See, I have set before you today life and good, death and evil", with 30:19, Ps 1:6 and Jer 21:8 as see-also.
+  - C5: "judging from later rabbinic writings".
+  - C6: no change.
+- Cuts a–k all made, plus the 7:1-6 §4 closing sentence and the 7:28-29 repetition.
+- Also: changed 「可是第三天，坟墓空了」 / "But on the third day the tomb was empty" to 「可是坟墓没有留住他」 / "But the tomb could not hold him", to avoid the retired third-day tag.
+- Size: 36.2 KB.
+
+**Safeguarding:** the lines at 6:14-15, 7:1 and 7:13-20 §4 are kept unchanged.
+
+**Checks:**
+- check_cuv_quotes: only dialogue, prayers, 家丑不可外扬 and the 论语 lines are flagged.
+- Build: 267 entries; 37 tests pass; plans/books.json unchanged after restore.
+
+**Note for the application reviewer:** 06's meditation still has the character reading 6:5-6 aloud at the prayer meeting while the sermons are on Matthew 6. That is close to the "character meets this very chapter in church" device banned after Luke; I left the scene, since it was not in the theology review.
