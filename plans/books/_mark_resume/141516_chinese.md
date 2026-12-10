@@ -64,3 +64,6 @@ Saved by the coordinator from the reviewer's reply (the reviewer may not write f
 - 16: M1 (last line), M2 (记念那位从死里复活的主), S1 (grave talk, plus the optional answer to the son, folded into the app 16-S3 rewrite), S2 to S5. C1 (meditation keeps only the order sentence), C2 (app wording: death and the sin that makes death fearful), C3 (印证), C4 (14:28 sentence; Freer Logion).
 - 《古旧十架》 was removed deliberately during the size trim of the first draft.
 - Quotes checked (only dialogue and 降在阴间 flagged). Build and tests pass; books.json restored.
+
+## Recheck
+14 通顺可用. 15: 2 should-fix (R1 「科里的事，他一句话就能定下来」; R2 「不是约瑟心里那道怕人的幔子，而是圣殿里神的幔子」, 「至高者已经接纳了丁弟兄」). 16: 3 should-fix (R1 「在原文里」; R2 「等他再来、叫死人复活的那一天」; R3 「她心里只有一句敬拜：」). All applied, English matched.
