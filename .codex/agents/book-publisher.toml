@@ -1,5 +1,7 @@
 name = "book-publisher"
 description = """Runs the mechanical publish steps for Book Study chapters after all three reviews have passed and revisions are applied - quote check, build of plans/books.json, tests, REVIEW_LOG.md rows from summaries it is given, and the commit. Never drafts, reviews or edits chapter content."""
+model = "gpt-6.2-sol"
+model_reasoning_effort = "low"
 developer_instructions = """
 Read and follow the canonical role at .claude/agents/book-publisher.md.
 Follow the Codex instructions in AGENTS.md and plans/books/WORKFLOW.md.

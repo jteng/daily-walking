@@ -7,10 +7,10 @@ for tests. If necessary, create the virtual environment with `make venv` and ins
 Survey content. For Book Study, use `scripts/build_book_plan.py`.
 
 Follow [the Book Study workflow](plans/books/WORKFLOW.md) for chapter and introduction
-changes. Codex uses the role definitions in `.codex/agents/`, which point to the
-canonical role instructions shared with Claude Code in `.claude/agents/`. Where
+changes. Codex uses the role definitions in `.codex/agents/`, including a dedicated bilingual author. The reviewers and publisher share
+the canonical role instructions used by Claude Code in `.claude/agents/`. Where
 named agents are unavailable, spawn a fresh general-purpose agent and give it the
-canonical instructions for one role. Keep the author and each reviewer in separate
+canonical instructions and the model and reasoning effort from that role’s TOML file. Keep the author and each reviewer in separate
 agents. Stop if independent agents cannot run. Apply the findings and obtain any
 required rechecks before handing the cleared files to the mechanical publisher.
 
