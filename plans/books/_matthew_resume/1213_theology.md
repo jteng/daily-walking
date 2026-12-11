@@ -223,3 +223,21 @@ Files: /home/user/daily-walking/plans/books/matthew/12.md and /home/user/daily-w
 - **Both meditations.** Grace-centred and pastorally safe. 12 points to Christ's body and blood and to the Servant's name; 13 corrects transactional, prosperity-style faith without promising success.
 
 **Verdict:** ready after must-fix items (12-M1; 13-M1). The should-fix items (12-S1, 12-S2, 13-S1, 13-S2) are also recommended before publishing.
+
+**Applied (reviser).**
+- **12:**
+- M1 applied (the 6:33 note in zh and en).
+- S1 applied with the reviewer's wording; the OCD / 12:34 distinction is kept.
+- S2 applied (Trinity clause).
+- C1 (b. Shabbat 128b), C2 (Exod 20:10), C3 (Gregory the Great / CCC 1031), C5 (Exod 8:19), C6 (ἕως wording) and C7 (Mark 15:42; written 参太27:62 / "see Matt 27:62" to avoid a Mark-inheritance trap) applied.
+- C4 skipped for size.
+- C8 skipped by coordinator decision (12356 unverified; the crisis wording stays as it was).
+- Meditation: the bus scene is now one small step; the later Sunday is framed as several weeks into treatment; "all" now names Peter and "the other disciples" (Judas kept out).
+- **13:**
+- M1 applied ("finds" a hidden treasure; disciples leave everything, 4:20, 22; 19:27-29).
+- S1 applied (*hina* often read as purpose, see Mark 4; *hoti* cause; parables also as judgment, 13:12).
+- S2 applied (no safe storage and war; 25:18, 25).
+- C1, C2, C3 (with 那少年人), C5 (1 Chr 25:2; the zh notes that the CUV's 「唱歌」 renders "prophesied"), C6 (Pliny, *NH* 9.106) and C8 applied.
+- C9 applied as a passing ransom clause (20:28) in the Heb 12:2 paragraph.
+- C4 and C7 skipped for size.
+- Both files trimmed in 深读 to offset the additions: 12.md is 36.4 KB and 13.md 36.3 KB. `check_cuv_quotes` is clean apart from dialogue, the build and pytest pass (275 entries, 37 passed), and books.json is restored.
