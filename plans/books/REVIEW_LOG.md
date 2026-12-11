@@ -479,3 +479,6 @@ Each entry records an independent `theology-reviewer` pass (see WORKFLOW.md).
 | Genesis 01 | 2026-12-11 | theology (Carson/Packer) | ready | Retained the two great lights and clarified the Gen 2:4 idiom and the limit of the day pairings. Preferred the revision in a blind comparison and passed the final recheck. |
 | Genesis 01 | 2026-12-11 | application (Keller/Piper) | lands well | The fifth-day blessing anchors birdsong and gratitude. Preferred the revision in a blind comparison and passed the final recheck. |
 | Genesis 01 | 2026-12-11 | Chinese (Stephen Tong lens) | 通顺可用 | Revised the phrasing for numbered days and the question about effects on people and creatures. Preferred the revision in a blind comparison and passed the final recheck. |
+| Genesis 02 | 2026-12-11 | theology (Carson/Packer) | ready | Corrected the description of the first recorded speech and the distinction about where the man was formed, and clarified the wording on marriage. |
+| Genesis 02 | 2026-12-11 | application (Keller/Piper) | lands well | Presented marriage and singleness as gifts and kept the widow’s thumbprint and resurrection hope. |
+| Genesis 02 | 2026-12-11 | Chinese (Stephen Tong lens) | 通顺可用 | Clarified solitude, the return to dust at death, and the dignity of the woman as helper. |
