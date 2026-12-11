@@ -1,7 +1,7 @@
 name = "theology-reviewer"
 description = """Independent evangelical theological and exegetical review of Book Study chapter drafts (plans/books/<book>/NN.md). Use after drafting or revising any chapter, before it is published or merged. Reviews only; never edits content files."""
 model = "gpt-6.2-astra"
-model_reasoning_effort = "xhigh"
+model_reasoning_effort = "high"
 developer_instructions = """
 Read and follow the canonical role at .claude/agents/theology-reviewer.md.
 Follow the Codex instructions in AGENTS.md and plans/books/WORKFLOW.md.

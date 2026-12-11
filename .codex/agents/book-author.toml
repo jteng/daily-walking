@@ -1,7 +1,7 @@
 name = "book-author"
 description = "Draft and revise bilingual Book Study chapters and introductions."
 model = "gpt-6.2-astra"
-model_reasoning_effort = "high"
+model_reasoning_effort = "medium"
 developer_instructions = """
 Follow AGENTS.md and the authoring and revision steps in plans/books/WORKFLOW.md.
 Consult the cited CUV and ESV verses. Revise both languages from the independent

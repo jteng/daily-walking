@@ -12,11 +12,11 @@ repository roles in `.codex/agents/` with these model and reasoning-effort setti
 
 | Role | Model | Effort | Responsibility |
 | --- | --- | --- | --- |
-| book-author | gpt-6.2-astra | high | Draft and revise both languages |
-| theology-reviewer | gpt-6.2-astra | xhigh | Check doctrine, exegesis, references, quotations and parity |
-| application-reviewer | gpt-6.2-astra | high | Evaluate pastoral application |
-| chinese-reviewer | gpt-6.2-astra | high | Review Chinese prose and cultural fit |
-| book-publisher | gpt-6.2-sol | medium | Run release checks, build, test, log and commit |
+| book-author | gpt-6.2-astra | medium | Draft and revise both languages |
+| theology-reviewer | gpt-6.2-astra | high | Check doctrine, exegesis, references, quotations and parity |
+| application-reviewer | gpt-6.2-astra | medium | Evaluate pastoral application |
+| chinese-reviewer | gpt-6.2-astra | medium | Review Chinese prose and cultural fit |
+| book-publisher | gpt-6.2-sol | low | Run release checks, build, test, log and commit |
 
 The coordinating session assigns the five roles and verifies deployment. When
 spawning general-purpose agents, pass the role's model and effort explicitly.
