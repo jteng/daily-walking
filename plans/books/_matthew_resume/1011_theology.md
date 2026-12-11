@@ -377,3 +377,61 @@ The cuts total about 2.4–2.5 KB. The additions (11-M1, 11-S1, 11-S3) cost abou
 - The meditation: sin named and covered by Isa 53:5; getting help framed as humility; ending on adoration of the gentle and lowly Lord, not on a task.
 
 **Verdict:** 10 is ready after must-fix items; 11 is ready after must-fix items. No further theology pass is needed unless the 11 cuts change substance.
+---
+
+## Applied (reviser)
+
+**Matthew 10** (36.6 KB):
+- **10-M1:** applied the review's Acts wording, with Acts 22:19 plus 2 Cor 11:24, in zh and en.
+- **10-S1:** the 迦南奈人 note now says it has nothing to do with 迦南人 and that Luke 6:15 and Acts 1:13 translate it 奋锐党. EN adds: not "Canaanite"; Luke and Acts have "the Zealot".
+- **10-S2:** 5:9 is replaced with the house greeting of peace (10:12-13), paraphrased without quote marks because 「愿这一家平安」 is not CUV.
+- **10-S3:** added Deut 6:5 and 33:9, with CUV 「论自己的父母说：我未曾看见」.
+- **10-S4:** added the references (26:75; 28:10、16).
+- **Consider items applied:**
+  - **C1:** the authorship hedge, with 导读.
+  - **C2:** 可能曾经恨罗马.
+  - **C3:** Luke 10:7 with 1 Tim 5:18.
+  - **C4:** Schweitzer's own logic. No scholar is named for (丙).
+  - **C5:** the chapter 25 "brothers" note.
+  - **C6:** 20:28 ransom in the meditation.
+  - **C7:** quote marks removed from 不要带拐杖.
+- **Cuts:**
+  - Micah's last clause.
+  - The 11:1 closing-formula paragraph.
+  - The staff pointer, which duplicated 本章脉络.
+  - The 10:19-20 sermon-prep sentence.
+- The Mark 12:46 reference fix from the earlier coordinator note stays in place.
+
+**Matthew 11** (36.1 KB):
+- **Must-fix:**
+  - **11-M1:** the *kardia* wording, with the CUV 26:38 note.
+  - **11-M2:** the Matthew-only sentence now includes 11:14-15 and 11:23下-24.
+- **Should-fix:**
+  - **S1:** the fathers and Calvin are now included.
+  - **S2:** 许多解经家认为; the 11:19 link is dropped.
+  - **S3:** the sage, not Wisdom, is the speaker, and the book is marked 次经.
+  - **S4:** *chrēstos* now means serviceable or easy to wear. Fitted-yoke language is marked as a preacher's image, and "fits / 合身" is removed from the 要点 and the meditation.
+  - **S5:** the meditation now uses the Father-handing-over wording.
+  - **S6:** the omission point is hedged, and Luke 4:18-19 is added, stopping before 「神报仇的日子」.
+- **Consider items:**
+  - **C1:** 4Q521 not added (space).
+  - **C2:** a leprosy clause.
+  - **C3:** 自己 and 向我学 unquoted; "Jesus' point" in place of "Matthew's".
+  - **C4:** the NIV 1984 first-clause wording.
+  - **C5:** the order-not-nature clause.
+  - **C6:** Berakhot dated c. AD 200. The Avot parallel stays cut for length.
+  - **C7:** 许多解经家认为.
+  - **C8:** 11:22、24 cited first.
+  - **C9:**
+    1. The carer-burnout clause is added.
+    2. 黄姐 becomes 「教会的一位姊妹」 / "a sister from the church".
+    3. 至高者甘愿降卑 (cf. Phil 2:6-8).
+    4. The double yoke is replaced by the young buffalo led on a rope beside the old one; 「牛要跟着牛学」 is kept.
+- **Cuts 1-7:** all made, together with smaller trims:
+  - the prayer-blessing sentence;
+  - the "praising ignorance" sentence;
+  - the wire-yoke sentence;
+  - the "strength of view" sentences in (甲) and (乙), trimmed symmetrically;
+  - the 14:3-5 aside.
+
+**Checks:** `check_cuv_quotes.py` flags only dialogue and the 10 prayer. Build plus pytest: 37 passed. plans/books.json is restored. Nothing is committed.
