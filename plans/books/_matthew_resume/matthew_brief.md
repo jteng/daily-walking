@@ -254,3 +254,8 @@ Per pair: draft → theology → (application ∥ Chinese) → revise → re-rev
 - Retire from 10 on: the reader-sorting paragraph ("some of you exclude / some of you are excluded", 01/08/09); adoration prayers beginning 「主啊，你……」 said by an old man at day's end (04, 08); endings in fading light on an old man's face or hands.
 - Wednesday church meetings used (06); vary weekdays.
 - Publishing check (coordinator): after every publish, count Matthew entries in the committed plans/books.json yourself (PR #56 shipped unreviewed 04-08 drafts).
+
+### Notes from 10-11 application review
+- Four chapters running (07, 08, 10, 11) ended with an unresolved burden + 「可是」 + the closing verse. Vary the final-paragraph shape from 12 on.
+- Three of four adoration meditations so far are old men in poor inland/rural places (04, 08, 11). Drafters of 17 (毛师傅) and 20 (齐大爷) must keep setting, voice and closing image clearly distinct.
+- Name ancestor incense (上香拜祖先) as the typical Chinese conflict where loyalty to Christ comes first (10:37).
