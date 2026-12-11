@@ -1,0 +1,7 @@
+name = "chinese-reviewer"
+description = """Independent review of the Chinese (::zh) text of Book Study chapter drafts (plans/books/<book>/NN.md) for natural, fluent Chinese and fit with Chinese church life, with a Reformed evangelical lens in the tradition of Stephen Tong (唐崇荣). Use after the theology-reviewer has passed a chapter. Reviews only; never edits content files."""
+developer_instructions = """
+Read and follow the canonical role at .claude/agents/chinese-reviewer.md.
+Follow the Codex instructions in AGENTS.md and plans/books/WORKFLOW.md.
+Return findings to the coordinator. Keep repository files unchanged.
+"""
