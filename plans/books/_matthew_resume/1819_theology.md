@@ -242,3 +242,49 @@ I edited no content files. I built once to run the tests, then restored plans/bo
 - The meditation's gospel-then-step order with Rom 8:3, and no "sell all".
 
 **Verdict:** 18 ready after its must-fix item (18-M1), with 18-S1 and 18-S2 strongly recommended. 19 ready, with 19-S1 recommended.
+
+---
+
+## Applied (reviser)
+
+**Chapter 18** (36,430 B). Every change was made in both zh and en.
+- **M1:** 七十个七次 can be read as 77 or as 490, and English versions differ.
+- **S1:** her prayer is now 「主啊，叫他身败名裂」 / "Lord, ruin him". Every echo is adjusted: the recognition scene, and the garden line 「我不再求神叫你身败名裂了。公道的事，我交给法院，也交给主。」. She renounces wishing his ruin, not God's justice. No 报应 / "pay back" wording remains.
+- **S2:** 「这卷书所归名的使徒，正是『税吏马太』（10:3）」.
+- **C1:** same Greek verb, 17:27 / 18:6, in 本章脉络.
+- **C2:** the §3 overreading is softened to 「许多人认为这里也提醒门徒……」.
+- **C3:** 《密西拿·先贤篇》3.2 (3.3 in some editions).
+- **C4:** added after Rom 13:4: 「涉及儿童的，知情的教会同工应当自己报警，不要把这件事留给孩子或家人。」. No mainland-law specifics.
+- **C5:** added the hospital-as-defendant clause, plus one line on 1 Cor 6:7: it is about one's own rights in petty matters, not a disabled father's lifelong care.
+- **C6:** en cites Col 2:13–14.
+- **Also, for the new brief notes:**
+  - The final paragraph is rewritten as a scene: the ward window, then the master's compassion (18:27). This removes the 可是 + verse shape.
+  - The 「不必先……才能」 sentence becomes 「这个次序是神定的：先是神免了她的债，然后才轮到她松开手」.
+  - The surgeon's apology is left as it was, for the application reviewer.
+- **Trims to offset the additions:**
+  - the Mark 9 clause;
+  - 「许多人留意到」 in 本章脉络;
+  - the ESV footnote remark at 18:15;
+  - the 18:11 tail;
+  - the 18:15 "not to vent" sentence;
+  - the 18:26 promise clause;
+  - two 要点 lines;
+  - the 18:10 summary.
+
+**Chapter 19** (35,490 B). Every change was made in both zh and en.
+- **S1:** 「耶稣列出的五条出自十诫的后半」 / "Five of the commandments … second table of the Ten".
+- **C2:** Origen later rejected the literal reading himself (*Comm. Matt.* 15.1–3), and Nicaea canon 1 barred self-made eunuchs from the clergy.
+- **C3:** 《密西拿·离婚书篇》9.10 / *m. Gittin* 9.10.
+- **C4:** 「那位独一的良善者，亲自成了人来到我们中间」 / "The only One who is good came to us himself, as man."
+- **C1 (partial):** added the Luke 22:30 parallel. France is not named, which keeps the many/some hedging.
+- **C5:** Matthew lacks Mark's "now in this time", so the hundredfold is not tied to this life alone.
+- **Checked against the new brief notes:**
+  - The ending is Christ's own words (19:26).
+  - There is no 「两千年前」 and no "does not wait" move.
+  - The surgery booking is one phone call, not a clinic scene.
+
+**Checks:**
+- check_cuv_quotes: only dialogue and slogans are flagged.
+- The build passes, and the new references resolve correctly.
+- pytest: 37 passed.
+- plans/books.json is restored.
