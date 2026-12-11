@@ -740,7 +740,7 @@
         </div>
     </div>
     <p class="sheet-version" data-i18n="statsNote">本应用用 GoatCounter 统计阅读次数：不用 cookie，不收集个人信息。</p>
-    <p class="sheet-version" id="app-version">v2.30.1</p>
+    <p class="sheet-version" id="app-version">v2.30.2</p>
 </section>
 
 <!-- Memorize (背诵) overlay -->
@@ -3042,7 +3042,7 @@ window.Reader = Reader;
     // 注册 Service Worker
     if ('serviceWorker' in navigator) {
         // version string appended to service worker URL to force reload when we change the file
-        const APP_SW_VERSION = 'v60'; // Bump version
+        const APP_SW_VERSION = 'v61'; // Bump version
         window.addEventListener('load', () => {
             navigator.serviceWorker.register(`sw.js?${APP_SW_VERSION}`)
               .then(reg => console.log('sw registered:', reg.scope))
