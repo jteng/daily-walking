@@ -259,3 +259,8 @@ Per pair: draft → theology → (application ∥ Chinese) → revise → re-rev
 - Four chapters running (07, 08, 10, 11) ended with an unresolved burden + 「可是」 + the closing verse. Vary the final-paragraph shape from 12 on.
 - Three of four adoration meditations so far are old men in poor inland/rural places (04, 08, 11). Drafters of 17 (毛师傅) and 20 (齐大爷) must keep setting, voice and closing image clearly distinct.
 - Name ancestor incense (上香拜祖先) as the typical Chinese conflict where loyalty to Christ comes first (10:37).
+
+### Notes from 12-13 application review
+- Retire 「不配」 as the meditation's heart-word for a while (10, 11, 12 all used it).
+- 12 and 13 both closed "not in X but in Y" + verse: vary the final sentence shape as well as the final paragraph.
+- 20:28 appeared in 10 and 13 meditations: keep it out of 14-16.
