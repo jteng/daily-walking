@@ -4,6 +4,31 @@ Every chapter of the Book Study plan goes through the same steps. Do not skip
 the review step, and do not publish or merge a chapter that has open
 `must-fix` findings.
 
+## Running the workflow in Codex
+
+The same gates apply to the introduction and to every chapter. Claude Code
+uses its existing agent definitions and model choices below. Codex uses the
+repository roles in `.codex/agents/` with the session's available models.
+If the runtime cannot select a named role, start a separate general-purpose
+agent for each role and have it follow the matching Markdown definition in
+`.claude/agents/`. Use the same sequence: theology clearance, then separate
+application and Chinese reviews, then the mechanical publisher after revisions.
+If independent agents cannot run, stop and report the limitation.
+
+For Codex, the coordinator saves reviewer reports when the review role is
+read-only. Verify every quoted excerpt in both languages against its cited
+verse in the XML, including partial verses. The CUV checker complements this
+check. Pass the quotation evidence and review outcomes to the publisher.
+
+For a partial release, compare the published Book Study entries with the
+chapter sources before building. If the checkout contains other drafts, build
+from a temporary copy with only previously published sources and the cleared
+batch. Check that the generated plan adds only the approved entries. For a
+new book, include its `book.json` metadata in the same commit as its first
+chapter sources. Apply the release checks to a partial batch when requested.
+After merging, check the GitHub Pages deployment for the merged commit and
+verify the live bilingual entries.
+
 ## 1. Draft
 
 Write `plans/books/<book>/NN.md` (front matter, then `::zh` and `::en`
