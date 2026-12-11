@@ -467,3 +467,9 @@ Each entry records an independent `theology-reviewer` pass (see WORKFLOW.md).
 | Genesis 01 | 2026-12-10 | application (Keller/Piper) | lands well | Distinguished created goodness from human dignity and kept the application grounded in grace. Rechecked the revised text. |
 | Genesis 00 | 2026-12-10 | Chinese (Stephen Tong lens) | 通顺可用 | Streamlined wording about Moses and the promise across generations. Rechecked the revised text. |
 | Genesis 01 | 2026-12-10 | Chinese (Stephen Tong lens) | 通顺可用 | Clarified the temporal clause, shared commission, goodness of the creatures, and Sabbath wording. Rechecked the revised text. |
+| Genesis 00 | 2026-12-11 | theology (Carson/Packer) | ready | Traced Joseph’s oath into Ex 13:19, refined the Gen 12:7 land reference and Chinese oath, and checked XML. Preferred the revision in a blind comparison and passed the final recheck. |
+| Genesis 00 | 2026-12-11 | application (Keller/Piper) | lands well | Family-memory questions are grounded in Gal 3:29. Preferred the revision in a blind comparison and passed the final recheck. |
+| Genesis 00 | 2026-12-11 | Chinese (Stephen Tong lens) | 通顺可用 | The genealogies and the coffin-to-bones transition help readers. Preferred the revision in a blind comparison and passed the final recheck. |
+| Genesis 01 | 2026-12-11 | theology (Carson/Packer) | ready | Retained the two great lights and clarified the Gen 2:4 idiom and the limit of the day pairings. Preferred the revision in a blind comparison and passed the final recheck. |
+| Genesis 01 | 2026-12-11 | application (Keller/Piper) | lands well | The fifth-day blessing anchors birdsong and gratitude. Preferred the revision in a blind comparison and passed the final recheck. |
+| Genesis 01 | 2026-12-11 | Chinese (Stephen Tong lens) | 通顺可用 | Revised the phrasing for numbered days and the question about effects on people and creatures. Preferred the revision in a blind comparison and passed the final recheck. |
