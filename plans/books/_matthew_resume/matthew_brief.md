@@ -264,3 +264,10 @@ Per pair: draft → theology → (application ∥ Chinese) → revise → re-rev
 - Retire 「不配」 as the meditation's heart-word for a while (10, 11, 12 all used it).
 - 12 and 13 both closed "not in X but in Y" + verse: vary the final sentence shape as well as the final paragraph.
 - 20:28 appeared in 10 and 13 meditations: keep it out of 14-16.
+
+### Notes from 14-15 application review
+- Retire the "does not wait until… before" move (worship before the fear has gone; the Lord did not wait…) for the rest of Matthew: it is 「不必先……才能」 in another form.
+- From 16 on, end on an act, a scene, or Christ's own words, without a 「她不知道……／可是」 lead-in (14 and 15 used unresolved + verse).
+- A medical/clinic appointment was the step in 12, 14, 15: keep it out of the steps in 16-19 unless the chapter is about health.
+- Accompaniment (wife, older co-worker) in 14 and 15: vary from 16.
+- 08 used 「两千年前」 in its ending: not again.
