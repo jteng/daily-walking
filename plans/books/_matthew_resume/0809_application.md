@@ -130,3 +130,12 @@ I didn't edit any files or run the build, so `plans/books.json` is untouched. Pl
   - the reader-sorting paragraph ("some of you exclude / some of you are excluded"), used in 01 and 08 and, in its current form, 09;
   - adoration prayers that begin 「主啊，你……」, said by an old man at day's end (04, 08);
   - endings in sunlight or fading light on an old man's face or hands (04, 08).
+## Applied (reviser)
+- 08-S1: the list now reads test result / psychiatric ward / scar / name of an illness (zh + en). Chinese 08-C9's "a broken marriage" falls away, as the coordinator decided.
+- 08-C1: the prayer now reads 「你肯。我还缩着手的时候，你就肯了。」 / "You are willing. While I was still hiding my hands, you were already willing."
+- 08-C2: 「今生不会长回来」 / "in this life".
+- 08-C3: merged with Chinese 08-3/08-4 in the coordinator's wording. The sentence names both the shunned and those ashamed of their own sin, has the living bird let go and set free, and lets hands stopped in midair dare to reach out (zh + en).
+- 09-S1: the deacon, identified as the boy's father, comes over after the meeting and wants to talk with his son first, then with her. 「低下了头」 is gone.
+- 09-C1: Wednesday is now Thursday (all three places, zh + en).
+- 09-C2: the second sentence of the reader paragraph is now the fear sentence (zh + en).
+- 09-C3: the verse is now one she has drilled for fifteen years, in both the grain-station paragraph and the last paragraph. "Eleven children" is gone.
