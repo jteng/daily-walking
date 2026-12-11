@@ -261,3 +261,53 @@ For 14, if trimming is needed, the 14:34-36 section's 要点 largely repeats §1
 - No promise of healing in either.
 
 **Verdict:** ready after must-fix items (14-M1; 15-M1, 15-M2). The should-fix items (14-S1; 15-S1, 15-S2, 15-S3) are also recommended before publishing, along with the trim of 15.
+
+## Applied (reviser)
+
+**14-M1** applied. 「原文是同一个副词的两种形式（*euthys*、*eutheōs*）」 / "two forms of the same Greek adverb".
+
+**14-S1** applied as written. The zh sentence now also carries 「不是自己决定要在水上走」, and the old 许多人认为 sentence is gone.
+
+**14-C1** applied. Added 「马太自己也写出希律的矛盾：「王便忧愁」（14:9）。」
+
+**14-C2** applied: 王下4:42-44.
+
+**14-C3** skipped, for space.
+
+**14-C4** applied: 「许多人认为马太的读者会想到」.
+
+**14-C5** applied. The hotline and 120 are added in zh and en.
+
+**14-C6** applied: 民15:38-39.
+
+**15-M1** applied: 「预先显出了28:19所说的「万民」」. No other bare reference after 出 remains.
+
+**15-M2** applied as written. That adds 来9:7, 来10:19-20 and 弗2:14.
+
+**15-S1** applied:
+- §2 carries the full fix with 路6:39.
+- The overview now says 15:12-13.
+
+**15-S2** applied as written (zh: 「马太有意用这个名字」, to avoid repeating 古老).
+
+**15-S3** applied as written.
+
+**15-C1** applied: 23:2-3 replaces 13:52.
+
+**15-C2** skipped (optional).
+
+**15-C3** applied. The pastoral sentence is unchanged.
+
+**15-C4** skipped (optional).
+
+**15-C5** applied once, at the first mention of the fifth commandment (15:4): 「（照多数更正教会的算法）」 / "(in the numbering most Protestants use)".
+
+**15-C6** applied: 「「我奉差遣」说明这个次序是父的差遣，不是他个人的成见，到复活以后才向万民敞开（28:19）。」
+
+**15-C7** applied as written.
+
+**15-C8** applied. It is one line from the older cleaner: 「大姐说：「她喊的那一位，就是为我们这些外人死在十字架上的耶稣。」」 The later prayer line now reads 「她想起大姐说的那一位」, replacing 「也不知道该对谁说」.
+
+**Trims in 15:** the reviewer's list, plus the shorter point lines for 15:1-9, 15:21-28 and 15:29-39, and the two dropped sentences in 15:21-28 §2 and 15:29-39 §2.
+
+**Trims in 14:** the 14:34-36 point line, the 16:14 sentence, two point-line opening clauses, and the Mark 6 shepherd pointer.
