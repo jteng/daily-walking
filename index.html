@@ -1166,20 +1166,15 @@ const Reader = {
      * @param {string} scripture e.g. "创一至二章", "创48:21", "诗102"
      * @returns {object|null} { bookId: number, startChapter: number, endChapter: number }
      */
-    parseScripture: function(scripture) {
+    parseScripture: function(scripture, knownBookId) {
         if (!scripture) return null;
         
         // 1. Identify Book
-        // '约一'/'约二'/'约三' (1/2/3 John) are excluded here: they never
-        // appear as a scripture-string prefix in this app's data (which
-        // always spells those out as '约壹' or the full name specifically to
-        // avoid this collision — see bibleData.json day 347, "约壹一至五章").
-        // Matching them here would wrongly swallow "约" (John's Gospel) +
-        // a Chinese numeral chapter, e.g. "约一至四章" (John 1-4) misparsing
-        // as book "约一" (1 John) with an empty/invalid start chapter.
+        // Book Study supplies the canonical book ID. In legacy readings without
+        // that ID, 约一至四章 denotes chapters 1–4 of the Gospel of John.
         const AMBIGUOUS_SCRIPTURE_BOOK_PREFIXES = new Set(['约一', '约二', '约三']);
         const books = Object.keys(this.bookMap)
-            .filter(b => !AMBIGUOUS_SCRIPTURE_BOOK_PREFIXES.has(b))
+            .filter(b => knownBookId == null ? !AMBIGUOUS_SCRIPTURE_BOOK_PREFIXES.has(b) : this.bookMap[b] === knownBookId)
             .sort((a, b) => b.length - a.length);
         let bookAbbr = null;
         let remaining = scripture;
@@ -1354,13 +1349,13 @@ const Reader = {
     },
     
     // Render Bible Text
-    renderBible: async function(scriptureStr) {
+    renderBible: async function(scriptureStr, bookId) {
         const container = document.getElementById('full-scripture-content');
         if (!container) return;
         
         container.innerHTML = `<div style="color:var(--text-muted); padding:20px; text-align:center;">${t('loading')}</div>`;
 
-        const parsed = this.parseScripture(scriptureStr);
+        const parsed = this.parseScripture(scriptureStr, bookId);
         if (!parsed) {
             container.innerHTML = `<div style="padding:20px; color:var(--text-muted);">${t('cannotParseScripture', { ref: scriptureStr })}</div>`;
             return;
@@ -1628,7 +1623,7 @@ window.Reader = Reader;
             if (typeof hideVerseTooltip === 'function') hideVerseTooltip();
             if (typeof renderDay === 'function') renderDay();
             if (window.Reader && bibleData && bibleData[currentDayIndex]) {
-                window.Reader.renderBible(bibleData[currentDayIndex].scripture);
+                window.Reader.renderBible(bibleData[currentDayIndex].scripture, bibleData[currentDayIndex].book);
             }
         });
     }
@@ -2277,14 +2272,15 @@ window.Reader = Reader;
             // Extract book name (everything before numbers/章/篇)
             const match = scripture.match(/^([^一二三四五六七八九十廿卅\d]+)/);
             if (match) {
-                const book = match[1].trim();
+                const parsed = entry.book && window.Reader.parseScripture(scripture, entry.book);
+                const book = parsed ? parsed.bookName : match[1].trim();
                 const chapterPart = scripture.substring(book.length).trim();
 
                 chapterIndex.push({
                     index: idx,
                     book: book,
                     bookFull: getFullBookName(book),
-                    bookOrder: getBookOrder(book),
+                    bookOrder: entry.book || getBookOrder(book),
                     chapterPart: chapterPart,
                     scripture: scripture,
                     dayLabel: entry.day_label
@@ -2658,7 +2654,7 @@ window.Reader = Reader;
     // alongside the verse index (see buildCommentaryIndex).
     function chapterSpanHasCommentary(item) {
         if (!commentaryChapterHasNote || !window.Reader) return false;
-        const parsed = window.Reader.parseScripture(item.scripture);
+        const parsed = window.Reader.parseScripture(item.scripture, bibleData[item.index].book);
         if (!parsed) return false;
         for (let c = parsed.startChapter; c <= parsed.endChapter; c++) {
             if (commentaryChapterHasNote.has(`${item.bookFull} ${c}`)) return true;
@@ -2818,7 +2814,7 @@ window.Reader = Reader;
             window.Reader.goToPanel(0);
             // Kept so the language toggle can wait for the async Bible
             // render before restoring the reading position.
-            window.Reader.lastRender = window.Reader.renderBible(data.scripture);
+            window.Reader.lastRender = window.Reader.renderBible(data.scripture, data.book);
         }
         } catch (err) {
             console.error('renderDay failed:', err);
