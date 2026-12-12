@@ -271,3 +271,10 @@ Per pair: draft → theology → (application ∥ Chinese) → revise → re-rev
 - A medical/clinic appointment was the step in 12, 14, 15: keep it out of the steps in 16-19 unless the chapter is about health.
 - Accompaniment (wife, older co-worker) in 14 and 15: vary from 16.
 - 08 used 「两千年前」 in its ending: not again.
+
+## Paused (2026-12-12, at the user's request, until after Sunday)
+Live on main (PR #63 merged, deployed): Matthew 00-15.
+- 16-17: theology review done (1617_theology.md); reviser (16-17 drafter) was about to apply it. Then application + Chinese review.
+- 18-19: theology review applied (1819_theology.md incl. Applied (reviser)); application review and Chinese review were started but cut off by the usage limit: rerun both.
+- 20-28: not started (batches 6-7 per section 6).
+- At completion: release (version bump, WORKFLOW Matthew lessons, delete _matthew_resume/, PR).
