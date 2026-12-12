@@ -1,5 +1,13 @@
 # Book Study — Authoring Workflow
 
+After the reviewed plan reaches `main`, GitHub Pages automatically renders the
+Chinese and English articles from `plans/books.json`, rebuilds the Book Study
+index and sitemap, and verifies the deployed files. Check the **Publish reader
+and Book Study pages** workflow when verifying a release. To preview the same
+articles locally, run `python3 scripts/build_study_pages.py /tmp/book-study-site`
+and serve that directory with `python3 -m http.server -d /tmp/book-study-site`.
+
+
 Every chapter of the Book Study plan goes through the same steps. Do not skip
 the review step, and do not publish or merge a chapter that has open
 `must-fix` findings.

@@ -1,0 +1,73 @@
+name: Publish reader and Book Study pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: read
+
+concurrency:
+  group: reader-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      digest: ${{ steps.checksum.outputs.digest }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+        id: pages
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - name: Generate Book Study index, articles, and sitemap
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+        run: python3 scripts/build_study_pages.py _site --base-url "$SITE_URL"
+      - name: Validate Book Study links and source coverage
+        run: python3 -m unittest discover -s tests -p test_study_pages.py
+      - name: Record release checksums
+        id: checksum
+        working-directory: ./_site
+        run: |
+          digest=$(cat sitemap.xml study/index.html study/1-corinthians/8/{en,zh}/index.html plans/books.json | sha256sum | cut -d' ' -f1)
+          echo "digest=$digest" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./_site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
+      - name: Verify public files against this build
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+          EXPECTED: ${{ needs.build.outputs.digest }}
+        run: |
+          for attempt in {1..12}; do
+            if (
+              set -o pipefail
+              for path in sitemap.xml study/ study/1-corinthians/8/{en,zh}/ plans/books.json; do
+                curl -fsS --max-time 45 "${PAGE_URL%/}/$path?rev=$GITHUB_SHA&attempt=$attempt" || exit 1
+              done | sha256sum > digest
+            ) && [[ $(cut -d' ' -f1 digest) == "$EXPECTED" ]]; then
+              exit 0
+            fi
+            sleep 10
+          done
+          exit 1
