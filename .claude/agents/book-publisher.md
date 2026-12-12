@@ -60,7 +60,7 @@ one-line summary).
 
 6. **Commit.** Stage only these files:
    - the chapter `.md` files named by the caller;
-   - `plans/books.json`;
+   - `plans/books.json`, `study/` and `sitemap.xml`;
    - `plans/books/REVIEW_LOG.md`.
 
    Run `git status` first. If any other file has changed, list it and leave it
