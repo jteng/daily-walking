@@ -226,6 +226,8 @@ def main():
         'entries': all_entries,
     }
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    from build_study_pages import build, SITE_URL
+    build(ROOT, SITE_URL)
     print(f'wrote {OUT.relative_to(ROOT)}: {len(books)} book(s), {len(all_entries)} entries')
 
 

@@ -1,0 +1,55 @@
+name: Verify Book Study publication
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: reader-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      digest: ${{ steps.checksum.outputs.digest }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify generated pages match the published plan
+        run: |
+          python3 scripts/build_study_pages.py .
+          git diff --exit-code -- study sitemap.xml
+          test -z "$(git ls-files --others --exclude-standard study sitemap.xml)"
+      - name: Validate Book Study links and source coverage
+        run: python3 -m unittest discover -s tests -p test_study_pages.py
+      - name: Record release checksums
+        id: checksum
+        run: |
+          digest=$(cat sitemap.xml study/index.html study/1-corinthians/8/{en,zh}/index.html plans/books.json | sha256sum | cut -d' ' -f1)
+          echo "digest=$digest" >> "$GITHUB_OUTPUT"
+
+  verify:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify public files against this build
+        env:
+          PAGE_URL: https://jteng.github.io/daily-walking/
+          EXPECTED: ${{ needs.build.outputs.digest }}
+        run: |
+          for attempt in {1..30}; do
+            if (
+              set -o pipefail
+              for path in sitemap.xml study/ study/1-corinthians/8/{en,zh}/ plans/books.json; do
+                curl -fsS --max-time 45 "${PAGE_URL%/}/$path?rev=$GITHUB_SHA&attempt=$attempt" || exit 1
+              done | sha256sum > digest
+            ) && [[ $(cut -d' ' -f1 digest) == "$EXPECTED" ]]; then
+              exit 0
+            fi
+            sleep 10
+          done
+          exit 1

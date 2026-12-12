@@ -1,5 +1,13 @@
 # Book Study — Authoring Workflow
 
+The plan build also renders Chinese and English articles, the Book Study index,
+and sitemap from `plans/books.json`. Include `study/` and `sitemap.xml` in the
+publication commit. GitHub Pages publishes these when the release reaches `main`.
+The **Verify Book Study publication** workflow checks generation and deployed files. To preview the same
+articles locally, run `python3 scripts/build_study_pages.py /tmp/book-study-site`
+and serve that directory with `python3 -m http.server -d /tmp/book-study-site`.
+
+
 Every chapter of the Book Study plan goes through the same steps. Do not skip
 the review step, and do not publish or merge a chapter that has open
 `must-fix` findings.
