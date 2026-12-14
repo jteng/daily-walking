@@ -283,3 +283,11 @@ Live on main (PR #63 merged, deployed): Matthew 00-15.
 `build_book_plan.py` now also renders `study/` (static bilingual pages) and `sitemap.xml`. After any check build in the main tree, restore with:
 `git checkout -- plans/books.json study sitemap.xml && git clean -fdq study`
 Publish commits include `plans/books.json`, `study/`, `sitemap.xml` and `REVIEW_LOG.md` (built from a copy without unreviewed drafts).
+
+### Notes from 18-19 application review
+- Accompaniment (14, 15, 17, 18): none in 20-23.
+- Health-related step or setting (12, 14, 15, 18, 19): keep 20-23 away from hospitals and clinics.
+- Retire the "again and again / he will waver again" relapse line as a closing move.
+- Retire the disciples' scattering/flight as a sign of grace until chapter 26.
+- 16 and 17 end with the character speaking the key verse aloud: avoid in 20-22.
+- 10 and 19 share a profile (young male engineer, rural parents, money, journey home): check new characters against both.
