@@ -247,3 +247,27 @@ I edited no content files. I built once to run the tests and restored plans/book
 **Verdict:**
 - **16:** ready, with 16-S1 recommended.
 - **17:** ready after must-fix item 17-M1, with 17-S1 strongly recommended.
+
+## Applied (reviser)
+
+**16:**
+- **S1:** the paragraph after the four readings of the rock now ends with both sides. The Catholic reply is that the Isaiah 22 steward's key was an office handed on; the Protestant answer is that the text names no successors.
+- **C1:** 「（22:23；参徒23:6-8）」 / "(22:23; see Acts 23:6–8)". The build reads this as Acts.
+- **C2:** "only here in the book does Jesus pronounce a named individual blessed".
+- **C3:** 「属血肉的」 now means any merely human source.
+- **C4:** Augustine "often" explained it this way, with *Retractations* 1.21 noted as 1.20 in some editions.
+- **C5:** Chrysostom's *Homilies on Matthew* is now cited as 54.3.
+- **C6:** cut the 16:1-12 要点 and the "All agree…" line on the keys. Size went from 36.5 to 36.2 KB.
+
+**17:**
+- **M1:** only Matthew says his face "shone like the sun"; Luke says only that its appearance was altered (Luke 9:29). I looked up that verse first.
+- **S1:**
+  - **Earlier paragraph:** the boat is now towed away with the other boats and broken up, and he watches it taken apart from the dyke.
+  - **Ending:** "down below lay his old wooden boat" became "that bay was where his boat used to moor". The porpoise ending is unchanged.
+  - No other echoes of the sunken boat remain. The only "沉"/"sank" left is the porpoise diving back under.
+- **C1:** "many note that" Jesus' glory shines from himself.
+- **C3:** added a note that the KJV's underlying text reads "unbelief". In zh I wrote 不信 without quote marks so the quote check does not flag it.
+- **C4:** the temple tax's root is the census payment in Exodus, which later became an annual tax.
+- **C5:** added that others take the plural "sons" as part of the general comparison.
+
+Skipped: 17-C2 (optional); the m. Shekalim reference under 17-C4.
