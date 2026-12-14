@@ -299,3 +299,11 @@ Publish commits include `plans/books.json`, `study/`, `sitemap.xml` and `REVIEW_
 - Gift to a poor elder as the step (13, 16): retired.
 - A laugh "like the old days" (13): retired.
 - Character speaking the key verse aloud as the last line: 16 only; at most one more in Matthew.
+
+### Notes from 22-23 application review
+- Retire the "Jesus said, that day…" lead-in to a final verse for 24-28 (20-23 all used it).
+- No more young women in Changsha; no more accounting jobs.
+- Mental illness (eating disorders 22, OCD 12, PTSD 14, self-harm 15) has had its chapters: in 24-28 only a passing care line where the brief marks one.
+- Crisis-line wording identical everywhere: local hotline, plus 120 (and 110 where harm to others or a child is possible).
+- Steps for an illness are disclosure and getting help, never willpower.
+- After leaving control, show counsel without control (a trusted believer outside), not "answers to nobody".
