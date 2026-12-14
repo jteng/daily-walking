@@ -271,3 +271,31 @@ Per pair: draft → theology → (application ∥ Chinese) → revise → re-rev
 - A medical/clinic appointment was the step in 12, 14, 15: keep it out of the steps in 16-19 unless the chapter is about health.
 - Accompaniment (wife, older co-worker) in 14 and 15: vary from 16.
 - 08 used 「两千年前」 in its ending: not again.
+
+## Paused (2026-12-12, at the user's request, until after Sunday)
+Live on main (PR #63 merged, deployed): Matthew 00-15.
+- 16-17: theology review done (1617_theology.md); reviser (16-17 drafter) was about to apply it. Then application + Chinese review.
+- 18-19: theology review applied (1819_theology.md incl. Applied (reviser)); application review and Chinese review were started but cut off by the usage limit: rerun both.
+- 20-28: not started (batches 6-7 per section 6).
+- At completion: release (version bump, WORKFLOW Matthew lessons, delete _matthew_resume/, PR).
+
+## Build change (from main, Dec 2026)
+`build_book_plan.py` now also renders `study/` (static bilingual pages) and `sitemap.xml`. After any check build in the main tree, restore with:
+`git checkout -- plans/books.json study sitemap.xml && git clean -fdq study`
+Publish commits include `plans/books.json`, `study/`, `sitemap.xml` and `REVIEW_LOG.md` (built from a copy without unreviewed drafts).
+
+### Notes from 18-19 application review
+- Accompaniment (14, 15, 17, 18): none in 20-23.
+- Health-related step or setting (12, 14, 15, 18, 19): keep 20-23 away from hospitals and clinics.
+- Retire the "again and again / he will waver again" relapse line as a closing move.
+- Retire the disciples' scattering/flight as a sign of grace until chapter 26.
+- 16 and 17 end with the character speaking the key verse aloud: avoid in 20-22.
+- 10 and 19 share a profile (young male engineer, rural parents, money, journey home): check new characters against both.
+
+### Notes from 16-17 application review
+- Retire an outburst (shout, snapping at family, slapping a counter) as the carrier of the sin for 20-28 (used 11, 14, 15, 16, 17).
+- Dawn openings (11, 13, 16, 17): use other times of day in 20-23.
+- Outsider asking 「你们那个……」 about Jesus: used once (17); not again.
+- Gift to a poor elder as the step (13, 16): retired.
+- A laugh "like the old days" (13): retired.
+- Character speaking the key verse aloud as the last line: 16 only; at most one more in Matthew.
