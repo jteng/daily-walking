@@ -4,7 +4,8 @@ This repository serves a bilingual Bible-reading PWA. Use the existing checkout.
 `PORT=3000 make run` for local development and `.venv/bin/python -m pytest tests/ -q`
 for tests. If necessary, create the virtual environment with `make venv` and install
 `requirements.txt` and pytest. The existing `make publish` target regenerates PDF-based
-Survey content. For Book Study, use `scripts/build_book_plan.py`.
+Survey content. For Book Study, use `scripts/build_book_plan.py`. It also generates the static
+`study/` pages and `sitemap.xml`. Include those outputs in each publication commit.
 
 Follow [the Book Study workflow](plans/books/WORKFLOW.md) for chapter and introduction
 changes. Codex uses the role definitions in `.codex/agents/`, including a dedicated bilingual author. The reviewers and publisher share
