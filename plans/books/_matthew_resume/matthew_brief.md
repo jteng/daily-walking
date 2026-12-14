@@ -278,3 +278,8 @@ Live on main (PR #63 merged, deployed): Matthew 00-15.
 - 18-19: theology review applied (1819_theology.md incl. Applied (reviser)); application review and Chinese review were started but cut off by the usage limit: rerun both.
 - 20-28: not started (batches 6-7 per section 6).
 - At completion: release (version bump, WORKFLOW Matthew lessons, delete _matthew_resume/, PR).
+
+## Build change (from main, Dec 2026)
+`build_book_plan.py` now also renders `study/` (static bilingual pages) and `sitemap.xml`. After any check build in the main tree, restore with:
+`git checkout -- plans/books.json study sitemap.xml && git clean -fdq study`
+Publish commits include `plans/books.json`, `study/`, `sitemap.xml` and `REVIEW_LOG.md` (built from a copy without unreviewed drafts).
