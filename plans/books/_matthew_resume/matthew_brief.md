@@ -291,3 +291,11 @@ Publish commits include `plans/books.json`, `study/`, `sitemap.xml` and `REVIEW_
 - Retire the disciples' scattering/flight as a sign of grace until chapter 26.
 - 16 and 17 end with the character speaking the key verse aloud: avoid in 20-22.
 - 10 and 19 share a profile (young male engineer, rural parents, money, journey home): check new characters against both.
+
+### Notes from 16-17 application review
+- Retire an outburst (shout, snapping at family, slapping a counter) as the carrier of the sin for 20-28 (used 11, 14, 15, 16, 17).
+- Dawn openings (11, 13, 16, 17): use other times of day in 20-23.
+- Outsider asking 「你们那个……」 about Jesus: used once (17); not again.
+- Gift to a poor elder as the step (13, 16): retired.
+- A laugh "like the old days" (13): retired.
+- Character speaking the key verse aloud as the last line: 16 only; at most one more in Matthew.
