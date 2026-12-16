@@ -299,3 +299,22 @@ Publish commits include `plans/books.json`, `study/`, `sitemap.xml` and `REVIEW_
 - Gift to a poor elder as the step (13, 16): retired.
 - A laugh "like the old days" (13): retired.
 - Character speaking the key verse aloud as the last line: 16 only; at most one more in Matthew.
+
+### Notes from 22-23 application review
+- Retire the "Jesus said, that day…" lead-in to a final verse for 24-28 (20-23 all used it).
+- No more young women in Changsha; no more accounting jobs.
+- Mental illness (eating disorders 22, OCD 12, PTSD 14, self-harm 15) has had its chapters: in 24-28 only a passing care line where the brief marks one.
+- Crisis-line wording identical everywhere: local hotline, plus 120 (and 110 where harm to others or a child is possible).
+- Steps for an illness are disclosure and getting help, never willpower.
+- After leaving control, show counsel without control (a trusted believer outside), not "answers to nobody".
+
+### Notes from 20-21 application review
+- Retire the narrated-recall close (「那天耶稣说」「在耶稣讲的故事里」「想起那天……的话」「耶稣早就说了」 + verse) for 24-28: end on an act, scene, dialogue or prayer.
+- Retire 算账 / 记账 / "I did the sums" as the image of the heart's sin (13, 16, 19, 20).
+- A church member's or relative's remark as the trigger: 19, 20, 21; none in 22-25.
+- Parent-to-child admission: 07, 15, 21; none in 22-28.
+- A short 「主啊，……」 cry as the whole prayer: 14, 15, 21; 22 and 24 use another form.
+- Alcohol: 20 (recovery), 21 (bars). In 25 the man's drunkenness is circumstance, not the lesson; 26's banquet does not make drinking the sin; no pressing drink.
+- Envy at a latecomer's welcome: 20 only.
+- Sunday school as setting: 21 (and 09); not again.
+- Vary closing vehicles and settings (train 19, car 21).
