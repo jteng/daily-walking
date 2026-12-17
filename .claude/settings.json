@@ -29,7 +29,8 @@
       "Bash(git commit -m *)",
       "Bash(git push origin commentary:main)",
       "Bash(git push origin commentary)",
-      "Bash(.venv/bin/python -m pytest tests/*)"
+      "Bash(.venv/bin/python -m pytest tests/*)",
+      "Bash(gh api -X PUT repos/jteng/daily-walking/pulls/*/merge -f merge_method=merge*)"
     ]
   }
 }
