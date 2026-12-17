@@ -512,3 +512,15 @@ Each entry records an independent `theology-reviewer` pass (see WORKFLOW.md).
 | Genesis 02 | 2026-12-11 | theology (Carson/Packer) | ready | Corrected the description of the first recorded speech and the distinction about where the man was formed, and clarified the wording on marriage. |
 | Genesis 02 | 2026-12-11 | application (Keller/Piper) | lands well | Presented marriage and singleness as gifts and kept the widow’s thumbprint and resurrection hope. |
 | Genesis 02 | 2026-12-11 | Chinese (Stephen Tong lens) | 通顺可用 | Clarified solitude, the return to dust at death, and the dignity of the woman as helper. |
+| Genesis 00 | 2026-12-17 | theology (Carson/Packer) | ready | New independent draft replaces the earlier version. Corrected the LXX title note, tehom/Tiamat (shared root possible, borrowing doubted), added Heb 2:14 with Rom 16:20, Joel Baden for the revised source theory, Gal 3:13-14, Augustine on simultaneous creation. |
+| Genesis 00 | 2026-12-17 | application (Keller/Piper) | lands well | Cross entry through Heb 1:3; care line on abuse narratives in Genesis (34, 38); seeker line added. |
+| Genesis 00 | 2026-12-17 | Chinese (Stephen Tong lens) | 通顺可用 | Names and terms aligned; confession before thanks in the meditation; recheck passed. |
+| Genesis 01 | 2026-12-17 | theology (Carson/Packer) | ready | Justin/Irenaeus on Gen 1:26 corrected; Chalmers gap theory separated from later Satan's-fall form; Heidelberg Q103 described accurately; bara' qualified; 2 Cor 4:6 allusion hedged. |
+| Genesis 01 | 2026-12-17 | application (Keller/Piper) | lands well | Sabbath point speaks to Sunday workers (rest in Christ first); duplicate Rev 18 slave-price device removed. |
+| Genesis 01 | 2026-12-17 | Chinese (Stephen Tong lens) | 可发布 | Translationese removed (倒退回混沌, 希伯来文的用法); sin and repentance named in the light paragraph; recheck passed. |
+| Genesis 02 | 2026-12-17 | theology (Carson/Packer) | ready | Enns presented with evangelical reply; living-being phrase and 2:6 mist corrected; Theophilus of Antioch and Irenaeus on maturity; substitution stated plainly. |
+| Genesis 02 | 2026-12-17 | application (Keller/Piper) | lands well | Shame after 3:7 answered by the cross; §8 speaks to those who long to marry and the widowed; crisis line in house wording. |
+| Genesis 02 | 2026-12-17 | Chinese (Stephen Tong lens) | 可发布 | CUV wording restored (不知善恶, 配偶); 安提阿的提阿非罗; pronoun references clarified; recheck passed. |
+| Genesis 00-02 | 2026-12-17 | application (Keller/Piper) | lands well | At the user's request, meditations rewritten as first-person reflections with no named character; abuse line made first-person; remarriage aside cut. |
+| Genesis 00-02 | 2026-12-17 | Chinese (Stephen Tong lens) | 可发布 | Rechecked rewritten meditations and the removal of Chinese-cultural notes (阴阳/盘古, 八字, 孝道) from the study sections. |
+| Genesis 00-02 | 2026-12-17 | theology (Carson/Packer) | ready | Rechecked rewritten meditations and changed sentences; all CUV/ESV quotations verified. |
