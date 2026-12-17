@@ -23,10 +23,10 @@ repository roles in `.codex/agents/` with these model and reasoning-effort setti
 | book-author | gpt-6.2-astra | medium | Draft and revise both languages |
 | theology-reviewer | gpt-6.2-astra | high | Check doctrine, exegesis, references, quotations and parity |
 | application-reviewer | gpt-6.2-astra | medium | Evaluate pastoral application |
-| chinese-reviewer | gpt-6.2-astra | medium | Review Chinese prose and cultural fit |
+| chinese-reviewer | gpt-6.2-astra | medium | Review Chinese prose and church usage |
 | book-publisher | gpt-6.2-sol | low | Run release checks, build, test, log and commit |
 
-The coordinating session assigns the five roles and verifies deployment. When
+The coordinating session assigns the five roles and merges each publication PR. When
 spawning general-purpose agents, pass the role's model and effort explicitly.
 Report unavailable settings before substituting a different configuration.
 If the runtime cannot select a named role, start a separate general-purpose
@@ -46,8 +46,7 @@ from a temporary copy with only previously published sources and the cleared
 batch. Check that the generated plan adds only the approved entries. For a
 new book, include its `book.json` metadata in the same commit as its first
 chapter sources. Apply the release checks to a partial batch when requested.
-After merging, check the GitHub Pages deployment for the merged commit and
-verify the live bilingual entries.
+**Merging.** Open the PR to `main` and merge it yourself without asking (`gh api -X PUT repos/<owner>/<repo>/pulls/<n>/merge`) once the chapters in it have passed all three reviews, the build and tests pass and the push succeeded. This applies to every publication PR, not only a book's release. If the merge is blocked or a check fails, stop and report instead of forcing it. Do not watch or poll the deployment after merging; the **Verify Book Study publication** workflow reports failures.
 
 ## 1. Draft
 
@@ -61,6 +60,11 @@ Each chapter has:
   numbered points (bold lead-in, then explanation), optionally closing with a
   `> 要点：` / `> The point:` line.
 - **默想 / Meditation**: one or two questions.
+
+**Universal, not regional.** The app is in Chinese, but its readers live in many places. From Genesis on (the user's decision after Genesis 00-02):
+- Write the meditation as a first-person 我 reflection with no named character (like Philippians 2 and 1 Timothy 5). Build it on a struggle any reader knows (work, worth, loneliness, fear, guilt, grief), not on one Chinese custom, region, dialect or family structure, and end on Christ.
+- In the study sections, add a Chinese-cultural comparison (folk religion, 孝道, 八字, 阴阳, 重男轻女 and the like) only where the biblical text itself directly addresses it, and keep it to one sentence. Otherwise leave it out.
+- Chinese idiom and church usage stay; the aim is natural Chinese, not local colour.
 
 Quote Scripture from 和合本 (`ChineseSimplifiedBible.xml`) in Chinese and the
 ESV (`EnglishESVBible.xml`) in English.
@@ -91,7 +95,7 @@ the chapter.
   aimed at God's glory, and reaches a real reader's heart and life.
 - **`chinese-reviewer`** (`.claude/agents/chinese-reviewer.md`): reviews the
   `::zh` body for natural, fluent Chinese (no translationese), consistent
-  terms, fit with Chinese church life, and clear calls to repentance and
+  terms, sound church usage (universal, not regional), and clear calls to repentance and
   faith, with a Reformed evangelical lens in the tradition of Stephen Tong
   (唐崇荣).
 
@@ -159,9 +163,10 @@ spends it faster.
 **Plan the book first.** Before drafting, write a book brief (in a temporary
 `plans/books/_<book>_resume/` folder) with:
 - the shared interpretive framework, name forms and debated points by chapter;
-- a meditation assignment for every chapter: scene, theme, pivot text and
-  ending, checked against the used lists below;
-- one running list of meditation character names and scenes, which every
+- a meditation assignment for every chapter: theme, pivot text and ending,
+  checked against the used lists below (first person, no named character;
+  see *Universal, not regional*);
+- one running list of meditation themes, pivots and endings, which every
   drafter and reviser reads before writing and adds to after;
 - a status table (draft / theology / application / Chinese per chapter) and
   next steps, so a later session can resume.
@@ -222,6 +227,7 @@ Write 「这个词」, not 「这个字」, for a Greek word. Use 马丁·路德
 - Give the gospel ground before the command.
 - Speak to the reader who has failed, not only the one succeeding.
 - Avoid stock themes already used. Before drafting, list the meditation themes of the book so far and of the previous book.
+- Flag meditations or applications that depend on one culture or region (see *Universal, not regional*).
 
 **Safeguarding wording.** Wherever forgiveness, submission, reconciliation, not suing, or "not avenging yourself" comes up, say:
 - reporting abuse or crime to the police or courts is right (Rom 13:4);
@@ -234,7 +240,7 @@ Write 「这个词」, not 「这个字」, for a Greek word. Use 马丁·路德
 **Release.** When a book is complete:
 - bump the version (`index.html` `#app-version` and `APP_SW_VERSION`, `sw.js` `CACHE_NAME`);
 - run the tests and a headless check, then push;
-- open the PR to `main` and merge it without asking, once every chapter has passed all three reviews, the build and tests pass, and the push succeeded (if a check fails or the merge is blocked, stop and report instead of forcing it).
+- open the PR to `main` and merge it without asking (see *Merging* above).
 
 **Meditation themes already used** (do not repeat):
 - *Romans:*
