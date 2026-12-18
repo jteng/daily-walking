@@ -638,3 +638,12 @@ Each entry records an independent `theology-reviewer` pass (see WORKFLOW.md).
 | Matthew 15 | 2026-12-18 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 15:10–20. Scripture is paraphrased. |
 | Matthew 15 | 2026-12-18 | application (Keller/Piper) | lands well | Cleared first-person meditation. Excusing cruel speech. Bring its source to Jesus. |
 | Matthew 15 | 2026-12-18 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 16 | 2026-12-18 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation. Paraphrases Matthew 16:16, 21–24. |
+| Matthew 16 | 2026-12-18 | application (Keller/Piper) | lands well | Cleared Christ-centered invitation to follow Jesus, with explicit permission to leave danger and seek protection. |
+| Matthew 16 | 2026-12-18 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 17 | 2026-12-18 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation. Matthew 17:5 excerpts verified in CUV and ESV XML. |
+| Matthew 17 | 2026-12-18 | application (Keller/Piper) | lands well | Cleared meditation on listening to the beloved Son who draws near to frightened disciples. |
+| Matthew 17 | 2026-12-18 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 18 | 2026-12-18 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation. Paraphrases Matthew 18:1–5, 10, 12–14. |
+| Matthew 18 | 2026-12-18 | application (Keller/Piper) | lands well | Cleared meditation on noticing people who are overlooked and listening to what they need. |
+| Matthew 18 | 2026-12-18 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
