@@ -596,3 +596,60 @@ Each entry records an independent `theology-reviewer` pass (see WORKFLOW.md).
 | Genesis 26 | 2026-12-18 | theology (Carson/Packer) | ready, no must-fix | Chronology of 26:1-11 given both readings, interval softened; outline no longer says "half-truth"; 26:5 linked to 22:18 (obedience at Moriah, not merit); credit-taken example dropped; Prov 31:8 tied to others' justice; 15:17-18 for the unilateral covenant; gospel names my sin borne; famine hedged at 26:12; Mishnah Kiddushin, 戏玩, same-Abimelech views, Sitnah/Satan root, "first" claims at 26:3 and 26:24 confirmed. Ps 37:11 item left out for size. |
 | Genesis 26 | 2026-12-18 | application (Keller/Piper) | lands well after should-fix items | Meditation on yielding instead of fighting for my rights (pivot 26:20-22 with 26:24; cross Luke 9:53, 56; ending Matt 5:5 "I will inherit the earth with him"); fear rewritten (being taken for a pushover) away from Genesis 13; gospel counts my fighting over "mine" as sin he bore, "my place is his gift, not my winnings"; care line grammar fixed (must not keep silent; should seek help); step: lay down one claim rightly mine and say so plainly. |
 | Genesis 26 | 2026-12-18 | Chinese (Stephen Tong lens) | 修改后可用 | 撒玛利亚; 外人看见「耶和华与你同在」 sentence clarified; repeated motive clause cut in both languages; 这样的传承; 不讲是非; 算这笔旧账; new rendering 《密西拿·订婚篇》 (form as 《密西拿·先贤篇》); reader speech 「这一点，我不再争了。」 kept. Recheck: 通顺可用 after two considers (这地土; 为了「我的」而与神、与人相争). |
+| Matthew 00 | 2026-12-18 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 1:23; 28:20. Direct Matthew 1:23 quotation verified in CUV and ESV XML. |
+| Matthew 00 | 2026-12-18 | application (Keller/Piper) | lands well | Cleared first-person meditation. Reading at a distance. Address the living Emmanuel. |
+| Matthew 00 | 2026-12-18 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 01 | 2026-12-18 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 1:6,16,21. Direct Matthew 1:6 quotation verified in CUV and ESV XML. |
+| Matthew 01 | 2026-12-18 | application (Keller/Piper) | lands well | Cleared first-person meditation. Editing the family story. Tell the truth before the Savior. |
+| Matthew 01 | 2026-12-18 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 02 | 2026-12-18 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 2:1–12. Scripture is paraphrased. |
+| Matthew 02 | 2026-12-18 | application (Keller/Piper) | lands well | Cleared first-person meditation. Knowing the right answer. Bow before the child the travelers sought. |
+| Matthew 02 | 2026-12-18 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 03 | 2026-12-18 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 3:7–17. Scripture is paraphrased. |
+| Matthew 03 | 2026-12-18 | application (Keller/Piper) | lands well | Cleared first-person meditation. Relying on spiritual ancestry. Repent before the obedient Son. |
+| Matthew 03 | 2026-12-18 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 04 | 2026-12-18 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 4:1–4. Scripture is paraphrased. |
+| Matthew 04 | 2026-12-18 | application (Keller/Piper) | lands well | Cleared first-person meditation. Hunger to prove myself. Trust the Father's word with Jesus. |
+| Matthew 04 | 2026-12-18 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 05 | 2026-12-18 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 5:3. Direct Matthew 5:3 quotation verified in CUV and ESV XML. |
+| Matthew 05 | 2026-12-18 | application (Keller/Piper) | lands well | Cleared first-person meditation. Nothing to bring. Receive the King's blessing. |
+| Matthew 05 | 2026-12-18 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 06 | 2026-12-18 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 6:5–9. Scripture is paraphrased. |
+| Matthew 06 | 2026-12-18 | application (Keller/Piper) | lands well | Cleared first-person meditation. Praying for an audience. Speak to the Father Jesus names. |
+| Matthew 06 | 2026-12-18 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 07 | 2026-12-18 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 7:3,24–27; 26:28. Direct Matthew 7:3 quotation verified in CUV and ESV XML. |
+| Matthew 07 | 2026-12-18 | application (Keller/Piper) | lands well | Cleared first-person meditation. Hearing for someone else. Own hurtful words before the crucified Lord. |
+| Matthew 07 | 2026-12-18 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 08 | 2026-12-18 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 8:1–4. Direct Matthew 8:2 quotation verified in CUV and ESV XML. |
+| Matthew 08 | 2026-12-18 | application (Keller/Piper) | lands well | Cleared first-person meditation. Uncertainty in sickness. Ask the Lord who reached out. |
+| Matthew 08 | 2026-12-18 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 09 | 2026-12-18 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 9:9–13. Scripture is paraphrased. |
+| Matthew 09 | 2026-12-18 | application (Keller/Piper) | lands well | Cleared first-person meditation. Respectability at the table. Welcome those the Physician calls. |
+| Matthew 09 | 2026-12-18 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 10 | 2026-12-18 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 10:26–33. Scripture is paraphrased. |
+| Matthew 10 | 2026-12-18 | application (Keller/Piper) | lands well | Cleared first-person meditation. Hiding allegiance. Trust Jesus to acknowledge his own. |
+| Matthew 10 | 2026-12-18 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 11 | 2026-12-18 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 11:28–30. Direct Matthew 11:29 quotation verified in CUV and ESV XML. |
+| Matthew 11 | 2026-12-18 | application (Keller/Piper) | lands well | Cleared first-person meditation. Afraid to learn slowly. Rest under his gentle yoke. |
+| Matthew 11 | 2026-12-18 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 12 | 2026-12-18 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 12:15–21. Direct Matthew 12:20 quotation verified in CUV and ESV XML. |
+| Matthew 12 | 2026-12-18 | application (Keller/Piper) | lands well | Cleared first-person meditation. Bruised reed. Hope in the gentle Servant. |
+| Matthew 12 | 2026-12-18 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 13 | 2026-12-18 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 13:44. Direct Matthew 13:44 quotation verified in CUV and ESV XML. |
+| Matthew 13 | 2026-12-18 | application (Keller/Piper) | lands well | Cleared first-person meditation. Counting only the cost. Delight in the King's treasure. |
+| Matthew 13 | 2026-12-18 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 14 | 2026-12-18 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 14:28–33. Direct Matthew 14:30 quotation verified in CUV and ESV XML. |
+| Matthew 14 | 2026-12-18 | application (Keller/Piper) | lands well | Cleared first-person meditation. Embarrassment at needing rescue. Call to the Son who reaches out. |
+| Matthew 14 | 2026-12-18 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 15 | 2026-12-18 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 15:10–20. Scripture is paraphrased. |
+| Matthew 15 | 2026-12-18 | application (Keller/Piper) | lands well | Cleared first-person meditation. Excusing cruel speech. Bring its source to Jesus. |
+| Matthew 15 | 2026-12-18 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 16 | 2026-12-18 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation. Paraphrases Matthew 16:16, 21–24. |
+| Matthew 16 | 2026-12-18 | application (Keller/Piper) | lands well | Cleared Christ-centered invitation to follow Jesus, with explicit permission to leave danger and seek protection. |
+| Matthew 16 | 2026-12-18 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 17 | 2026-12-18 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation. Matthew 17:5 excerpts verified in CUV and ESV XML. |
+| Matthew 17 | 2026-12-18 | application (Keller/Piper) | lands well | Cleared meditation on listening to the beloved Son who draws near to frightened disciples. |
+| Matthew 17 | 2026-12-18 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 18 | 2026-12-18 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation. Paraphrases Matthew 18:1–5, 10, 12–14. |
+| Matthew 18 | 2026-12-18 | application (Keller/Piper) | lands well | Cleared meditation on noticing people who are overlooked and listening to what they need. |
+| Matthew 18 | 2026-12-18 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
