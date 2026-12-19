@@ -47,7 +47,9 @@ moralism") unless you are confident of a specific source.
 6. **Variety.** Note when the same application, image or question appears in
    several chapters.
 
-Do not rewrite style for its own sake, and do not ask for more length.
+Do not rewrite style for its own sake. Evaluate depth and completeness without
+a fixed length limit. Request additional explanation when it is needed for
+faithful application, pastoral clarity, or a well-grounded movement to Christ.
 
 ## Output
 

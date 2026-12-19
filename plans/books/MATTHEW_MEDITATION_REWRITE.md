@@ -28,8 +28,11 @@ meditations to understand the variety within that approach.
   or his trustworthy promise, giving the reader grounds for faith, worship,
   repentance, or hope. Develop this throughout the meditation so the ending
   follows naturally. Vary the closing passages and language across chapters.
-- Follow Genesis 7's economy and directness. Length serves the thought. Write
-  fluent Chinese and idiomatic English with the same meaning and pastoral force.
+- Follow Genesis 7's economy and directness. There is no fixed character or word
+  limit. Quality and completeness determine the length. Add sentences when they
+  deepen reflection, clarify Scripture, or develop the movement to Christ.
+  Write fluent Chinese and idiomatic English with the same meaning and pastoral
+  force, giving each language the space it needs.
 
 ## Sequence and approval gates
 
