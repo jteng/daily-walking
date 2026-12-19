@@ -61,6 +61,12 @@ Each chapter has:
   `> 要点：` / `> The point:` line.
 - **默想 / Meditation**: one or two questions.
 
+Meditations have no fixed character or word limit. Prioritize faithful
+interpretation, a fully developed personal reflection, natural prose, and a
+well-grounded ending on Christ. Add sentences when they deepen the meditation,
+clarify the passage, or make its movement to Christ more natural. Let each
+reflection find its own length and keep every sentence purposeful.
+
 **Universal, not regional.** The app is in Chinese, but its readers live in many places. From Genesis on (the user's decision after Genesis 00-02):
 - Write the meditation as a first-person 我 reflection with no named character (like Philippians 2 and 1 Timothy 5). Build it on a struggle any reader knows (work, worth, loneliness, fear, guilt, grief), not on one Chinese custom, region, dialect or family structure, and end on Christ.
 - In the study sections, add a Chinese-cultural comparison (folk religion, 孝道, 八字, 阴阳, 重男轻女 and the like) only where the biblical text itself directly addresses it, and keep it to one sentence. Otherwise leave it out.
