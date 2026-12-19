@@ -683,3 +683,6 @@ Each entry records an independent `theology-reviewer` pass (see WORKFLOW.md).
 | Matthew 28 | 2026-12-19 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 28:16–20. Scripture is paraphrased. |
 | Matthew 28 | 2026-12-19 | application (Keller/Piper) | lands well | Cleared first-person meditation. Faces feeling unequal to witness and rests on the risen Lord’s authority. |
 | Matthew 28 | 2026-12-19 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Mark 01 | 2026-12-19 | theology (Carson/Packer) | ready | Verified the words of Simon and his companions in Mark 1:37 against both XML texts. Cleared the references, bilingual parity, and the clarification that Jesus paid the ransom with his life (10:45). |
+| Mark 01 | 2026-12-19 | application (Keller/Piper) | lands well | Cleared the first-person meditation on wanting to be chosen. Praying for the person who takes over flows from Christ's service and ransom. |
+| Mark 01 | 2026-12-19 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the wording 放心交给他, replacing the permission implied by 也得让. Checked the cadence around the quotation and final bilingual parity. |
