@@ -17,6 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       digest: ${{ steps.checksum.outputs.digest }}
+      paths: ${{ steps.checksum.outputs.paths }}
     steps:
       - uses: actions/checkout@v4
       - name: Verify generated pages match the published plan
@@ -29,7 +30,9 @@ jobs:
       - name: Record release checksums
         id: checksum
         run: |
-          digest=$(cat sitemap.xml study/index.html study/1-corinthians/8/{en,zh}/index.html study/matthew/{introduction,7}/{en,zh}/index.html plans/books.json | sha256sum | cut -d' ' -f1)
+          paths=(sitemap.xml study/index.html study/1-corinthians/8/{en,zh}/index.html study/matthew/*/{en,zh}/index.html plans/books.json)
+          digest=$(cat "${paths[@]}" | sha256sum | cut -d' ' -f1)
+          echo "paths=${paths[*]}" >> "$GITHUB_OUTPUT"
           echo "digest=$digest" >> "$GITHUB_OUTPUT"
 
   verify:
@@ -40,11 +43,12 @@ jobs:
         env:
           PAGE_URL: https://jteng.github.io/daily-walking/
           EXPECTED: ${{ needs.build.outputs.digest }}
+          RELEASE_PATHS: ${{ needs.build.outputs.paths }}
         run: |
           for attempt in {1..30}; do
             if (
               set -o pipefail
-              for path in sitemap.xml study/ study/1-corinthians/8/{en,zh}/ study/matthew/{introduction,7}/{en,zh}/ plans/books.json; do
+              for path in $RELEASE_PATHS; do
                 curl -fsS --max-time 45 "${PAGE_URL%/}/$path?rev=$GITHUB_SHA&attempt=$attempt" || exit 1
               done | sha256sum > digest
             ) && [[ $(cut -d' ' -f1 digest) == "$EXPECTED" ]]; then
