@@ -653,3 +653,33 @@ Each entry records an independent `theology-reviewer` pass (see WORKFLOW.md).
 | Matthew 18 | 2026-12-18 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation. Paraphrases Matthew 18:1–5, 10, 12–14. |
 | Matthew 18 | 2026-12-18 | application (Keller/Piper) | lands well | Cleared meditation on noticing people who are overlooked and listening to what they need. |
 | Matthew 18 | 2026-12-18 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 19 | 2026-12-19 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 19:16–26. Scripture is paraphrased. |
+| Matthew 19 | 2026-12-19 | application (Keller/Piper) | lands well | Cleared first-person meditation. Recognizes dependence on possessions and trusts God’s power to save. |
+| Matthew 19 | 2026-12-19 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 20 | 2026-12-19 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 20:1–16. Scripture is paraphrased. |
+| Matthew 20 | 2026-12-19 | application (Keller/Piper) | lands well | Cleared first-person meditation. Faces resentment and rejoices in the Lord’s undeserved generosity. |
+| Matthew 20 | 2026-12-19 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 21 | 2026-12-19 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 21:28–32. Scripture is paraphrased. |
+| Matthew 21 | 2026-12-19 | application (Keller/Piper) | lands well | Cleared first-person meditation. Names the impulse to agree to save face and turns to the King who welcomes repentant sinners. |
+| Matthew 21 | 2026-12-19 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 22 | 2026-12-19 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 22:34–40. Matthew 22:39 excerpts verified in CUV and ESV XML. |
+| Matthew 22 | 2026-12-19 | application (Keller/Piper) | lands well | Cleared first-person meditation. Moves from wishing people well to loving the neighbor within reach. |
+| Matthew 22 | 2026-12-19 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 23 | 2026-12-19 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 23:23–26. Scripture is paraphrased. |
+| Matthew 23 | 2026-12-19 | application (Keller/Piper) | lands well | Cleared first-person meditation. Names scrupulous attention to small things and seeks the mercy Jesus requires. |
+| Matthew 23 | 2026-12-19 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 24 | 2026-12-19 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 24:42–47. Scripture is paraphrased. |
+| Matthew 24 | 2026-12-19 | application (Keller/Piper) | lands well | Cleared first-person meditation. Turns from wanting a timetable to caring for others while waiting for the Master. |
+| Matthew 24 | 2026-12-19 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 25 | 2026-12-19 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 25:14–30. Scripture is paraphrased. |
+| Matthew 25 | 2026-12-19 | application (Keller/Piper) | lands well | Cleared first-person meditation. Faces fear of using what was entrusted and ends on the Master’s joy. |
+| Matthew 25 | 2026-12-19 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 26 | 2026-12-19 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 26:31–35, 69–75. Matthew 26:32 excerpts verified in CUV and ESV XML. |
+| Matthew 26 | 2026-12-19 | application (Keller/Piper) | lands well | Cleared first-person meditation. Brings broken promises to the Shepherd who goes ahead. |
+| Matthew 26 | 2026-12-19 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 27 | 2026-12-19 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 27:39–54. Scripture is paraphrased. |
+| Matthew 27 | 2026-12-19 | application (Keller/Piper) | lands well | Cleared first-person meditation. Brings the demand for proof of love to the Son on the cross. |
+| Matthew 27 | 2026-12-19 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
+| Matthew 28 | 2026-12-19 | theology (Carson/Packer) | ready | Cleared revised bilingual meditation on Matthew 28:16–20. Scripture is paraphrased. |
+| Matthew 28 | 2026-12-19 | application (Keller/Piper) | lands well | Cleared first-person meditation. Faces feeling unequal to witness and rests on the risen Lord’s authority. |
+| Matthew 28 | 2026-12-19 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording of the revised first-person meditation. |
