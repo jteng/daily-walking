@@ -695,3 +695,21 @@ Each entry records an independent `theology-reviewer` pass (see WORKFLOW.md).
 | Mark 03 | 2026-12-20 | theology (Carson/Packer) | ready | Cleared the bilingual paraphrase of the restored hand and the hostility Jesus faced in Mark 3:1–6. |
 | Mark 03 | 2026-12-20 | application (Keller/Piper) | lands well | Cleared the movement from faultfinding to sharing another person's joy over the good they received, grounded in Christ's mercy. |
 | Mark 03 | 2026-12-20 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the revised phrasing about receiving help and checked final bilingual parity. |
+| Mark 04 | 2026-12-20 | theology (Carson/Packer) | ready | Cleared the bilingual paraphrase of seed growing and harvest in Mark 4:26–29. |
+| Mark 04 | 2026-12-20 | application (Keller/Piper) | lands well | Cleared listening to a friend's questions after sharing the gospel and entrusting the growth to Christ. |
+| Mark 04 | 2026-12-20 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese phrasing about the time between sowing and harvest and checked bilingual parity. |
+| Mark 05 | 2026-12-20 | theology (Carson/Packer) | ready | Verified Jesus' address to the woman in Mark 5:34 in CUV and ESV XML. Cleared the wording about uncertainty over one's own recovery. |
+| Mark 05 | 2026-12-20 | application (Keller/Piper) | lands well | Cleared honest prayer about ongoing illness and asking a trusted person to accompany the reader to medical care. |
+| Mark 05 | 2026-12-20 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the distinction between Jesus telling the woman to go in peace and escorting her home. Checked final bilingual parity. |
+| Mark 06 | 2026-12-20 | theology (Carson/Packer) | ready | Cleared the feeding narrative and verified Jesus' instruction in Mark 6:37 in CUV and ESV XML. |
+| Mark 06 | 2026-12-20 | application (Keller/Piper) | lands well | Cleared sharing a meal from what the reader already has, grounded in Christ's compassion and provision. |
+| Mark 06 | 2026-12-20 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese phrasing about sharing food and checked bilingual parity. |
+| Mark 07 | 2026-12-20 | theology (Carson/Packer) | ready | Cleared the meditation's paraphrases of Mark 7:9–13 and John 19:25–27, including safety and arranging care indirectly. Existing Mark 7:21–22 CUV XML transcription mismatch in the unchanged exposition was recorded separately from the meditation check. |
+| Mark 07 | 2026-12-20 | application (Keller/Piper) | lands well | Cleared the response to a parent's concrete need, with a trusted intermediary arranging care where there has been abuse. |
+| Mark 07 | 2026-12-20 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the revised wording about the person waiting for help and checked parity for arranging care indirectly. |
+| Mark 08 | 2026-12-20 | theology (Carson/Packer) | ready | Cleared the paraphrases of Peter's confession, Jesus' death and resurrection, discipleship and his return in glory. |
+| Mark 08 | 2026-12-20 | application (Keller/Piper) | lands well | Cleared standing beside someone being mocked and acknowledging allegiance to the crucified and risen Christ. |
+| Mark 08 | 2026-12-20 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the Chinese wording about admitting allegiance to Jesus and checked final bilingual parity. |
+| Mark 09 | 2026-12-20 | theology (Carson/Packer) | ready | Verified Mark 9:24 in CUV and ESV XML and cleared the emphasis on Jesus' authority in delivering the child. |
+| Mark 09 | 2026-12-20 | application (Keller/Piper) | lands well | Cleared bringing doubts into prayer and the assurance that Jesus heard the father there and then. |
+| Mark 09 | 2026-12-20 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the revised wording about the father asking Jesus for help with his faith and checked final bilingual parity. |

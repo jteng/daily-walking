@@ -35,3 +35,10 @@ The author checks the chapter narratives and any quoted excerpts against Chinese
 - 7. Mark 7:9–13 and John 19:25–27 checked. Both scenes paraphrased.
 - 8. Mark 8:27–38 checked. Peter’s confession, rebuke, call to discipleship, warning and return summarized without direct quotations.
 - 9. Mark 9:17–29 checked. Direct words in 9:24 are 「我信！但我信不足，求主帮助。」 / “I believe; help my unbelief!”
+- 10. Mark 10:32–34 and 10:46–52 checked. Direct question from 10:51 is 「要我为你做什么？」 / “What do you want me to do for you?”
+- 11. Mark 11:22–25 and 14:23–24 checked. Prayer, forgiveness, and the covenant cup rendered as paraphrase.
+- 12. Mark 12:28–37 and 10:32, 45 checked. Direct word to the scribe in 12:34 is 「你离神的国不远了。」 / “You are not far from the kingdom of God.”
+- 13. Mark 13:31–37 checked in both XML files. Jesus’ enduring word, the master’s departure, assigned work, and uncertainty of his return paraphrased.
+- 14. Mark 14:3–9, 22–24 checked. The complete sentence from 14:6 is 「她在我身上做的是一件美事。」 / “She has done a beautiful thing to me.” The meal and burial references are paraphrases.
+- 15. Mark 15:37–38 and Hebrews 10:19–22 checked. The death, torn curtain, access by Jesus’ blood and his priesthood are paraphrases.
+- 16. Mark 16:1–8 and 14:27–30, 72 checked in both XML files. The resurrection announcement, the message naming Peter, the promise of Galilee, Peter’s denial and the women’s fear are paraphrases. No use of the disputed ending.
