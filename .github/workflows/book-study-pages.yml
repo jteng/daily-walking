@@ -30,7 +30,7 @@ jobs:
       - name: Record release checksums
         id: checksum
         run: |
-          paths=(sitemap.xml study/index.html study/1-corinthians/8/{en,zh}/index.html study/matthew/*/{en,zh}/index.html study/mark/*/{en,zh}/index.html plans/books.json)
+          paths=(sitemap.xml study/index.html study/1-corinthians/8/{en,zh}/index.html study/matthew/*/{en,zh}/index.html study/mark/*/{en,zh}/index.html study/luke/*/{en,zh}/index.html plans/books.json)
           digest=$(cat "${paths[@]}" | sha256sum | cut -d' ' -f1)
           echo "paths=${paths[*]}" >> "$GITHUB_OUTPUT"
           echo "digest=$digest" >> "$GITHUB_OUTPUT"
