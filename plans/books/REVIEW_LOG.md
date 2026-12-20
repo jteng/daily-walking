@@ -734,3 +734,12 @@ Each entry records an independent `theology-reviewer` pass (see WORKFLOW.md).
 | Mark 16 | 2026-12-20 | theology (Carson/Packer) | ready | Cleared Mark 16:1–8 and the Galilee promise spoken that same evening before Peter's denial. |
 | Mark 16 | 2026-12-20 | application (Keller/Piper) | lands well | Cleared the meditation's answer to failure in the risen Jesus' spoken message naming Peter and keeping his promise. |
 | Mark 16 | 2026-12-20 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the wording of the spoken message with 口信 and checked final bilingual parity. |
+| Luke 00 | 2026-12-20 | theology (Carson/Packer) | ready | Cleared the distinction between Luke's careful investigation and the eyewitness testimony, and checked the paraphrases of Luke 1:1–4 and 24:46–47 in CUV and ESV XML. |
+| Luke 00 | 2026-12-20 | application (Keller/Piper) | lands well | Cleared rereading Luke when familiar words feel distant and bringing unconfessed sin to the risen Christ who sends out the message of forgiveness. |
+| Luke 00 | 2026-12-20 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the Chinese wording about hearing the gospel again and receiving forgiveness grounded in the risen Lord. |
+| Luke 01 | 2026-12-20 | theology (Carson/Packer) | ready | Cleared Mary's unique place as the mother of the Lord and her joy in God her Savior, and checked the paraphrases of Luke 1:39–48 in CUV and ESV XML. |
+| Luke 01 | 2026-12-20 | application (Keller/Piper) | lands well | Cleared receiving encouragement from another believer as an occasion to thank God and share in Mary's joy in her Savior. |
+| Luke 01 | 2026-12-20 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the phrasing about receiving encouragement, thanking God together and finding joy in Mary's Savior. |
+| Luke 02 | 2026-12-20 | theology (Carson/Packer) | ready | Cleared the temple chronology during Jesus' childhood and checked the paraphrases of Simeon's promise and blessing in Luke 2:25–32 in CUV and ESV XML. |
+| Luke 02 | 2026-12-20 | application (Keller/Piper) | lands well | Cleared praying for and entrusting a loved one to Christ without promising a particular outcome. |
+| Luke 02 | 2026-12-20 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the Chinese wording about the child Simeon held and entrusting a loved one to the Lord beyond what I will live to see. |
