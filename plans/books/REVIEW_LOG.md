@@ -713,3 +713,24 @@ Each entry records an independent `theology-reviewer` pass (see WORKFLOW.md).
 | Mark 09 | 2026-12-20 | theology (Carson/Packer) | ready | Verified Mark 9:24 in CUV and ESV XML and cleared the emphasis on Jesus' authority in delivering the child. |
 | Mark 09 | 2026-12-20 | application (Keller/Piper) | lands well | Cleared bringing doubts into prayer and the assurance that Jesus heard the father there and then. |
 | Mark 09 | 2026-12-20 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the revised wording about the father asking Jesus for help with his faith and checked final bilingual parity. |
+| Mark 10 | 2026-12-20 | theology (Carson/Packer) | ready | Cleared the account of Jesus stopping to hear Bartimaeus and verified Mark 10:51 in CUV and ESV XML. |
+| Mark 10 | 2026-12-20 | application (Keller/Piper) | lands well | Cleared making room to listen to a person others would silence, grounded in Jesus' mercy. |
+| Mark 10 | 2026-12-20 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the final Chinese phrasing about listening to someone ask for help and checked bilingual parity. |
+| Mark 11 | 2026-12-20 | theology (Carson/Packer) | ready | Cleared the paraphrases of Jesus' teaching on forgiveness and the covenant blood he poured out. |
+| Mark 11 | 2026-12-20 | application (Keller/Piper) | lands well | Cleared relinquishing a private demand for repayment with protection, reporting and safety maintained. |
+| Mark 11 | 2026-12-20 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording on forgiveness, protection and the covenant cup, with bilingual parity. |
+| Mark 12 | 2026-12-20 | theology (Carson/Packer) | ready | Cleared the meditation's movement from the commandments to David's Lord. Verified Mark 12:34 in CUV and ESV XML. |
+| Mark 12 | 2026-12-20 | application (Keller/Piper) | lands well | Cleared setting aside an afternoon to love a neighbor in a concrete way, grounded in the Lord who gives his life. |
+| Mark 12 | 2026-12-20 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared final Chinese wording about making an afternoon available and checked bilingual parity. |
+| Mark 13 | 2026-12-20 | theology (Carson/Packer) | ready | Cleared the paraphrase of the master, his servants' assigned work and the endurance of Jesus' words in Mark 13:31–37. |
+| Mark 13 | 2026-12-20 | application (Keller/Piper) | lands well | Cleared watchfulness expressed in returning to a duty, with confidence in Jesus' enduring word. |
+| Mark 13 | 2026-12-20 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared Chinese phrasing about watchfulness and the master's return and checked bilingual parity. |
+| Mark 14 | 2026-12-20 | theology (Carson/Packer) | ready | Cleared the wording about the woman breaking the flask and the reference to the covenant cup. Verified Mark 14:6 in CUV and ESV XML. |
+| Mark 14 | 2026-12-20 | application (Keller/Piper) | lands well | Cleared costly thanksgiving in response to Jesus' gift, with the meal and cup grounding the ending. |
+| Mark 14 | 2026-12-20 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the phrasing about breaking the flask and checked final bilingual parity. |
+| Mark 15 | 2026-12-20 | theology (Carson/Packer) | ready | Cleared the paraphrases of the torn curtain and our access to God through Jesus' blood and priesthood. |
+| Mark 15 | 2026-12-20 | application (Keller/Piper) | lands well | Cleared drawing near in honest prayer because Jesus opened the way. |
+| Mark 15 | 2026-12-20 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the wording about drawing near through Jesus and checked final bilingual parity. |
+| Mark 16 | 2026-12-20 | theology (Carson/Packer) | ready | Cleared Mark 16:1–8 and the Galilee promise spoken that same evening before Peter's denial. |
+| Mark 16 | 2026-12-20 | application (Keller/Piper) | lands well | Cleared the meditation's answer to failure in the risen Jesus' spoken message naming Peter and keeping his promise. |
+| Mark 16 | 2026-12-20 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the wording of the spoken message with 口信 and checked final bilingual parity. |
