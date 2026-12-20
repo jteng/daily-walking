@@ -686,3 +686,12 @@ Each entry records an independent `theology-reviewer` pass (see WORKFLOW.md).
 | Mark 01 | 2026-12-19 | theology (Carson/Packer) | ready | Verified the words of Simon and his companions in Mark 1:37 against both XML texts. Cleared the references, bilingual parity, and the clarification that Jesus paid the ransom with his life (10:45). |
 | Mark 01 | 2026-12-19 | application (Keller/Piper) | lands well | Cleared the first-person meditation on wanting to be chosen. Praying for the person who takes over flows from Christ's service and ransom. |
 | Mark 01 | 2026-12-19 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the wording 放心交给他, replacing the permission implied by 也得让. Checked the cadence around the quotation and final bilingual parity. |
+| Mark 00 | 2026-12-20 | theology (Carson/Packer) | ready | Cleared the Son's identity and willing ransom, with the centurion's confession in Mark 15:39 verified against both XML texts. |
+| Mark 00 | 2026-12-20 | application (Keller/Piper) | lands well | Cleared the turn from making an unanswered request a condition of trust to bringing it to Jesus while resting in his willing death. |
+| Mark 00 | 2026-12-20 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the revised phrasing about waiting for an answer and checked final bilingual parity. |
+| Mark 02 | 2026-12-20 | theology (Carson/Packer) | ready | Cleared the physician's call to sinners in both languages. Verified the Mark 2:17 excerpts in CUV and ESV XML. |
+| Mark 02 | 2026-12-20 | application (Keller/Piper) | lands well | Cleared confession of judging others and the ending on Jesus' call to follow, with the extra step omitted. |
+| Mark 02 | 2026-12-20 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the revised phrasing about judging someone by an old wrong and checked final bilingual parity. |
+| Mark 03 | 2026-12-20 | theology (Carson/Packer) | ready | Cleared the bilingual paraphrase of the restored hand and the hostility Jesus faced in Mark 3:1–6. |
+| Mark 03 | 2026-12-20 | application (Keller/Piper) | lands well | Cleared the movement from faultfinding to sharing another person's joy over the good they received, grounded in Christ's mercy. |
+| Mark 03 | 2026-12-20 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the revised phrasing about receiving help and checked final bilingual parity. |
