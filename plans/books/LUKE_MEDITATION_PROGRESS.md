@@ -70,9 +70,28 @@ Each entry below records consultation of ChineseSimplifiedBible.xml and EnglishE
 
 - 17. 17:11–19 checked. Ten, cleansing on the way, Samaritan returning and command to rise and go paraphrased. Reflection does not depend on disputed scope of 17:19.
 
+- 18. 18:9–14, 31–33 and 22:20 checked. Prayers, justification, prediction and covenant blood paraphrased.
+
+- 19. 19:1–10 checked. Tree, Jesus’ summons preceding Zacchaeus’s words, restitution and arrival of salvation paraphrased.
+
+- 20. 20:27–40 and 24:39 checked. Seven brothers, marriage, deathlessness, patriarchs, God of living and risen Jesus’ hands and feet paraphrased.
+
+- 21. 21:12–19 checked. Being brought before kings, opportunity to testify, promised speech and wisdom, and possible death paraphrased. Everyday conversation is a distinct application.
+
+- 22. 22:19, 24–30 checked. Bread and self-giving, dispute over rank, serving among disciples and sharing the King's table paraphrased.
+
+- 23. 23:39–43 checked. Two responses to the cross, deserved punishment, innocence and request paraphrased. Jesus’ complete reply (23:43) quoted verbatim in CUV and ESV.
+
+- 24. 24:36–49 checked. Risen Jesus standing among disciples, fear of a spirit, hands and feet, eating broiled fish in sight of witnesses, opening Scripture and sending the news of repentance and forgiveness paraphrased.
+
+Applied theology findings in 17–20 and 22. Rechecked 17:15–19 (thanksgiving and faith), 18:11, 13 (words and distance), 19:8 (conditional restitution), 20:35–36 (scope of promise), and 22:24 (dispute over rank) against both XMLs.
+
 ## Cleared for release
+
 
 
 2026-12-20. Entries 00–02 passed independent theology, application and Chinese review and final rechecks. The release check compared the meditation paraphrases to both Bible XML files at Luke 1:1–4 and 24:46–47 (00), 1:39–48 (01), and 2:25–32 (02). These meditations contain no direct Scripture quotations. The CUV checker flagged the existing Apostles’ Creed excerpt in chapter 01’s exposition, which the coordinator accepted as a creed quotation. The table and author checks for 03–24 record planning and draft work.
 
 Entries 03–08 have final independent theology, application and Chinese clearance after revisions and rechecks. Later-entry author evidence above describes drafts until their own release rows are recorded.
+
+Entries09–24 now have final independent theology, application and Chinese clearances after all findings and rechecks. The final20 Chinese sentence was split for readability without changing its meaning.
