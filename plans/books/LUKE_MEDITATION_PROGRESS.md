@@ -56,8 +56,23 @@ Each entry below records consultation of ChineseSimplifiedBible.xml and EnglishE
 
 - 10. 10:17–22 checked. Report, names in heaven, joy in Spirit and revelation by the Son paraphrased. Number of disciples not specified.
 
-- 11. 11:5–13 and 10:22 checked. Midnight request, fish and snake, Father giving Spirit and Son revealing Father paraphrased.
+- 11. 11:2, 5–13 checked. Midnight request, fish and snake, Father giving Spirit and Jesus teaching his disciples to address the Father and ask paraphrased.
+
+- 12. 12:15–21, 32–34 checked. Barns, death that night, little flock, kingdom gift and giving to needy paraphrased.
+
+- 13. 13:10–17 checked. Eighteen years, six days, freeing animals, covenant identity and healing paraphrased.
+
+- 14. 14:12–15 and 22:29–30 checked. Hospitality without repayment, resurrection and disciples eating at Christ’s table paraphrased.
+
+- 15. 15:1–2, 8–10 checked. Lost coin, neighbors, heavenly joy and Jesus receiving sinners paraphrased.
+
+- 16. 16:19–31 and 24:44–47 checked. Neighbor at gate, request to warn brothers, Moses and Prophets, and resurrection teaching paraphrased.
+
+- 17. 17:11–19 checked. Ten, cleansing on the way, Samaritan returning and command to rise and go paraphrased. Reflection does not depend on disputed scope of 17:19.
 
 ## Cleared for release
 
+
 2026-12-20. Entries 00–02 passed independent theology, application and Chinese review and final rechecks. The release check compared the meditation paraphrases to both Bible XML files at Luke 1:1–4 and 24:46–47 (00), 1:39–48 (01), and 2:25–32 (02). These meditations contain no direct Scripture quotations. The CUV checker flagged the existing Apostles’ Creed excerpt in chapter 01’s exposition, which the coordinator accepted as a creed quotation. The table and author checks for 03–24 record planning and draft work.
+
+Entries 03–08 have final independent theology, application and Chinese clearance after revisions and rechecks. Later-entry author evidence above describes drafts until their own release rows are recorded.
