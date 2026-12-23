@@ -773,3 +773,51 @@ Each entry records an independent `theology-reviewer` pass (see WORKFLOW.md).
 | Genesis 30 | 2026-12-23 | theology (Carson/Packer) | ready, no must-fix | Isa 65:11 is about Israelites who forsook the LORD; link between 30:36 and 31:22 softened; "lay with" (35:22) for "violated"; flock described exactly. |
 | Genesis 30 | 2026-12-23 | application (Keller/Piper) | lands well after should-fix items | Meditation on envy (pivot 30:1-2, 22; cross Matt 27:18; ending 2 Cor 5:14-15); the complaint "you gave it to the wrong person" answered at the cross; care paragraph shortened; ending rests on Christ, not my resolve; Rom 12:15 step covers joy and sorrow. |
 | Genesis 30 | 2026-12-23 | Chinese (Stephen Tong lens) | 通顺可用 | 姊妹 throughout; ambiguous lines (神两个都使用了, 把性命给我) cleared; Lord Jesus named at the turn to the cross; white/red wordplay sentence recast; recheck fixed two English lines. |
+| Luke 09 | 2026-12-23 | theology (Carson/Packer) | ready | Kept the rebuke and departure common to both translations and grounded the journey in Jesus' coming suffering. |
+| Luke 09 | 2026-12-23 | application (Keller/Piper) | lands well | Cleared relinquishing the wish for retaliation after rejection. |
+| Luke 09 | 2026-12-23 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the wording about rejection and Jesus continuing to Jerusalem. |
+| Luke 10 | 2026-12-23 | theology (Carson/Packer) | ready | Cleared the returning disciples' report, names in heaven and the Son revealing the Father. |
+| Luke 10 | 2026-12-23 | application (Keller/Piper) | lands well | Cleared finding joy in belonging to Christ when service appears fruitless. |
+| Luke 10 | 2026-12-23 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the phrasing about joy, belonging and the Son. |
+| Luke 11 | 2026-12-23 | theology (Carson/Packer) | ready | Cleared the midnight request and the Father giving the Holy Spirit. |
+| Luke 11 | 2026-12-23 | application (Keller/Piper) | lands well | Cleared asking the Father again with the confidence Jesus teaches. |
+| Luke 11 | 2026-12-23 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the movement from reluctance to asking the Father. |
+| Luke 12 | 2026-12-23 | theology (Carson/Packer) | ready | Cleared the rich fool's barns alongside the Father's promise of the kingdom. |
+| Luke 12 | 2026-12-23 | application (Keller/Piper) | lands well | Cleared sharing from savings in response to the Father's gift. |
+| Luke 12 | 2026-12-23 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the contrast between counting on savings and trusting the Father. |
+| Luke 13 | 2026-12-23 | theology (Carson/Packer) | ready | Cleared the Sabbath healing and Jesus' description of the woman as a daughter of Abraham. |
+| Luke 13 | 2026-12-23 | application (Keller/Piper) | lands well | Cleared making room for someone's need without putting them off for convenience. |
+| Luke 13 | 2026-12-23 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the phrasing about delay, relief and covenant identity. |
+| Luke 14 | 2026-12-23 | theology (Carson/Packer) | ready | Cleared hospitality without repayment, resurrection and the disciples sharing Christ's table. |
+| Luke 14 | 2026-12-23 | application (Keller/Piper) | lands well | Cleared inviting someone who cannot reciprocate. |
+| Luke 14 | 2026-12-23 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the language of hospitality and the ending at Christ's table. |
+| Luke 15 | 2026-12-23 | theology (Carson/Packer) | ready | Cleared the lost coin, the joy at repentance and Jesus receiving sinners. |
+| Luke 15 | 2026-12-23 | application (Keller/Piper) | lands well | Cleared joining the joy over repentance while keeping appropriate safeguards. |
+| Luke 15 | 2026-12-23 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the wording about repentance and shared joy. |
+| Luke 16 | 2026-12-23 | theology (Carson/Packer) | ready | Cleared the neighbor at the gate, Moses and the Prophets, and the risen Christ's testimony. |
+| Luke 16 | 2026-12-23 | application (Keller/Piper) | lands well | Cleared responding to an overlooked neighbor and heeding Scripture. |
+| Luke 16 | 2026-12-23 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the phrasing about the need nearby and the risen Christ. |
+| Luke 17 | 2026-12-23 | theology (Carson/Packer) | ready | Cleared the return of the Samaritan, his thanksgiving and Jesus' words about faith. |
+| Luke 17 | 2026-12-23 | application (Keller/Piper) | lands well | Cleared returning to thank Jesus after ordinary life resumes. |
+| Luke 17 | 2026-12-23 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the wording about mercy received and thanksgiving. |
+| Luke 18 | 2026-12-23 | theology (Carson/Packer) | ready | Cleared the two prayers, the tax collector's justification and Christ's self-giving. |
+| Luke 18 | 2026-12-23 | application (Keller/Piper) | lands well | Cleared asking for mercy instead of measuring oneself against another person. |
+| Luke 18 | 2026-12-23 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the phrasing of the prayers and the ending on Christ. |
+| Luke 19 | 2026-12-23 | theology (Carson/Packer) | ready | Cleared Jesus' summons before Zacchaeus's response and the conditional wording of restitution. |
+| Luke 19 | 2026-12-23 | application (Keller/Piper) | lands well | Cleared making restitution in response to the seeking Savior. |
+| Luke 19 | 2026-12-23 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the language of restitution and Jesus' initiative. |
+| Luke 20 | 2026-12-23 | theology (Carson/Packer) | ready | Cleared the scope of the resurrection promise and the risen Jesus' hands and feet. |
+| Luke 20 | 2026-12-23 | application (Keller/Piper) | lands well | Cleared naming the dead in hope grounded in Christ's teaching and resurrection. |
+| Luke 20 | 2026-12-23 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the resurrection wording and the final Chinese sentence split for readability. |
+| Luke 21 | 2026-12-23 | theology (Carson/Packer) | ready | Cleared the promise of speech and wisdom in persecution and the distinct application to ordinary conversation. |
+| Luke 21 | 2026-12-23 | application (Keller/Piper) | lands well | Cleared speaking truthfully in dependence on Jesus. |
+| Luke 21 | 2026-12-23 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the phrasing about testimony and ordinary conversation. |
+| Luke 22 | 2026-12-23 | theology (Carson/Packer) | ready | Cleared the disciples' dispute over rank, Jesus serving and his promise of a place at his table. |
+| Luke 22 | 2026-12-23 | application (Keller/Piper) | lands well | Cleared serving in an ordinary task in the company of the serving King. |
+| Luke 22 | 2026-12-23 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the language of rank, service and Christ's table. |
+| Luke 23 | 2026-12-23 | theology (Carson/Packer) | ready | Verified Jesus' full spoken reply in Luke 23:43 verbatim in CUV and ESV XML. |
+| Luke 23 | 2026-12-23 | application (Keller/Piper) | lands well | Cleared entrusting oneself to the crucified King when time to make amends is short. |
+| Luke 23 | 2026-12-23 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the wording about repentance and the King's promise of his company. |
+| Luke 24 | 2026-12-23 | theology (Carson/Packer) | ready | Cleared the bodily resurrection, Jesus opening Scripture and the commission to proclaim repentance and forgiveness. |
+| Luke 24 | 2026-12-23 | application (Keller/Piper) | lands well | Cleared bringing hidden concerns to the living Lord and speaking of forgiveness in his name. |
+| Luke 24 | 2026-12-23 | Chinese (Stephen Tong lens) | 通顺可用 | Cleared the phrasing about the risen Jesus and his commission. |
