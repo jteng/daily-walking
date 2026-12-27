@@ -41,3 +41,5 @@ Applied theology 06–07: 6:9 locates martyrs below altar, 6:16 distinguishes th
 15–17 drafted. Consulted CUV/ESV 15:2–4, 5:9 (corporate song, redemption from all peoples); 16:5–7,19 and John 18:11 (distinguish Babylon’s cup from the Father’s cup given to Jesus); 17:3–7,14, 5:9 (contents of cup, violence of woman, conquest grounded in who the Lamb is). Narrative paraphrases.
 
 Applied 06–08 application and Chinese findings and all considerations, including deletion of the comparison in 07. Applied 09–11 theology including 09 survivors’ continuing practices, 10 hearing without comparison, 11 city versus street.
+
+09–14 final independent theology, application and Chinese clearance after corrections and rechecks. Later entry notes remain working material until their own review rows are recorded.
