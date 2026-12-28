@@ -86,6 +86,10 @@ guide: never pad to reach it, and cut before going over it.
   and let many end without a deed to be done.
 - Name the person again (主耶稣, 父, 姐姐, 朋友) whenever 他 or 她 changes hands,
   above all at the confession, the cross and the last lines.
+- The call to the reader must name the Lord Jesus, repentance and faith, but in
+  the chapter's own picture (come with empty hands, put down the bricks, stop
+  hiding). Read against its neighbours, 「今天就离开罪，信靠主耶稣」 soon
+  becomes a formula. Vary the wording and order of the cross paragraph too.
 
 **Universal, not regional.** The app is in Chinese, but its readers live in many places. From Genesis on (the user's decision after Genesis 00-02):
 - Write the meditation as a first-person 我 reflection with no named character (like Philippians 2 and 1 Timothy 5). Build it on a struggle any reader knows (work, worth, loneliness, fear, guilt, grief), not on one Chinese custom, region, dialect or family structure, and end on Christ.
