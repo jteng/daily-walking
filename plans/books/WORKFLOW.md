@@ -75,6 +75,17 @@ guide: never pad to reach it, and cut before going over it.
   step, last line) repeats.
 - Add a care line only where the theme could wound someone. Keep it short.
 - Books already published keep their length until they are revised.
+- When a long meditation is shortened, take out whole threads rather than
+  half sentences, and keep approved wording where it survives. Then check what
+  the cut may have broken: a "he" or "that day" whose referent is gone, a
+  promise that now sounds unconditional ("the wrath is all gone") because
+  "those who trust in him" went with the cut, the word of grace beside the
+  warning, the safety lines, and an ending that no longer reaches Christ.
+- Not every meditation should begin with the narrator being found out. Let some
+  begin from grief, fear, weariness, illness or wonder, let some have no scene,
+  and let many end without a deed to be done.
+- Name the person again (主耶稣, 父, 姐姐, 朋友) whenever 他 or 她 changes hands,
+  above all at the confession, the cross and the last lines.
 
 **Universal, not regional.** The app is in Chinese, but its readers live in many places. From Genesis on (the user's decision after Genesis 00-02):
 - Write the meditation as a first-person 我 reflection with no named character (like Philippians 2 and 1 Timothy 5). Build it on a struggle any reader knows (work, worth, loneliness, fear, guilt, grief), not on one Chinese custom, region, dialect or family structure, and end on Christ.
