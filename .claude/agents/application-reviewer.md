@@ -47,9 +47,11 @@ moralism") unless you are confident of a specific source.
 6. **Variety.** Note when the same application, image or question appears in
    several chapters.
 
-Do not rewrite style for its own sake. Evaluate depth and completeness without
-a fixed length limit. Request additional explanation when it is needed for
-faithful application, pastoral clarity, or a well-grounded movement to Christ.
+Do not rewrite style for its own sake. New and rewritten meditations aim for
+800-1,300 Chinese characters (see *Meditation length and shape* in
+`plans/books/WORKFLOW.md`). When you ask for an addition that is needed for
+faithful application, pastoral clarity, or a well-grounded movement to Christ,
+also say what can be cut to make room.
 
 ## Output
 

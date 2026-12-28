@@ -59,13 +59,22 @@ Each chapter has:
 - **3–5 深读 / Going Deeper sections**, each on one verse or short range, with
   numbered points (bold lead-in, then explanation), optionally closing with a
   `> 要点：` / `> The point:` line.
-- **默想 / Meditation**: one or two questions.
+- **默想 / Meditation**: a short first-person reflection (see below).
 
-Meditations have no fixed character or word limit. Prioritize faithful
-interpretation, a fully developed personal reflection, natural prose, and a
-well-grounded ending on Christ. Add sentences when they deepen the meditation,
-clarify the passage, or make its movement to Christ more natural. Let each
-reflection find its own length and keep every sentence purposeful.
+**Meditation length and shape** (the user's decision, 2026-12-28; it replaces
+the earlier "no fixed limit" rule). Aim for 800-1,300 Chinese characters in
+new and rewritten meditations, with the English in step. Treat the range as a
+guide: never pad to reach it, and cut before going over it.
+- Take one struggle, one turn from the chapter's own text, and one ending on
+  Christ. One small scene is enough, and some meditations need none.
+- Use short paragraphs of one to four sentences, about 8 to 16 in all.
+- Say the gospel plainly: Christ's death for sinners and his resurrection, and
+  forgiveness for those who turn to him and trust him. Work it into the
+  reflection and vary the wording, order and place from chapter to chapter,
+  so that no fixed sequence (scene, confession, cross, invitation, care line,
+  step, last line) repeats.
+- Add a care line only where the theme could wound someone. Keep it short.
+- Books already published keep their length until they are revised.
 
 **Universal, not regional.** The app is in Chinese, but its readers live in many places. From Genesis on (the user's decision after Genesis 00-02):
 - Write the meditation as a first-person 我 reflection with no named character (like Philippians 2 and 1 Timothy 5). Build it on a struggle any reader knows (work, worth, loneliness, fear, guilt, grief), not on one Chinese custom, region, dialect or family structure, and end on Christ.
@@ -411,7 +420,7 @@ Write 「这个词」, not 「这个字」, for a Greek word. Use 马丁·路德
 - *Genesis 24:* CUV 24:27 is 「至于我，耶和华在路上引领我」; CUV 24:67 「这才得了安慰」; CUV merges Hebrew/ESV 24:29-30 into 24:29. Abraham lived 35 years after this chapter (not "near death"). The servant did ask for a sign; his prayer rested first on chesed. Taken: John 1:17, John 10:4 (John 10:3 is John 10's); 1 Pet 1:8 (1 Peter 00), John 3:29 (3 John 01), Rev 19:7 used elsewhere. Meditation: guidance on the road; single-reader line; chose-wrongly line ("he can lead me on from the road I am on now"); step: pray in the servant's order, Scripture, a mature believer, then the next ordinary step without a sign. Now also avoid accompany-the-grieving and decision-process steps.
 - *Genesis 25:* CUV 25:8 is 「寿高年迈，气绝而死，归到他列祖那里」 (「年纪老迈」 is 24:1, 35:29). William Klein holds corporate election; do not call him Wesleyan or say Arminians mostly hold corporate election (wording as 1 Thessalonians 01). Heb 12:17: rest the pastoral point on "desired to inherit the blessing"; answer the reprobate fear directly. Taken: John 6:27, John 6:51, Rom 8:29 (Ps 63:3 used in the step); Luke 4:3-4, Heb 12:2, 1 Pet 1:4 already meditation texts. Avoid "替我这个……的人担当了罪的刑罚" (Genesis 12 wording) and the "door not shut" frame (Genesis 06). Step: wait fifteen minutes and read Psalm 63 when an appetite presses. Names: 基土拉, 威廉·克莱因.
 - *Genesis 26:* Chronology of 26:1-11 (before or after the twins) is debated; 26:5 links to 22:18 (obedience at Moriah, not merit); 26:3 is God's first own "I will be with you", 26:24 his first "God of your father Abraham". Reader speech 「这一点，我不再争了。」 is the checker's only flag. Taken: Luke 9:53, 56, Matt 5:5 (ending); 1 Pet 2:23 (Acts 06, Galatians 05), Matt 11:29 (Matthew 11). Avoid the "afraid I won't have enough" fear (Genesis 13), "为我这个常常……的人" (used in 13, 16, 24) and "credit taken by someone else" (04, 16). Step: lay down one claim rightly mine and say so plainly. Name: 《密西拿·订婚篇》. Now also avoid timed-wait and yield-a-claim steps.
-- *Genesis 27-28 (process):* the study sections stay at 28,500-31,500 bytes and the meditation has no limit (see *Meditations have no fixed limit* above). Break a long meditation into short paragraphs, and put care lines before the step so that nothing stands between the reader and the ending on Christ.
+- *Genesis 27-28 (process):* the study sections stay at 28,500-31,500 bytes (for meditations see *Meditation length and shape* above). Break a long meditation into short paragraphs, and put care lines before the step so that nothing stands between the reader and the ending on Christ.
 - *Genesis 27:* The chapter does not record whether Rebekah told Isaac the oracle, or how much Jacob knew of it: say "the chapter does not record". Do not give von Rad the "arrow" image of the spoken blessing. Say 神的话, not 神谕 (used only for pagan oracles), and 摆布, not 摆弄, of people. Meditation: posing as someone else and scheming for blessing; pivot 27:18-20, 27, 35; cross Matt 26:4 (诡计 in both); Christ's righteousness is not a disguise; ending Rom 15:8 and "my own voice". God's promise to Jacob is not a promise that I will get what I want. Step: say my real purpose in the first sentence and leave the other free to refuse. ::zh names 格哈德·冯拉德, 安东尼·锡塞尔顿, 奥古斯丁《驳谎言》.
 - *Genesis 28:* The vow's "if" is the ordinary form of a vow (Num 21:2; 1 Sam 1:11) and does not prove doubt. 28:22a: the stone marks a place of worship; God does not live in it. Rashi: the angels of the land do not go outside it (he names no border). 2 Cor 5:19: never suggest that Christ's forsakenness was only apparent. Meditation: the places where I assume God is absent, or would rather he were; pivot 28:15-16; cross 2 Cor 5:19; ending John 14:23 (keeping his word is fruit, not the price). Step: one small ordinary marker in that place. Now also avoid state-my-purpose and physical-marker steps.
 - *Genesis 29:* Laban's deceit gained seven more years (fourteen in all, 31:41). "Hated" (29:31) means loved less (Deut 21:15); do not say nobody loved Leah, that Jacob failed to notice, or that her praise cured her longing (30:15, 20). "Beautiful" eyes is Targum Onkelos (《昂克罗斯他尔根》). Mark name puns as Hebrew (与原文「听见」一词谐音). Meditation: longing to be loved, counting what I have done to earn it, using God as a tool; pivot 29:31-35; cross Heb 7:14 with John 15:25; support Deut 7:8, John 17:24; ending John 15:9. Step: sing one hymn about who God is before seeking approval, then do the deed and not ask.
