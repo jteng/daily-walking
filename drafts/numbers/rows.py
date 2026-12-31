@@ -2,7 +2,7 @@
 import re,sys
 out,date,*chs=sys.argv[1:]; L=[]
 for n in chs:
-    lab=("Numbers "+str(int(n))) if n!="00" else "Numbers Introduction"
+    lab="Numbers "+n
     for k,name in (("theo","theology (Carson/Packer)"),("app","application (Keller/Piper)"),("zh","Chinese (Stephen Tong lens)")):
         t=open(f"{n}.{k}.md",encoding="utf8").read()
         g=re.findall(r"(?:Review log|Summary for the review log|English summary sentence for the review log|English summary for the review log)[^:：]*[:：]\**\s*(.+)",t)
