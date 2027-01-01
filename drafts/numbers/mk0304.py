@@ -1,0 +1,8 @@
+import json,re
+note=("- *Numbers 3:* say that these people are God's because he made and rescued them, never \"he made people and saved them\" (heard as everyone saved). The \"outsider\" of 3:10 includes Levites who are not priests. A controller's \"you are mine\" and God's are not the same: keep the safety lines. John 17:10 is the Son speaking to the Father, about the people given to him; Mal 3:17 belongs to the day to come and to those who trust Christ. Meditation: wanting God's care but not his lordship (3:13; the plea for pardon comes after the cross, at the window; ending Mal 3:17). Staff pass and quiet tea used.\n"
+"- *Numbers 4:* the carriers saw only the coverings when they came to carry; do not say they never saw the holy things. Do not make Matt 11:30 say that daily chores are Christ's burden. A worn-out helper may ask for help and may say no. Meditation: despising the small load God gave me (4:32; the carpenter of Mark 6:3 draws out the confession; ends on Christ's hands, no closing verse). Bag of screws and a father's nails used.\n")
+def T(n):
+    t=open(n+'.md',encoding='utf8').read(); return re.search(r'title: (.*)',t)[1]+" / "+re.search(r'title_en: (.*)',t)[1]
+json.dump({"a":"03","b":"04","anchor":"@@","entries":412,"quote":"only dialogue, prayer and marked literal renderings are flagged.",
+"titles":"Numbers 3 (%s) and Numbers 4 (%s)"%(T('03'),T('04')),
+"med":"3: wanting God's care but not his lordship (3:13, John 17:10, ending Mal 3:17). 4: despising the small load God gave me (4:32, Mark 6:3, ending on Christ's hands).","note":note},open('c0304.json','w',encoding='utf8'),ensure_ascii=False)
