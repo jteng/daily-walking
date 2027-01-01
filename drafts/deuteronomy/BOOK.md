@@ -72,3 +72,4 @@ Grep plans/books for every verse you plan to use as pivot, cross entry or ending
 
 ## Report (short)
 Both sizes (`python3 sz.py NN`, `python3 han.py NN`), quote-checker output, new names, meditation theme / setting / pivot / cross / ending, claims written from memory that the theology reviewer should test, and anything in the brief you found wrong.
+- Never name a helper script after a Python module (re.py, json.py, string.py ...): it breaks every tool in this folder. Prefix it with the chapter number.
