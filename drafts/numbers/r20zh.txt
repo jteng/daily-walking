@@ -1,0 +1,117 @@
+### 1. should-fix：呼召与第1、5、12、13章太像
+「离开它，信靠他，他必赦免你」在第5、12章几乎逐字出现过，第1章也相近；「……是真的；……也是真的」又是第13章的句式。改写时用本章自己的话（嫌她麻烦、烦人），审判、悔改、信靠、赦免一样不少，字数大致相当。
+- zh old: `我们各人都得罪了神，神的审判是真的；主耶稣为罪人死了，又活了，也是真的。口渴的人，用不着先解了渴再来。今天就来吧，把你的罪告诉主耶稣，离开它，信靠他，他必赦免你。`
+- zh new: `我们都得罪了神，也都要到他面前受审判。主耶稣却为罪人死了，又活了。口渴的人，用不着先解了渴再来。今天就来吧。你的罪，当面对主耶稣说；从罪里回头，信靠他。他不会嫌你烦，他要赦免你。`
+- en old: `Every one of us has sinned against God, and his judgment is real. It is just as real that the Lord Jesus died for sinners and is alive again. Thirsty people need not quench their thirst before they come. Come today. Tell the Lord Jesus your sin, turn from it and trust him, and he will forgive you.`
+- en new: `We have all sinned against God, and we must all come before him to be judged. But the Lord Jesus died for sinners and is alive again. Thirsty people need not quench their thirst before they come. Come today. Tell the Lord Jesus your sin to his face, turn back from it, and trust him. He will not find you tiresome. He will forgive you.`
+
+### 2. should-fix：结尾的接缝像注解，「他」也不清楚
+「先知说他……是说他……」一连几个「他」，离前面引以赛亚书已隔了四段，念出来像在讲解经文。点出主耶稣的名，句子收短。英文随之点名。
+- zh old: `先知说他「不扬声」，是说他不争吵，不用声音压人。他也有高声讲话的时候。有一回，`
+- zh new: `先知说主耶稣「不扬声」，是说他不争吵，不用声音压人。可是他也高声讲过话。有一回，`
+- en old: `When the prophet says that he will not "lift up his voice", he means that he does not quarrel or shout people down. There were times when he did speak loudly.`
+- en new: `When the prophet says that the Lord Jesus will not "lift up his voice", he means that Jesus does not quarrel or shout people down. Yet there were times when he did speak loudly.`
+
+### 3. should-fix：祷告里新加的半句没有接好
+「求你给我机会对她说……；她还可以再来问」，后半句听不出还是要对她说的话，像忽然换了一句。
+- zh old: `求你给我机会对她说，那天晚上不耐烦的是我，不是你；她还可以再来问。`
+- zh new: `求你给我机会告诉她，那天晚上不耐烦的是我，不是你；也告诉她，她还可以再来问。`
+
+### 4. should-fix：「她」没有来历
+默想一开头就是「她又走过来」，中文念出来「他」「她」同音，听的人不知道是谁。
+- zh old: `她又走过来，问的还是那句话：`
+- zh new: `有位姊妹又走过来，问的还是那句话：`
+- en old: `when she came over to me again. It was the same question.`
+- en new: `when one of the women came over to me again. It was the same question.`
+
+### 5. should-fix：「声音很响」不知是说圣经还是说话
+英文是圣经放下时砰的一声，中文后面却接冒号引出说话。
+- zh old: `我很累，把圣经往桌上一放，声音很响：`
+- zh new: `我很累，把圣经往桌上重重一放，说：`
+
+### 6. should-fix：以东一段的接缝是翻译腔
+「这样待了他们」不知指什么；「没有动手是因为它」的「它」是英文代词的用法。英文意思不变。
+- zh old: `住西珥的以扫子孙真的这样待了他们（申2:29）。这同以东王在这里一口回绝，怎样对得起来，`
+- zh new: `住西珥的以扫子孙后来真的让他们经过，也卖粮卖水给他们（申2:29）。以东王在这里却一口回绝，两处怎样对得起来，`
+- en old: `did treat them in this way (Deut 2:29).`
+- en new: `did let them pass and sell them food and water (Deut 2:29).`
+
+### 7. should-fix：同一段的末一句
+- zh old: `若是这样，神的那个吩咐也在这一回以后，我们就不能断定，他们这次没有动手是因为它。`
+- zh new: `若是这样，神那个吩咐也是后来才有的，我们就不能断定，他们这一次不动手，是因为听了那个吩咐。`
+
+### 8. should-fix：「这话」接不上
+中间加了申1:37的说明以后，「这话和神的话并不冲突」的「这话」会听成「许多人认为」的那句话。「激动」今天多指情绪兴奋，用「惹动」，也同前面引的诗篇一致。
+- zh old: `这话和神的话并不冲突：百姓激动了他，话却是他自己说的。`
+- zh new: `摩西这样说，和神的话并不冲突：百姓惹动了他，急躁的话却是他自己说的。`
+- en old: `That does not contradict what God said. They provoked him, but the words were his own.`
+- en new: `What Moses says does not contradict what God said. They provoked him, but the rash words were his own.`
+
+### 9. should-fix：「责备别人的这个罪名」搭配不当
+罪名是「加给」人的，不是「责备」人的。
+- zh old: `可是摩西责备别人的这个罪名，也落到了他自己身上。`
+- zh new: `可是摩西加给别人的这个罪名，也落到了他自己身上。`
+
+### 10. should-fix：「遮盖他怎样待人」是英文句法
+中文遮盖的是过犯，不是「怎样」。这句话关系到受伤害的人，要一听就明白。
+- zh old: `不等于讲的人没有过错，更不能用来遮盖他怎样待人。`
+- zh new: `不等于讲的人没有过错。他若亏待了人，更不能拿这个来遮盖。`
+- en old: `and it must never be used to cover up how he treats people.`
+- en new: `and if he has mistreated people, it must never be used to cover that up.`
+
+### 11. should-fix：标题有歧义
+「没有叫人看错父的儿子」会读成「没有叫人看错（父的儿子）」，意思就反了。下一句「以下是我们前后对照着看」也生硬。
+- zh old: `**4. 没有叫人看错父的儿子。** 以下是我们前后对照着看。`
+- zh new: `**4. 这位儿子，没有叫人看错了父。** 下面，我们把几处经文对照着看。`
+
+### 12. should-fix：脉络里的一句压得太紧
+「竟为这一回进不去」没有说进不去哪里，念出来不成句。英文已经清楚。
+- zh old: `摩西劳苦了一辈子，竟为这一回进不去。`
+- zh new: `摩西劳苦了一辈子，竟因为这一回，不能进那地。`
+
+### 13. consider：三个小句，主语换来换去
+「他……神……他……」，先说神的心意，再说摩西，就顺了。
+- zh old: `- 他对百姓发怒，神那时却是要施恩，他就叫百姓看错了神。`
+- zh new: `- 神那时是要向百姓施恩，他却对他们发怒，叫他们看错了神。`
+
+### 14. consider：「神头一样说的是」拗口
+「这句问话」也隔了一条，点明是摩西的。
+- zh old: `- 神头一样说的是「你们不信我」，所以有人从这句问话里听出疑惑来：`
+- zh new: `- 神先说的是「你们不信我」，所以有人从摩西那句问话里听出疑惑来：`
+
+### 15. consider：「量刑」是法庭用语
+- zh old: `神没有说明量刑的道理，只说`
+- zh new: `神没有说明为什么罚得这样重，只说`
+
+### 16. consider：米利巴与「圣」的一句绕口，「他」也多
+- zh old: `「圣」的词根，和「加低斯」这个地名的三个字母是一样的，许多人认为这是有意的呼应。仆人没有尊他为圣，神自己显出他是圣的：他给了水，也没有放过仆人的罪。`
+- zh new: `在希伯来文里，「圣」的词根和「加低斯」这个地名，用的是同样三个字母，许多人认为这是有意的呼应。仆人没有尊神为圣，神就亲自显明自己是圣的：水，他给了；仆人的罪，他也没有放过。`
+
+### 17. consider：来7:25前面缺一个连接
+「讲过这一点」不知是谁讲过，后面的引文又悬在那里。
+- zh old: `他的职分用不着交给谁。希伯来书第7章讲过这一点。「凡靠着他`
+- zh new: `他的职分用不着交给谁，我们读希伯来书第7章的时候讲过。那里还说：「凡靠着他`
+
+### 18. consider：「没有叫磐石干着」是直译
+- zh old: `摩西说了急躁的话，神却没有叫磐石干着。口渴的人，还是喝够了。`
+- zh new: `摩西说了急躁的话，神却没有把水收住。口渴的人，还是喝够了。`
+- en old: `Moses spoke rashly, but God did not leave the rock dry.`
+- en new: `Moses spoke rashly, but God did not hold back the water.`
+
+### 19. consider：「这位仆人」会同摩西相混
+前文的「仆人」一直是指摩西。「拿一句气话还给他们」又同上一段「拿一句……把我打发走」重复。
+- zh old: `先知早就说过，这位仆人「不喧嚷，不扬声」（赛42:2）。人打他，骂他，他没有拿一句气话还给他们。`
+- zh new: `先知以赛亚早就这样讲到他：「他不喧嚷，不扬声」（赛42:2）。人打他，骂他，他没有回过一句气话。`
+- en old: `Long before, the prophet had said of this servant, "He will not cry aloud or lift up his voice" (Isa 42:2).`
+- en new: `Long before, the prophet Isaiah had said of him, "He will not cry aloud or lift up his voice" (Isa 42:2).`
+
+### 20. consider：复活的一句与第2章相同
+第2章是「坟墓留不住他，第三天他复活了」，第5章是「他从坟墓里活着出来了」。换一个说法。
+- zh old: `坟墓却留不住他，第三天，他活着出来了。`
+- zh new: `到了第三天，坟墓空了，他又活了。`
+- en old: `But the grave could not keep him, and on the third day he came out alive.`
+- en new: `On the third day the grave was empty, and he was alive again.`
+
+### 21. consider：两个「也」叠在一起
+- zh old: `也许也有人奉神的名，对你发过脾气，你就再也不敢到神面前来了。`
+- zh new: `也许曾有人奉神的名，对你发过脾气，从那以后，你就不敢到神面前来了。`
