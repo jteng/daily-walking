@@ -1,3 +1,0 @@
-cd /home/user/daily-walking/plans/books
-# usage: gv.sh "zh book|en abbrev" pattern...
-for p in "$@"; do echo "== $p: $(grep -rlE "$p" . | sed 's|^\./||;s|\.md||' | tr '\n' ' ')"; done
