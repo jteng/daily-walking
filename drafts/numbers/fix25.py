@@ -1,0 +1,48 @@
+p='/tmp/claude-0/-home-user-daily-walking/38093b44-4b56-5411-91f8-c4acda45b760/scratchpad/numbers/25.md'
+t=open(p,encoding='utf8').read()
+R=[
+('这四个动词，民数记25:1-2又都用上了。从前警告过的，一样一样都发生了。','这四个动词，民数记25:1-2又都用上了。'),
+(' One by one, the things he had warned them of had happened.',''),
+('究竟指怎样处死，今天不能确定；撒母耳记下21:6、9又用到它，和合本也译作「悬挂」。「对着日头」','究竟指怎样处死，今天不能确定。「对着日头」'),
+(' It is used again in 2 Samuel 21:6 and 9, where the ESV also has "hang".',''),
+('因为25:8说它止息。还有许多人知道，这罪有多重。','因为25:8说它止息。'),
+(' There were still many who knew how serious this sin was.',''),
+('大概是一种帐棚，是住人的，还是同敬拜有关，不能确定。经文讲得直接，我们也不必去描画。','大概是一种帐棚，作什么用的，不能确定。'),
+(' Whether people lived in it, or it had to do with worship, we cannot be sure. The text says directly what happened, and we need not try to picture it.',' What it was used for we cannot be sure.'),
+('哥林多前书10:8说「二万三千人」，那一章的研读已经谈过：保罗','哥林多前书10:8说「二万三千人」：保罗'),
+('1 Corinthians 10:8 says twenty-three thousand, and our study of that chapter has dealt with this. Paul','1 Corinthians 10:8 says twenty-three thousand. Paul'),
+('或都是约数。','或都是约数。') if False else ('也许两处都是约数。','也许两处都是约数（见那一章的研读）。'),
+('or both figures may be round numbers.','or both figures may be round numbers (see our study of that chapter).'),
+('使百姓可以与神和好。除了祭司的职任，经文没有再说明这约的内容。','使百姓可以与神和好。'),
+(' Beyond the priesthood, the text tells us nothing more of what this covenant contained.',''),
+('这道命令到第31章才执行，那一章有很难读的地方，到那里再细看。','这道命令到第31章才执行，那一章很难读，到那里再细看。'),
+(' The command is not carried out until chapter 31. There are things there that are very hard to read, and we shall look at them when we come to them.',' The command is not carried out until chapter 31, which is very hard to read, and we shall look at it when we come to it.'),
+('可是百姓自己也担了罪。这两样都是真的。你若','可是百姓自己也担了罪。你若'),
+(' Both things are true. If you',' If you'),
+('也亲自立人出来止住灾祸。这是神在那时候所行的审判，没有把枪交到我们手里。','也亲自立人出来止住灾祸。可是他没有把枪交到我们手里。'),
+(' This was God\'s judgment at that time. It does not put a spear into our hands.',' But he has not put a spear into our hands.'),
+('；摩西也曾请米甸人何巴同去，说「我们必厚待你」（民10:29）',''),
+(' And Moses had asked Hobab the Midianite to come with them, saying, "we will do good to you" (Num 10:29).',''),
+('神早已把祭司的职任给了亚伦的子孙（出29:9），在这里又应许了非尼哈这一支。','神在这里把祭司的职任应许给非尼哈这一支。'),
+('God had long since given the priesthood to Aaron\'s sons (Exod 29:9), and here he promises it to the line of Phinehas.','Here God promises the priesthood to the line of Phinehas.'),
+('称义了。」（林前6:9-11）不要再藏着。到主','称义了。」（林前6:9-11）到主'),
+(' Do not go on hiding. Come to',' Come to'),
+('这一章有淫乱，有瘟疫，有人被枪刺死，读来沉重。中间有一个词','这一章读来沉重。中间有一个词'),
+('There is sexual sin in this chapter, and plague, and two people killed with a spear, and it is heavy reading.','This chapter is heavy reading.'),
+('山下一席一席的邀请，却叫他们离开了神。从外面来的危险，神替他们挡住了；自己走过去的那一步，他们要向神负责。','到了山下，有人客客气气来请，他们就离开了神。自己走过去的每一步，他们要向神负责。'),
+('Down below, one friendly invitation after another led them away from him. God had kept off the danger from outside. For the steps they took themselves they had to answer to him.','Down below, someone asked them nicely, and they left him. For every step they took themselves they had to answer to him.'),
+('带领百姓的人，不能躲在百姓的罪后面。','百姓犯了罪，带领的人不能推说与自己无关。'),
+('Those who lead the people may not hide behind the people\'s sin.','When the people sin, their leaders may not say that it has nothing to do with them.'),
+# meditation
+('民数记第二十五章，也是从「来吃饭吧」开始的。有人来叫，他们就去了；去了就吃，吃了就跪拜。每一步看着都不大。','民数记第二十五章，以色列人行了淫，又拜了别神。夹在这两件大事中间的，是去吃了一顿饭。有人来叫，他们就去了；去了就吃，吃了就跪拜。'),
+('Numbers 25 also begins with "Come and eat." Someone called them, and they went. They went, and they ate. They ate, and they bowed down. No single step looked like a big one.','In Numbers 25 Israel fell into sexual sin and worshipped other gods. In between those two great sins they went out to a meal. Someone called them, and they went. They went, and they ate. They ate, and they bowed down.'),
+('他断气以前，约翰看见他「便低下头','枪还没有扎来以前，约翰记着说，他「便低下头'),
+('And John saw how, at the last, "he bowed his head','Before ever the spear came, John tells us, "he bowed his head'),
+('你向什么低过头，把自己交给他。','你向什么低过头；不要再向它低头，把自己交给他，信靠他。'),
+('what it is you have been bowing to, and give yourself over to him.','what it is you have been bowing to. Bow to it no more; give yourself over to him, and trust him.'),
+('都蒙了赦免，没有一个给他推出来。','都蒙了赦免，没有一个被他推开。'),
+('心却向另一样东西跪了下去：我要他们喜欢我。','心却向另一样东西跪了下去：我要的是他们喜欢我。'),
+]
+for a,b in R:
+    assert t.count(a)==1,(a,t.count(a)); t=t.replace(a,b)
+open(p,'w',encoding='utf8').write(t)
