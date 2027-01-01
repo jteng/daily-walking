@@ -1,0 +1,36 @@
+s=open('07.md').read()
+P=[
+("这一章没有提到孩子，别处却写明了：","连他们君王的名，也要「从天下消灭」（7:24）。这一章没有写明孩子也在内，别处却写明了："),
+("This chapter does not mention children, but other places do.","The very names of their kings are to perish \"from under heaven\" (7:24). This chapter does not say outright that children are included, but other places do."),
+("这里怕的是别神，不是外族的血统：","要防备的是别神，不是外族的血统："),
+("就好好地过，神没有叫你离开","就好好同这人过日子，神没有叫你离开"),
+("我告诉你们，不是的！」（路13:2-3）","我告诉你们，不是的！」接着，他叫人人都悔改（路13:2-3）。"),
+("No, I tell you\" (Luke 13:2–3).","No, I tell you\"; and he went on to call everyone to repent (Luke 13:2–3)."),
+("这种读法不绕开经文的话。","这种读法，经文怎样说就怎样接受。"),
+("**It means what it says, death for all:**","**Taken literally, death for all:**"),
+("This reading does not go round the words.","This reading accepts the words just as they stand."),
+("古人说「一个不留」，有时是说大获全胜。","古人说一个也没有留下，有时是说大获全胜。"),
+("况且说法再夸大，也真有人死了，有的地方还写明有女人和孩子。","况且，就算话里有夸大，也真有人死了，有的地方还写明有女人和孩子。"),
+("父和子同心，子甘心站到受审判的地方，替罪人死了。","父和子同心，子甘心站到罪人的地位上，替他们受了审判，死了。"),
+("the Son willingly stood in the place of judgment and died for sinners.","the Son willingly stood where sinners stand, bore their judgment, and died."),
+("却叫我们看见，要我们信靠他的是怎样的一位神。","却叫我们看见，这位要我们信靠的神，是怎样的一位神。"),
+("你活着，也没有亏欠谁。","你活了下来，也不亏欠谁。"),
+("若有人动手杀过人，或是帮助过杀人的，不可躲在这一章后面。要向神认罪，也要在法庭上说实话。","动手杀过人的，帮过杀人者的，都不可躲在这一章后面，要向神认罪，也要在法庭上说实话。"),
+("因为我们在十字架上认识了他。","因为在十字架上，我们认识了他。"),
+("他爱你们，因为他爱你们。这句话","他爱你们，就因为他爱你们。这句话"),
+("他只叫他们「牢牢记念」，神向法老作过什么（7:18）。害怕的时候，百姓要想的不是自己有多大，是神作过什么。","他只叫他们「牢牢记念」神向法老所行的事（7:18）。"),
+("He only tells them to \"remember\" what he did to Pharaoh (7:18). When they are afraid, they are to think not of how great they are, but of what God has done.","He only tells them to \"remember\" what he did to Pharaoh (7:18)."),
+("我想起申命记里有一句话，说法同她差不多。","我想起申命记里有一句话，同她说的差不多。"),
+("我想，他爱我的那个缘故没有了，他大概也快要不爱了。","我想，神爱我的那个缘故没有了，他大概也快要不爱我了。"),
+("若问我身上有什么，叫主耶稣非上十字架不可，倒真有一样，就是我的罪。","若问主耶稣上十字架，同我有什么关系，倒真有一样是出于我的，就是我的罪。"),
+("If you ask what there was in me that made the Lord Jesus have to go to the cross, there really is one thing, and that is my sin. He","If you ask what I had to do with the Lord Jesus going to the cross, there really is one thing that came from me, and that is my sin. He"),
+("就去见了神，求他为主耶稣的缘故赦免我，收据一张也没有带。","就去见神，认了这罪，求他为主耶稣的缘故赦免我，收据一张也没有带。"),
+("when I went to God and asked him to forgive me for Jesus' sake.","when I went to God, confessed this sin, and asked him to forgive me for Jesus' sake."),
+("来信靠主耶稣。他为罪人死了，又活了，凡到他这里来的，他一个也不丢弃。","来信靠主耶稣，神就为他的缘故赦免你。凡到主耶稣这里来的，他一个也不丢弃。"),
+("and trust in the Lord Jesus. He died for sinners and is alive again, and of those who come to him he casts out none.","and trust in the Lord Jesus, and God will forgive you for his sake. Of those who come to the Lord Jesus he casts out none."),
+("父爱他的儿子，没有哪一天是开头，也没有哪一天会停。主耶稣说，父也这样爱我们。","父爱他的儿子，没有哪一天是开头，也没有哪一天会停。主耶稣说，父也这样爱我们这些信他的人。"),
+("the Father loves us in the same way.","the Father loves us who believe in him in the same way."),
+]
+for a,b in P:
+    assert s.count(a)==1,(s.count(a),a); s=s.replace(a,b)
+open('07.md','w').write(s)
