@@ -565,6 +565,20 @@
         .sheet-group { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
         .sheet-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
         .sheet-label { margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.06em; color: var(--text-muted); }
+        #chapter-trigger { text-align: left; }
+        #chapter-trigger::after { content: '⌄'; float: right; }
+        #chapter-picker { width: min(94vw, 500px); margin: auto; padding: 16px; border: none; border-radius: 20px; background: var(--bg); color: var(--text); }
+        #chapter-picker::backdrop { background: rgba(15,20,30,.5); }
+        #chapter-picker > div:first-child, #chapter-picker nav { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+        #chapter-picker nav { margin-top: 12px; }
+        #chapter-picker button { min-height: 44px; padding: 4px; border-radius: 10px; background: var(--card-bg); color: var(--text); font-size: 14px; border: 1px solid var(--border); }
+        #chapter-picker button[autofocus] { width: 44px; font-size: 22px; }
+        #chapter-picker nav button { flex: 1; max-width: 50%; }
+        #chapter-picker button:is(:hover,[aria-current],[aria-pressed=true]) { background: var(--pill-bg); border-color: var(--primary); font-weight: bold; }
+        .chapter-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 6px; overflow-y: auto; max-height: min(64dvh, 100dvh - 220px); padding: 3px; }
+        .chapter-grid button { overflow-wrap: anywhere; }
+        .chapter-grid.results { grid-template-columns: 1fr; }
+        @media(max-width: 420px) { #chapter-picker .chapter-grid button { font-size: 12px; } }
         .sheet-select { height: 48px; padding: 0 12px; border-radius: 12px; border: 1px solid var(--border); background: var(--card-bg); color: var(--text); font-size: 16px; width: 100%; } /* 16px stops iOS zooming in on focus */
         .plan-cards { display: flex; flex-direction: column; gap: 8px; }
         .plan-card { min-height: 58px; padding: 8px 14px; border-radius: 12px; border: 1px solid var(--border); background: var(--card-bg); color: var(--text); display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: left; }
@@ -712,8 +726,17 @@
         <select id="jump-plan" hidden aria-hidden="true" tabindex="-1"></select>
     </div>
     <div class="sheet-group">
-        <label class="sheet-label" for="jump-chapter" data-i18n="selectChapter">跳到章节</label>
-        <select id="jump-chapter" class="sheet-select" data-i18n-aria="selectChapter" aria-label="选择章节">
+        <label class="sheet-label" for="chapter-trigger" data-i18n="selectChapter">跳到章节</label>
+        <button id="chapter-trigger" type="button" class="sheet-select" aria-haspopup="dialog" onclick="openChapterPicker()"></button>
+        <dialog id="chapter-picker" aria-labelledby="picker-title">
+            <div><strong id="picker-title" data-i18n="selectChapter">跳到章节</strong>
+                <button type="button" autofocus onclick="this.closest('dialog').close()" data-i18n-aria="close" aria-label="关闭">×</button>
+            </div>
+            <input type="search" class="sheet-select">
+            <nav></nav>
+            <div class="chapter-grid"></div>
+        </dialog>
+        <select hidden id="jump-chapter" class="sheet-select" data-i18n-aria="selectChapter" aria-label="选择章节">
             <option value="" data-i18n="selectChapterPlaceholder">选择章节...</option>
         </select>
     </div>
@@ -1074,7 +1097,7 @@ function closeContextSheet() {
 window.openContextSheet = openContextSheet;
 window.closeContextSheet = closeContextSheet;
 document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeContextSheet();
+    if (e.key === 'Escape' && !document.getElementById('chapter-picker').open) closeContextSheet();
 });
 
 // ---- 经文 / 灵修 segmented control ----
@@ -2617,6 +2640,117 @@ window.Reader = Reader;
     });
 
 
+    function openChapterPicker() {
+        const dialog = document.getElementById('chapter-picker');
+        const search = dialog.querySelector('input');
+        const nav = dialog.querySelector('nav');
+        const grid = dialog.querySelector('.chapter-grid');
+        const select = document.getElementById('jump-chapter');
+        const en = currentContentLanguage === 'en';
+        const normalize = s => s.toLowerCase().replace(/[.\s]/g, '');
+        const books = new Map();
+        for (const item of chapterIndex) {
+            const entry = bibleData[item.index];
+            const span = window.Reader.parseScripture(item.scripture, entry.book);
+            // The survey combines 2 John, 3 John and Jude in one reading.
+            const ids = item.scripture === '约翰贰书、约翰三书、犹大书'
+                ? [63, 64, 65] : [entry.book || span?.bookId || item.bookOrder];
+            for (const id of ids) {
+                if (!books.has(id)) {
+                    const english = ENGLISH_BOOK_NAMES[id - 1] || item.bookFull;
+                    const chinese = Object.keys(BOOK_FULL_NAME_TO_NUMBER).find(k => BOOK_FULL_NAME_TO_NUMBER[k] === id) || item.bookFull;
+                    const aliases = [english, chinese, item.book,
+                        ...Object.keys(EN_BOOK_TO_NUMBER).filter(k => EN_BOOK_TO_NUMBER[k] === id),
+                        ...Object.keys(window.Reader.bookMap).filter(k => window.Reader.bookMap[k] === id)];
+                    books.set(id, { id, name: en ? english : chinese, aliases: aliases.map(normalize), rows: [] });
+                }
+                const start = entry.chapter ?? span?.startChapter ?? 1;
+                const end = entry.chapter ?? span?.endChapter ?? start;
+                books.get(id).rows.push({ index: item.index, start, end,
+                    label: select.querySelector('option[value="' + item.index + '"]').textContent });
+            }
+        }
+        const current = row => String(row.index) === select.value;
+        let nt = ([...books.values()].find(b => b.rows.some(current))?.id || 1) >= 40;
+        function button(parent, label, action, active = false) {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.textContent = label;
+            btn.onclick = action;
+            if (active) btn.setAttribute('aria-current', 'true');
+            parent.append(btn);
+            return btn;
+        }
+        function choose(row) {
+            dialog.close();
+            select.value = row.index;
+            select.dispatchEvent(new Event('change'));
+        }
+        function render(selected = null) {
+            nav.replaceChildren();
+            grid.replaceChildren();
+            grid.scrollTop = 0;
+            const query = normalize(search.value);
+            const match = query.match(/^(.+\D)(\d+)$/);
+            grid.classList.toggle('results', !!match);
+            if (selected || query) {
+                button(nav, en ? '← Books' : '← 书卷', () => {
+                    search.value = '';
+                    render();
+                    nav.firstChild.focus();
+                });
+                if (selected) nav.append(selected.name);
+            } else {
+                [en ? 'Old Testament' : '旧约', en ? 'New Testament' : '新约'].forEach((label, i) => {
+                    button(nav, label, () => {
+                        nt = !!i;
+                        render();
+                        nav.children[i].focus();
+                    }).setAttribute('aria-pressed', String(nt === !!i));
+                });
+            }
+            for (const book of books.values()) {
+                if (selected && selected !== book) continue;
+                if (!selected && !query && (book.id >= 40) !== nt) continue;
+                if (query && !book.aliases.some(a => a.startsWith(match ? match[1] : query))) continue;
+                if (!selected && !match) {
+                    button(grid, book.name, () => {
+                        nt = book.id >= 40;
+                        search.value = '';
+                        render(book);
+                        nav.firstChild.focus();
+                    }, book.rows.some(current));
+                    continue;
+                }
+                for (const row of book.rows) {
+                    if (match && (+match[2] < row.start || +match[2] > row.end)) continue;
+                    const number = row.start === 0 ? (en ? 'Intro' : '导论')
+                        : row.start === row.end ? row.start : row.start + '–' + row.end;
+                    const label = match ? row.label : (row.label.startsWith('★') ? '★ ' : '') + number;
+                    const btn = button(grid, label, () => choose(row), current(row));
+                    btn.title = row.label;
+                    btn.setAttribute('aria-label', row.label);
+                }
+            }
+            if (!grid.childElementCount) {
+                grid.classList.add('results');
+                grid.textContent = en ? 'No matching reading in this plan.' : '本计划中没有匹配的章节。';
+            }
+        }
+        search.value = '';
+        search.placeholder = en ? 'Search books or enter Rev 2' : '搜索书卷或输入启 2';
+        search.setAttribute('aria-label', search.placeholder);
+        search.oninput = () => render();
+        search.onkeydown = e => {
+            if (!e.isComposing && e.key === 'Enter' && grid.childElementCount === 1) {
+                e.preventDefault();
+                grid.firstChild.click();
+            }
+        };
+        render();
+        dialog.showModal();
+    }
+
     // Populate chapter dropdown based on chapter index
     function populateChapterDropdown() {
         const chapterSelect = document.getElementById('jump-chapter');
@@ -2649,6 +2783,7 @@ window.Reader = Reader;
             if (item.index <= currentDayIndex && (best === null || item.index > best.index)) best = item;
         });
         chapterSelect.value = best ? String(best.index) : '';
+        document.getElementById('chapter-trigger').textContent = chapterSelect.selectedOptions[0]?.textContent || t('selectChapterPlaceholder');
     }
     // A dropdown entry covers a whole reading day's span, which may be
     // several chapters (e.g. "六至九章") — mark it if any chapter in that
