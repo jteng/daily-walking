@@ -1,0 +1,194 @@
+### 1. should-fix: 「刺耳」听成「难听」（神学审阅加的一句）
+「刺耳」在中文里是声音难听的意思，而且第5点才讲到刺透耳朵，读者在这里会摸不着头脑。
+- zh old: `（15:17；是否连刺耳也在内，看法不一）`
+- zh new: `（15:17；刺透耳朵一事是否也算在内，看法不一）`
+
+### 2. should-fix: 「买卖人是好事」有歧义
+「买卖人」是生意人。「没有在内」也不顺。
+- zh old: `这并不是说，买卖人是好事。这一段只讲希伯来弟兄，外邦来的奴仆没有在内，`
+- zh new: `这并不是说，把人买来卖去是好事。这一段只讲希伯来弟兄，外邦来的奴仆不在内，`
+
+### 3. should-fix: 缺主语
+「不只要放他走」的是主人，不是申命记。
+- zh old: `不只要放他走，还要问他走的时候，手里有没有东西。`
+- zh new: `主人不只要放他走，还要问一问，他走的时候手里有没有东西。`
+
+### 4. should-fix: 默想里「快到了」的接缝
+「他说的不是豁免年，是我把……」听起来像一个「不是……是……」的对比，前后接不上，又像注释插进了默想。「去对一个人说：我的时候」，也听不清「我」是谁。改成传话，两处「快到了」就分得清楚。
+- zh old: `主耶稣也说过「快到了」。他说的不是豁免年，是我把这两句话放在一起想的。逾越节以前，他叫门徒去对一个人说：「我的时候快到了」（太26:18）。`
+- zh new: `读到这里，我想起主耶稣也说过一句「快到了」，不过他说的不是豁免年。逾越节以前，他打发门徒到一个人那里，替他传话：「我的时候快到了」（太26:18）。`
+- en old: `The Lord Jesus also once said that a time was near. He was not speaking of the year of release; it is I who have put the two sayings side by side. Before the Passover he sent his disciples to a certain man with the words, "My time is at hand" (Matt 26:18).`
+- en new: `Reading this, I remembered that the Lord Jesus also once said that a time was near, though he was not speaking of the year of release. Before the Passover he sent his disciples to a certain man with this message from him: "My time is at hand" (Matt 26:18).`
+
+### 5. should-fix: 默想里「那人」没有来历，引文接得太急
+「那人」前面没有交代；「求告耶和华，『罪便归于你了』」忽然从「他」跳到「你」。
+- zh old: `因为那人看着日子，只算自己的钱收不收得回来，没有去看弟兄缺什么。穷弟兄不知道他心里怎样想，只好求告耶和华，「罪便归于你了」。`
+- zh new: `因为说这话的人看着日子，只算自己的钱收不收得回来，没有去看弟兄缺什么。穷弟兄不知道他心里怎样想，只好求告耶和华。摩西警告不肯给的人：「罪便归于你了。」`
+- en old: `because the man looked at the date and reckoned only whether he would get his money back, and did not look at what his brother lacked. His poor brother does not know what is in his heart. He can only cry to the LORD, "and you be guilty of sin".`
+- en new: `because the man who says it looks at the date and reckons only whether he will get his money back, and does not look at what his brother lacks. His poor brother does not know what is in his heart, and can only cry to the LORD. Moses warns the one who will not give: take care, lest "you be guilty of sin".`
+
+### 6. should-fix: 认罪的话与前几章雷同
+「我得罪了你，求你饶恕」，第10、12、14章的默想都有近似的话。换成扣住本章「理由」的说法，认罪也更具体。
+- zh old: `我得罪了你，求你饶恕。`
+- zh new: `我亏负了她，更得罪了你。这一回我不找理由了，求你开恩。`
+- en old: `I have sinned against you. Forgive me.`
+- en new: `I have wronged her, and still more I have sinned against you. This time I bring no reasons. Have mercy on me.`
+
+### 7. should-fix: 呼召的一段，「理由替你受审判」不通
+理由不能「受审判」，中文听不出意思。「离开你的罪……信靠他，他必饶恕你」又与第9、10章的呼召太像。「你来得迟」也说得太断定。改后悔改、信靠、赦免都在，并且直呼主耶稣。
+- zh old: `前两句也许是真的，却不能替你受审判。末一句不是真的：你还不起，主耶稣来以前就知道了。你来得迟，可是今天还不算太迟。离开你的罪，到他这里来，信靠他，他必饶恕你。`
+- zh new: `前两句也许是真的，到了神审判的日子，却救不了你。末一句不是真的：你还不起，主耶稣来以前就知道了。你就是来迟了，今天也还不算太迟。放下你的理由，认罪悔改，信靠主耶稣，他必免了你一切的罪债。`
+- en old: `The first two may be true, but they cannot stand trial for you. The last is not true. The Lord Jesus knew before he came that you could not repay. You are late, but today it is not too late. Leave your sin, come to him and trust him, and he will forgive you.`
+- en new: `The first two may be true, but on the day when God judges they cannot save you. The last is not true. The Lord Jesus knew before he came that you could not repay. Even if you come late, today it is not too late. Put down your reasons, confess your sin and turn from it, and trust the Lord Jesus, and he will forgive you the whole debt of your sin.`
+
+### 8. should-fix: 「隔壁的孩子们」像是邻居家的孩子
+隔了一段又说「她儿子」，「她」是谁也要想一想。
+- zh old: `我在礼拜堂里收椅子，隔壁的孩子们正在祷告。轮到她儿子，他的声音很小：`
+- zh new: `我在礼拜堂里收椅子，孩子们在隔壁屋里祷告。轮到那位母亲的儿子，他的声音很小：`
+
+### 9. should-fix: 「他母亲问过我的事」有歧义
+听起来像是母亲打听过我的私事。
+- zh old: `他母亲问过我的事，他大概还不知道。`
+- zh new: `他母亲已经来求过我，他大概还不知道。`
+
+### 10. should-fix: 「同住在」断错句，又有「他们」不明
+「同住在以色列人中间的」会听成「一同住在」。「神吩咐他们」的「他们」也没有着落。
+- zh old: `这里的「外邦人」，同住在以色列人中间的「寄居的」，原文不是一个词；多半指从外地来的人，也许是来作买卖的。`
+- zh new: `这里的「外邦人」和「寄居的」，原文不是同一个词。寄居的住在以色列人中间；外邦人多半是从外地来的，也许是来作买卖的。`
+
+### 11. should-fix: 与上一条同段，代词不明
+- zh old: `对寄居的，神吩咐他们要怜爱（10:19）。`
+- zh new: `至于寄居的，神吩咐百姓要怜爱（10:19）。`
+
+### 12. should-fix: 「松手的是田地」主客颠倒
+松手的是人，田地和债是被放下的。英文是对的。
+- zh old: `那里松手的是田地，这里松手的是债。`
+- zh new: `那里放下的是田地，这里放下的是债。`
+
+### 13. should-fix: 15:10一条的接缝
+「这是应许给以色列人在那地上的」不成句；隔了林后9:8，「这不是投资」的「这」也不知指什么；「不是」只管到「投资」，后面半句像是正面的应许。英文冒号后的大写一并改正。
+- zh old: `这是应许给以色列人在那地上的。神今天也使松开手的人「能多行各样善事」（林后9:8）。这不是投资，给出十块，就收回一百。若有人用这句话劝你掏空家里去奉献，不要听他。`
+- zh new: `这话是应许给住在那地上的以色列人的。今天，神也使松开手的人「能多行各样善事」（林后9:8）。可是给人不是投资，不是给出十块，就收回一百。若有人用这句话劝你掏空家底去奉献，不要听他。`
+- en old: `(15:10):** This was promised to Israel in that land. Today too God enables those who open their hands to "abound in every good work" (2 Cor 9:8). It is not an investment in which`
+- en new: `(15:10):** this was promised to Israel in that land. Today too God enables those who open their hands to "abound in every good work" (2 Cor 9:8). But giving is not an investment in which`
+
+### 14. should-fix: 太5:42一句，「他」不清楚
+「可是他」前面最近的人是主耶稣。
+- zh old: `可是他要的东西若会害他，照样给他就不是爱他。`
+- zh new: `可是来求的人，要的若是害他自己的东西，照样给就不是爱他。`
+
+### 15. should-fix: 「头生的公牛羊」搭配不当，接得也突然
+- zh old: `本章讲的，是头生的公牛羊（申15:19）。`
+- zh new: `这一章单讲牛羊，就是头生的公牛、公羊（申15:19）。`
+
+### 16. should-fix: 玛拉基的引文太短
+删去后一句以后，「你献给省长」突兀，也没有说出是神在问；英文有。
+- zh old: `先知玛拉基问，你献给省长，「他岂喜悦你」（玛1:8）？`
+- zh new: `神就藉着先知玛拉基问：这样的牲畜，你献给省长试试，「他岂喜悦你」（玛1:8）？`
+
+### 17. should-fix: 「不肯给的算作罪」
+「我不肯给的」会听成那件东西。
+- zh old: `神不只听见他的哀求，也把我不肯给的算作罪。`
+- zh new: `神听见他的哀求；我不肯给，神也算作我的罪。`
+
+### 18. should-fix: 「编排……的闲话」搭配不当
+- zh old: `也不可拿来编排犹太人和钱财的闲话。`
+- zh new: `也不可拿来编造犹太人和钱财的闲话。`
+
+### 19. should-fix: 「一笔带过」用错
+「一笔带过」是说话时略提一句，不是放过罪。
+- zh old: `神没有把罪当作小事，一笔带过。`
+- zh new: `神没有把罪当作小事，随便放过。`
+
+### 20. consider: 「工价的加倍」生硬
+- zh old: `原文直译是，他服事你，是雇工工价的加倍。`
+- zh new: `原文直译是，他服事你，抵雇工工价的两倍。`
+
+### 21. consider: 「项链」一句的语序
+「给他挂在颈项上的意思」拖在句末，不像中文。
+- zh old: `也许本来是给他挂在颈项上的意思。`
+- zh new: `本来的意思，也许是把东西挂在人的颈项上。`
+
+### 22. consider: 耳朵和门
+「他一生留下的记号」会听成一辈子留下一个记号；「选择带着苦处」是翻译腔；「这话」离得太远。
+- zh old: `是他一生留下的记号。出埃及记说他爱主人，也爱妻子儿女，那里的选择带着苦处（出21:4-5）；这里没有提到他的妻子儿女。这话要由他自己说。`
+- zh new: `表明他一生留在这家里。出埃及记说他爱主人，也爱妻子儿女，那样选，心里是苦的（出21:4-5）；这里没有提到他的妻子儿女。留不留下，要由他自己说。`
+
+### 23. consider: 第七年从哪里算
+「这「第七年」」念着拗口。
+- zh old: `这「第七年」多半从卖身那年算起，不是豁免年。`
+- zh new: `这个第七年，多半是从卖身那年算起的，不是豁免年。`
+
+### 24. consider: 「缺」字原文
+- zh old: `「缺」字原文也是这里的动词。从神手里一样不缺的人，要去看弟兄缺什么。`
+- zh new: `原文的「缺」，两处是同一个动词。在神手里一样也不缺的人，要去看弟兄缺什么。`
+
+### 25. consider: 引文剪得太碎
+15:11引全了，也为默想末了的「困苦穷乏」预备。英文不必改。
+- zh old: `「所以我吩咐你说：『总要……松开手』」。`
+- zh new: `「所以我吩咐你说：『总要向你地上困苦穷乏的弟兄松开手。』」`
+
+### 26. consider: 「里」「内中」重复
+- zh old: `耶路撒冷的教会里，「内中也没有一个缺乏的」（徒4:34），路加的用词，很像希腊文译本的申命记15:4。`
+- zh new: `路加说到耶路撒冷的教会，「内中也没有一个缺乏的」（徒4:34），用词很像希腊文译本的申命记15:4。`
+
+### 27. consider: 马其顿一句
+「就仍在」拗口。
+- zh old: `马其顿的信徒就仍在「极穷之间」（林后8:2）。`
+- zh new: `马其顿的信徒信了主，还是在「极穷之间」（林后8:2）。`
+
+### 28. consider: 第四段要点，主语是神，听来不清
+- zh old: `神给了我们一切，不该只得着我们用不着的。`
+- zh new: `神给了我们一切，我们不该只把用不着的给他。`
+- en old: `God has given us everything, and he ought not to receive only what we have no use for.`
+- en new: `God has given us everything, and we ought not to give him only what we have no use for.`
+
+### 29. consider: 开头第一句缺「讲到」
+- zh old: `第14章末了，每逢第三年，没有田产的都来吃饱。`
+- zh new: `第14章末了说，每逢第三年，没有田产的人都可以来吃饱。`
+
+### 30. consider: 「合得来」是说人相处
+- zh old: `头一种同15:9更合得来。`
+- zh new: `头一种看法更合乎15:9。`
+
+### 31. consider: 默想开头
+「连一秒钟也没有用到」不像口语。
+- zh old: `连一秒钟也没有用到。`
+- zh new: `一秒钟都不到。`
+
+### 32. consider: 默想心里算账的口气
+「能还我什么呢？也没有」问答接不上。
+- zh old: `钱是没有的；她将来能还我什么呢？也没有。`
+- zh new: `钱是没有的。将来她能帮我什么忙吗？也没有。`
+
+### 33. consider: 「没有提太迟」
+- zh old: `给的钱不少，我就没有提太迟。`
+- zh new: `给的钱不少，我就没有说来不及。`
+
+### 34. consider: 对母亲说实话一句
+「那天的理由，照实说了」不够清楚：那天说的理由本来也是真的，要说的是实情。
+- zh old: `那天的理由，我对孩子的母亲照实说了。`
+- zh new: `那天我为什么推辞，已经照实告诉了孩子的母亲。`
+- en old: `I have told the boy's mother the truth about my reason.`
+- en new: `I have told the boy's mother the real reason why I put her off that day.`
+
+### 35. consider: 结尾与开头的「一秒钟」对上
+开头说不到一秒，结尾说一秒；「怎样不给他」，给什么也不清楚。
+- zh old: `我想到那孩子，只想了一秒钟，想的是怎样不给他。`
+- zh new: `我想到那孩子，还不到一秒钟，想的是怎样不帮他。`
+- en old: `I thought about that boy for one second, and my thought was how not to give.`
+- en new: `I thought about that boy for less than a second, and my thought was how not to help him.`
+
+### 36. consider: 删一句，抵去上面加的字
+前面已经并列了两种看法，不必再说不能断定。
+- zh old: `两处怎样配合，我们不能断定；这里的话却很清楚，女人第七年也得自由。`
+- zh new: `无论怎样，这里的话很清楚，女人第七年也得自由。`
+- en old: `We cannot be certain how the two fit together. But the words here are plain: a woman too goes free in the seventh year.`
+- en new: `Either way the words here are plain: a woman too goes free in the seventh year.`
+
+### 37. consider: 再删一句
+三种看法并列，已经说明经文没有定论。
+- zh old: `也有人认为，申命记重新作了安排。经文没有说明。`
+- zh new: `也有人认为，申命记重新作了安排。`
+- en old: `Others think that Deuteronomy makes a new arrangement. The text does not explain.`
+- en new: `Others think that Deuteronomy makes a new arrangement.`
