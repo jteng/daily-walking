@@ -1,0 +1,181 @@
+### 1. should-fix: 默想「那道门口」没有说是死的门
+前文只有山洞的铁门，听的人会以为「那道门口」就是那道铁门。后面几段都靠这个比方，所以第一次就要说明白。
+- zh old: `到了那道门口，没有一个向导会回过头来说`
+- zh new: `到了死的门口，没有一个向导会回过头来说`
+- en old: `At that gate no guide will turn round`
+- en new: `At the gate of death no guide will turn round`
+English summary: name the gate as death the first time it appears.
+### 2. should-fix: 默想「笑的不是我」有歧义
+可以听成「我没有笑」，正好与认罪相反。「做这事」也空泛，直接说学他，罪才清楚。
+- zh old: `心里还庆幸，这回笑的不是我。做这事的时候，我一点也不怕。`
+- zh new: `心里还庆幸，这回大家笑的不是我。学他的时候，我一点也不怕。`
+English summary: removes an ambiguity in the confession; English already clear.
+### 3. should-fix: 默想讲代死的一句拖得太长
+加上「他自己没有罪」以后，「进去受了，死了，葬在……」一口气连下来，听不清。断成短句，代替的意思更有力。
+- zh old: `他自己没有罪；那审判是我该受的，他替我进去受了，死了，葬在磐石凿成的坟墓里，`
+- zh new: `他自己没有罪。那审判是我该受的，他却进到里面，替我受了。他死了，葬在磐石凿成的坟墓里，`
+English summary: splits the substitution sentence; meaning unchanged.
+### 4. should-fix: 默想「里面等着他的」不知是哪里面
+上文是客西马尼园，「里面」没有着落。接回死的那道门就明白了。
+- zh old: `其实没有人比他更清楚，里面等着他的是什么。`
+- zh new: `其实没有人比他更清楚，那道门里等着他的是什么。`
+- en old: `what was waiting for him in there.`
+- en new: `what was waiting for him behind that gate.`
+English summary: ties "in there" to the gate of death.
+### 5. should-fix: 默想信靠一句的定语像翻译
+「这位进去过、又出来了的主耶稣」是英文的从句。拆开说，信靠和赦免都更清楚。
+- zh old: `我信靠这位进去过、又出来了的主耶稣，神赦免了我。`
+- zh new: `主耶稣进去过，又出来了。我信靠他，神赦免了我的罪。`
+English summary: unpacks a relative clause; meaning unchanged.
+### 6. should-fix: 第21章的预告，接合处「那是、那里、那里」连着出现
+神学审阅加进的一句，夹在两个「那里」中间，指代乱了。意思全部保留。
+- zh old: `那是约束兵丁的手，不是说这事美好；那里也没有说，要问她愿不愿意。到那里再细讲。`
+- zh new: `这是约束兵丁的手，不是说这事美好；经文也没有说，要问她愿不愿意。到下一章再细讲。`
+English summary: clears up the pronouns around the added sentence; meaning unchanged.
+### 7. should-fix: 写给失去孩子的人，「解释」缺了宾语
+「拿这一章去解释」，解释什么没有说。这一句要叫伤心的人一听就懂。下文「有人还在伤害你」也缺一个「若」字，见第8条。
+- zh old: `请不要拿这一章去解释；这里没有说，你的孩子是受了罚。`
+- zh new: `请不要拿这一章来解释这件事；这里没有说，你的孩子是受了罚。`
+English summary: supplies the missing object.
+### 8. consider: 补上「若」字
+- zh old: `有人还在伤害你，就尽快到安全的地方去。`
+- zh new: `若还有人在伤害你，就尽快到安全的地方去。`
+English summary: supplies "if"; English already has it.
+### 9. should-fix: 20:1的引文悬空，没有主语
+一开头就是半句经文，不知道是谁看见。
+- zh old: `「看见马匹、车辆，并有比你多的人民」。以色列人多半步行，`
+- zh new: `百姓出去，会「看见马匹、车辆，并有比你多的人民」。以色列人多半步行，`
+English summary: gives the quotation a subject, as the English has.
+### 10. should-fix: 「效劳」一词的说明绕口
+「出埃及记用来说……那里的……原文里就有它」，要读两遍才懂。
+- zh old: `这个词，出埃及记用来说以色列人在埃及所受的苦工，那里的「督工」，原文里就有它（出1:11）。`
+- zh new: `这个词原文指苦工；在埃及辖制以色列人的「督工」，原文的名称里就有它（出1:11）。`
+English summary: simpler wording of the same Hebrew point.
+### 11. should-fix: 第28章的三句，「就要聘妻」不通
+「百姓若离弃神，就要聘妻」听起来像聘妻是刑罚。
+- zh old: `就要聘妻，「别人必与她同房」；盖房，「不得住在其内」；种葡萄园，`
+- zh new: `聘了妻，「别人必与她同房」；盖了房，「不得住在其内」；种了葡萄园，`
+English summary: the curse is the loss, not the betrothal; English already clear.
+### 12. should-fix: 以利沙一点压缩以后，句子不完整
+「照以利沙说的『砍伐各种佳树』」缺了动词的落点，「他」也要点明。
+- zh old: `后来攻打摩押，以色列人照以利沙说的「砍伐各种佳树」（王下3:19、25）。有人认为他只是预先说出这事，有人认为是神为那一仗特别吩咐的。`
+- zh new: `后来以色列人攻打摩押，照以利沙的话「砍伐各种佳树」（王下3:19、25）。有人认为，以利沙只是预先说出这事；有人认为，这是神为那一仗特别吩咐的。`
+English summary: completes the shortened sentence; meaning unchanged.
+### 13. should-fix: 「直到攻塌了」截得太短；「为了打赢」一句是翻译腔
+「修筑营垒，『直到攻塌了』」，攻塌什么没有说。「不能叫每样事都变成对的」是英文句法。
+- zh old: `修筑营垒，「直到攻塌了」。连打仗的时候，也有不可做的事；「为了打赢」，不能叫每样事都变成对的。`
+- zh new: `修筑营垒，攻城「直到攻塌了」。连打仗的时候，也有不可做的事；不能说一句「为了打赢」，就什么都对了。`
+English summary: names the city and turns an English construction into natural Chinese.
+### 14. should-fix: 「却说得那样重」与新加的「却没有解开」相撞
+两个「却」连着，「我们不把……藏起来，把它……」也不顺。
+- zh old: `为什么上文对那些城里的人，却说得那样重？20:18讲了缘由，却没有解开我们所有的难处。我们不把这个问题藏起来，把它带到神面前。`
+- zh new: `为什么论到上文那些城里的人，话说得那样重？20:18讲了缘由，我们的难处却没有全解开。这个问题，我们不藏起来，要带到神面前。`
+English summary: smooths the join around the added sentence; meaning unchanged.
+### 15. should-fix: 「先替后来要逃走的门徒」绕口
+「先、后来、然后」挤在一句里。
+- zh old: `主耶稣先替后来要逃走的门徒开了口，然后独自去受死。`
+- zh new: `主耶稣先为快要逃走的门徒说了话，然后独自去受死。`
+English summary: untangles the time words; matches "about to run away".
+### 16. consider: 书11:20的接合处
+「一起读」「怎样读」重复；隔了两句，「两种看法」也要接回上文。
+- zh old: `这样的话怎样读，第2章讲过。两种看法，我们不能断定；`
+- zh new: `这样的话怎样明白，第2章讲过。上面两种看法，我们不能断定；`
+English summary: reconnects "two views" after the insertion; meaning unchanged.
+### 17. consider: 「是怕以色列人」，像是说神害怕
+这一章正讲害怕，用「免得」的意思更稳妥。「那些事里，有……」也生硬。
+- zh old: `是怕以色列人去随从别神：`
+- zh new: `是要防备以色列人去随从别神：`
+English summary: avoids suggesting that God is afraid.
+### 18. consider: 「那些事里，有焚烧」
+- zh old: `那些事里，有焚烧自己的儿女（12:31）。`
+- zh new: `其中就有焚烧自己的儿女（12:31）。`
+English summary: style only.
+### 19. consider: 「有人认为用的是」缺主语
+- zh old: `有人认为用的是当时打仗的说法；`
+- zh new: `有人认为这是当时打仗惯用的说法；`
+English summary: supplies the subject.
+### 20. consider: 「也必照样灭亡」前面缺主语
+- zh old: `他对以色列也说过，若随从别神，「也必照样灭亡」（申8:19-20）。`
+- zh new: `他也警告过以色列人，他们若随从别神，「也必照样灭亡」（申8:19-20）。`
+English summary: makes clear who would perish.
+### 21. consider: 顿号，并「作今天的战法」
+「杀人，夺地」是并列，用顿号。「战法」是指战术，这里说的是依据。
+- zh old: `拿这几节去杀人，夺地，那是妄称神的名。`
+- zh new: `拿这几节去杀人、夺地，那是妄称神的名。`
+English summary: punctuation only.
+### 22. consider: 「战法」用词不准
+- zh old: `两边都不能拿申命记20章作今天的战法，`
+- zh new: `两边都不能拿申命记第20章作今天打仗的手册，`
+English summary: "manual", as in the English.
+### 23. consider: 第2点，马匹不说「积攒」
+积攒是说钱财。用标题里的「多添」，也就接上了申17:16。
+- zh old: `神却不叫以色列人也去积攒。`
+- zh new: `神却不叫以色列人也跟着多添。`
+English summary: better collocation.
+### 24. consider: 「一样话要说四遍」
+上文刚说是四个说法，所以重复的是意思。
+- zh old: `一样话要说四遍，可见神知道，`
+- zh new: `同一个意思要说四遍，可见神知道，`
+English summary: style only.
+### 25. consider: 「这句话有它的界限」指代不清
+前一句讲刀，「这句话」会接错。后面讲的是第1章的旧事，加「从前」。
+- zh old: `这句话有它的界限。神不许以色列人上山地去，`
+- zh new: `这个应许也有界限。从前神不许以色列人上山地去，`
+English summary: "this promise", as in the English.
+### 26. consider: 「叫人能在……这才是」欧化
+三样并列也改用顿号。
+- zh old: `房子，葡萄园，家，都是神应许给他们在那地上享用的。打仗不是他们活着的目的，叫人能在自己家里安稳度日，这才是神要给他们的。`
+- zh new: `房子、葡萄园、家，都是神应许给他们在那地上享用的。他们活着不是为了打仗；在自己家里安稳度日，才是神要给他们的。`
+English summary: more natural Chinese; meaning unchanged.
+### 27. consider: 「受人的辖制」拗口
+- zh old: `神喜欢看见人受人的辖制。`
+- zh new: `神喜欢看见人辖制人。`
+English summary: style only.
+### 28. consider: 掠物一句的接合
+妇女、孩子连着说了两次，用「也就是说」交代关系。
+- zh old: `妇女和孩子就这样被掳去，多半是作仆婢或妻子。`
+- zh new: `也就是说，妇女和孩子要被掳去，多半作仆婢或妻子。`
+English summary: smoother join; meaning unchanged.
+### 29. consider: 「停下斧子」搭配不当
+「最急的时候」也要说明是打仗。
+- zh old: `最急的时候，神也要人停下斧子，`
+- zh new: `仗打得最急的时候，神也要人放下斧子，`
+English summary: correct collocation.
+### 30. consider: 房子和葡萄园一句
+「怕失去的」没有主语；章数照各章写法加「第」字。
+- zh old: `申命记20章里怕失去的，28章里真失去的，到那日，凡属基督的人都不再失去。那时，人「也不再学习战事」（赛2:4）。`
+- zh new: `申命记第20章里人怕失去的，第28章里人真失去的，到那日，凡属基督的人都不会再失去。那时，人「不再学习战事」（赛2:4）。`
+English summary: supplies the subject and drops a dangling 也 from the quotation.
+### 31. consider: 默想「我羞得很」
+不像今天口里说的话。
+- zh old: `我羞得很。我想，`
+- zh new: `我觉得很丢脸。我想，`
+English summary: natural spoken Chinese.
+### 32. consider: 默想，谁说「可以回家去」
+中间隔了「神也顾念」，主语听不清。
+- zh old: `对害怕的那一个，只说他可以回家去，`
+- zh new: `对害怕的那个人，官长只说他可以回家去，`
+English summary: names the officers again, as the English does.
+### 33. consider: 默想「信心不好」搭配不当
+- zh old: `这不是信心不好。`
+- zh new: `这不等于你信心不够。`
+English summary: correct collocation.
+### 34. consider: 默想「赶快翻过去」与第18章重复
+第18章默想的关键动作就是读到一句经文「翻过去了」，相隔两章，宜避开。
+- zh old: `我从前读到这里，总是赶快翻过去，好像替他难为情。`
+- zh new: `我从前读到这里，总不敢细看，好像替他难为情。`
+- en old: `I always used to turn that page quickly, as if I were embarrassed for him.`
+- en new: `I never used to dare look at it closely, as if I were embarrassed for him.`
+English summary: avoids the page-turning image central to chapter 18.
+### 35. consider: 默想「他为罪人死了，如今活着」是各章常用的句子
+第13、15章都有差不多的一句。换成本篇「出来了」的比方，死和复活仍旧说得明白。
+- zh old: `他为罪人死了，如今活着；凡信靠他的，`
+- zh new: `他为罪人死了，又活着出来了；凡信靠他的，`
+- en old: `He died for sinners and now he lives.`
+- en new: `He died for sinners, and he came out alive.`
+English summary: replaces a stock gospel line with this meditation's own image.
+### 36. consider: 默想末句的转折
+加「却」字，才听得出他在门徒逃跑以前就先安慰了。
+- zh old: `他已经先叫他们放心了。`
+- zh new: `他却已经先叫他们放心了。`
+English summary: brings out the contrast; English unchanged.
